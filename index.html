@@ -180,8 +180,8 @@ blockquote+p{margin-top:16px}
 .reader .body p{overflow-wrap:anywhere}
 .eo{display:none}
 .editing .eo{display:inline-flex;margin-top:12px}
-.reader{position:fixed;inset:0;z-index:20;background:#fff;overflow-y:auto;overscroll-behavior:contain;color:var(--ink)}
-.reader[hidden]{display:none}
+.reader,.sheet{position:fixed;inset:0;z-index:20;background:#fff;overflow-y:auto;overscroll-behavior:contain;color:var(--ink)}
+.reader[hidden],.sheet[hidden]{display:none}
 body.reading{overflow:hidden}
 .reader>div{width:min(700px,100% - 40px);margin-inline:auto;padding-block:20px 140px}
 .reader .back{position:sticky;top:16px;background:#fff;z-index:1}
@@ -207,6 +207,51 @@ body.reading{overflow:hidden}
 .pitch blockquote{color:#fff;font-size:clamp(25px,3.5vw,44px);line-height:1.55;max-width:17.5em;text-wrap:pretty}
 .pitch .lead{display:block;color:#f7e14b;font-size:.62em;font-weight:600;margin-bottom:.7em}
 @media(max-width:820px){.pitch{--c:64px;--x:82%;padding-block:72px 250px}}
+/* หน้าย่อยของแต่ละงาน */
+.sheet>div{width:min(1180px,100% - 40px);margin-inline:auto;padding-bottom:120px}
+.sheet .bk{position:sticky;top:0;z-index:2;background:#fff;padding-block:12px}.sheet .sign{margin-top:4px}.sheet .sign>div{padding:clamp(20px,3.4vw,44px)}
+.sheet .clogo{width:64px;margin-bottom:16px}
+.sheet h2{font-size:clamp(32px,5.4vw,64px);line-height:1.25}
+.sheet .sign p{font:400 clamp(17px,1.6vw,20px)/1.6 var(--head);margin-top:8px}
+.sheet .sign .tag{display:block;width:fit-content;font-size:15px;font-weight:600;border:2px solid #fff;border-radius:7px;padding:1px 10px;margin-top:14px}
+.hops{display:flex;flex-wrap:wrap;gap:4px clamp(18px,2.6vw,34px);margin-top:clamp(22px,3vw,36px);border-top:3px solid #fff;padding-top:10px;font:600 clamp(16px,1.5vw,19px)/1.4 var(--head)}
+.hops a{min-height:44px;display:inline-flex;align-items:center;text-decoration:none}
+.hops a:hover{text-decoration:underline}
+.hops a[aria-current]{color:#f7e14b}.hops a[aria-current]::before{content:"";width:.72em;height:.95em;margin-right:.45em;background:#f7e14b;clip-path:polygon(50% 0,100% 50%,67% 50%,67% 100%,33% 100%,33% 50%,0 50%)}
+.sign a:focus-visible,.cloud a:focus-visible{outline-color:#f7e14b}
+.facts{margin-top:clamp(20px,3vw,36px)}
+.facts>div{display:grid;grid-template-columns:minmax(0,150px) minmax(0,1fr);gap:4px 28px;padding-block:16px;border-bottom:1px solid #cdd4d0}
+.facts dt{font:700 20px/1.6 var(--head);color:var(--green)}.facts dd{max-width:42em;font-size:18px}
+body:not(.editing) .facts>div:has(dd:empty),body:not(.editing) .cn:empty{display:none}
+.editing [data-ph]:empty::before{content:attr(data-ph);color:var(--soft)}
+.clips{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(28px,3.4vw,44px) clamp(16px,2.2vw,28px);margin-top:clamp(28px,4vw,48px);align-items:start}
+.clips.duo{grid-template-columns:repeat(2,minmax(0,1fr))}.clips.solo{grid-template-columns:minmax(0,860px)}
+.clips.five{grid-template-columns:repeat(5,minmax(0,1fr))}.clips .wide{grid-column:span 2}
+.clip{display:block;text-decoration:none;font-family:var(--head)}
+.clip .im{position:relative;display:block;overflow:hidden;border-radius:10px;background:var(--ink)}
+.clip img{width:100%;transition:filter .2s}.clip:hover img{filter:brightness(1.12)}
+.clip .im::after{content:"";position:absolute;right:10px;bottom:10px;width:44px;height:44px;border-radius:50%;background:var(--green) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 44 44'%3E%3Ccircle cx='22' cy='22' r='19.5' fill='none' stroke='white' stroke-width='2.5'/%3E%3Cpath d='M18 14.5v15l12-7.5z' fill='white'/%3E%3C/svg%3E") center/contain}
+.clip[data-out] .im::after{display:none}
+.clip small{display:block;font:600 15px/1.5 var(--head);color:var(--green);margin-top:12px}
+.clip b{display:block;font-size:18px;line-height:1.5;margin-top:12px;text-wrap:pretty}.clip small+b{margin-top:2px}
+.clip:hover b{text-decoration:underline}
+.cn{font-size:16px;line-height:1.65;color:var(--soft);margin-top:4px}
+.src{margin-top:24px}
+.brand{padding-block:clamp(36px,5vw,60px) 0}.brand h3{font-size:clamp(26px,3vw,38px)}.brand .facts{margin-top:8px}.brand .clips{margin-top:24px}
+.progs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:36px clamp(18px,2.6vw,34px);margin-top:clamp(32px,4.4vw,56px)}
+.progs a:first-child{display:block;text-decoration:none;font-family:var(--head)}
+.stack{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;border-radius:12px;overflow:hidden}
+.stack img{width:100%;transition:filter .2s}.stack img:first-child{grid-column:1/-1}.progs a:hover .stack img{filter:brightness(1.12)}
+.progs b{display:block;font-size:clamp(23px,2.5vw,32px);line-height:1.35;margin-top:16px}.progs .su{display:block;font-size:17px;line-height:1.6}
+.progs .go{display:inline-flex;align-items:center;min-height:44px;margin-top:12px;padding:6px 16px;border:2px solid #fff;border-radius:9px;font-weight:600;font-size:17px}
+.progs a:hover .go{background:#fff;color:var(--green)}
+.cloud .short{margin-top:clamp(28px,3.6vw,44px)}
+.w>a:first-child{display:block;text-decoration:none}.w .im{position:relative;display:block}
+.w .ct{position:absolute;left:10px;bottom:22px;background:var(--green);color:#fff;font:600 16px/1.4 var(--head);padding:5px 12px;border-radius:7px;box-shadow:inset 0 0 0 2px var(--green),inset 0 0 0 3.5px #fff}
+body:has(.sheet:not([hidden])) .fmt{display:none}
+@media(max-width:820px){.clips{grid-template-columns:repeat(2,minmax(0,1fr))}.clips.five{grid-template-columns:repeat(3,minmax(0,1fr))}.clips.five .wide{grid-column:1/-1}.progs{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:520px){.clips,.clips.duo{grid-template-columns:minmax(0,1fr)}.clips.five{grid-template-columns:repeat(2,minmax(0,1fr))}.facts>div{grid-template-columns:minmax(0,1fr)}.facts dd{font-size:17px}}
+@media(prefers-reduced-motion:reduce){.clip img,.stack img{transition:none}}
 .bar{position:fixed;z-index:50;right:16px;bottom:16px;left:16px;display:flex;justify-content:flex-end;pointer-events:none;font:600 16px/1.4 var(--head)}
 .bar>div{pointer-events:auto;display:flex;flex-wrap:wrap;gap:8px;align-items:center;background:var(--ink);color:#fff;border-radius:14px;padding:10px;box-shadow:0 6px 24px #0005}
 .bar>div[hidden],.bar button[hidden]{display:none}
@@ -400,10 +445,6 @@ main>section:first-child{margin-top:clamp(28px,4vw,48px)}main>.write:first-child
   </div>
 </div></div></section>
 
-<section class="pitch" id="pitch" aria-label="มุมของผมต่อคอนเทนต์ไลฟ์สไตล์"><div class="wrap">
- <blockquote><span class="lead">คอนเทนต์ไลฟ์สไตล์ที่ดีสำหรับผม</span> คือคอนเทนต์ที่ช่วยเติมเต็ม<wbr><span class="k">มุมมองที่มีต่อชีวิต</span> อ่านแล้ว<wbr><span class="k">เจอความหมาย</span><wbr><span class="k">หรือแง่มุมอื่น ๆ</span> ที่ทำให้ชีวิตขยาย<wbr><span class="k">เป็นวงกว้าง</span><wbr><span class="k">มากขึ้น</span></blockquote>
-</div></section>
-
 <section class="dist" id="distance"><div class="wrap">
  <div class="ch"><div class="km"><span>2568</span></div><h2>“ต่างจังหวัดนึกฝัน<wbr><span class="k">อยากเป็นอะไร</span> <span class="k">ใช่ว่าจะได้เป็นกันง่าย ๆ”</span></h2></div>
  </div>
@@ -425,12 +466,13 @@ main>section:first-child{margin-top:clamp(28px,4vw,48px)}main>.write:first-child
 
 <section class="cloud" id="cloud">
  <div class="wrap"><div class="ch"><img class="clogo" src="img/logo/the-cloud.jpg" alt="โลโก้ The Cloud" loading="lazy"><h2><span class="k">ฟังบทสนทนาเต็ม</span> <span class="k">แล้วเลือกว่าคนดู</span><wbr><span class="k">ต้องได้ยินอะไร</span></h2></div>
- <p class="lede">ฟรีแลนซ์ตัดต่อวิดีโอ ตั้งแต่มิถุนายน 2568 ประมาณ 30–40 คลิป แตะปกเพื่อดูงานจริง</p></div>
- <div class="wrap"><div class="wall"><a href="https://youtu.be/lIOT_nOV118" target="_blank" rel="noopener"><img src="img/v/lIOT_nOV118.jpg" width="640" height="360" loading="lazy" alt="ปกคลิป Eat Direction ผงชูรส"></a><a href="https://youtu.be/DIqM2T4wO50" target="_blank" rel="noopener"><img src="img/v/DIqM2T4wO50.jpg" width="640" height="360" loading="lazy" alt="ปกคลิป อารามบอย วัดยานนาวา"></a><a href="https://youtu.be/fkQ3ftJraJk" target="_blank" rel="noopener"><img src="img/v/fkQ3ftJraJk.jpg" width="640" height="360" loading="lazy" alt="ปกคลิป Eat Direction HYROX"></a><a href="https://youtu.be/0FAYhfor1YE" target="_blank" rel="noopener"><img src="img/v/0FAYhfor1YE.jpg" width="640" height="360" loading="lazy" alt="ปกคลิป อารามบอย จิตรกรกรุงรัตนโกสินทร์"></a><a href="https://youtu.be/w6HiD1YgqxQ" target="_blank" rel="noopener"><img src="img/v/w6HiD1YgqxQ.jpg" width="640" height="360" loading="lazy" alt="ปกคลิป Coming of Age หลิงหลิง คอง"></a><a href="https://youtu.be/hMYJCrUX6mM" target="_blank" rel="noopener"><img src="img/v/hMYJCrUX6mM.jpg" width="640" height="360" loading="lazy" alt="ปกคลิป Coming of Age เป็นเอก"></a></div></div>
- <div class="wrap"><details class="more-d"><summary>หน้าที่ในแต่ละคลิป</summary><dl class="case">
-  <div><dt>รายการยาว</dt><dd>ดูสัมภาษณ์ทั้งหมด คัดและตัดทอนบทสนทนาโดยรักษาบริบท ออกแบบช่วงเปิดรายการ และเลือกภาพประกอบ</dd></div>
-  <div><dt>วิดีโอสั้น</dt><dd>ปรับช่วงที่ทีมคัดไว้ให้เข้ากับแพลตฟอร์ม</dd></div>
- </dl></details></div>
+ <p class="lede">ฟรีแลนซ์ตัดต่อวิดีโอ ตั้งแต่มิถุนายน 2568 ประมาณ 30–40 คลิป แตะชื่อรายการเพื่อดูงานจริงและหน้าที่ของผม</p>
+ <ul class="progs">
+  <li><a href="#work-coa"><span class="stack"><img src="img/v/w6HiD1YgqxQ.jpg" width="640" height="360" loading="lazy" alt=""><img src="img/v/hMYJCrUX6mM.jpg" width="640" height="360" loading="lazy" alt=""><img src="img/v/jTCcSNZwNCY.jpg" width="640" height="360" loading="lazy" alt=""><img src="img/v/bTwIgIT5IXM.jpg" width="640" height="360" loading="lazy" alt=""></span><b>Coming of Age</b><span class="su">รายการสัมภาษณ์ชีวิต</span><span class="go" data-ui>ดู 15 คลิป</span></a><a class="btn eo" data-ui href="#work-coa">เปิดหน้านี้เพื่อแก้</a></li>
+  <li><a href="#work-aram"><span class="stack"><img src="img/v/DIqM2T4wO50.jpg" width="640" height="360" loading="lazy" alt=""><img src="img/v/0FAYhfor1YE.jpg" width="640" height="360" loading="lazy" alt=""><img src="img/v/QLOly0aa6tc.jpg" width="640" height="360" loading="lazy" alt=""><img src="img/v/uL1hKF-JAjc.jpg" width="640" height="360" loading="lazy" alt=""></span><b>อารามบอย</b><span class="su">วัด จิตรกรรม และสถาปัตยกรรมไทย</span><span class="go" data-ui>ดู 4 คลิป</span></a><a class="btn eo" data-ui href="#work-aram">เปิดหน้านี้เพื่อแก้</a></li>
+  <li><a href="#work-eat"><span class="stack"><img src="img/v/lIOT_nOV118.jpg" width="640" height="360" loading="lazy" alt=""><img src="img/v/fkQ3ftJraJk.jpg" width="640" height="360" loading="lazy" alt=""><img src="img/v/NSkwMQr1oCM.jpg" width="640" height="360" loading="lazy" alt=""><img src="img/v/x1jHv_dDqdI.jpg" width="640" height="360" loading="lazy" alt=""></span><b>Eat Direction</b><span class="su">อาหารและโภชนาการ</span><span class="go" data-ui>ดู 4 คลิป</span></a><a class="btn eo" data-ui href="#work-eat">เปิดหน้านี้เพื่อแก้</a></li>
+ </ul>
+ <p class="short">ส่วนวิดีโอสั้น ผมปรับช่วงที่ทีมคัดไว้ให้เข้ากับแพลตฟอร์ม</p></div>
 </section>
 
 <section class="ten" id="ten"><div class="wrap">
@@ -441,14 +483,18 @@ main>section:first-child{margin-top:clamp(28px,4vw,48px)}main>.write:first-child
   <p class="small muted">เริ่มปี 2557 คิด เขียน พากย์ ตัดต่อ และทำปกเองทั้งหมดจนจบ ม.6 ตัวเลขโดยประมาณจากหน้าช่อง 25 ธันวาคม 2569</p>
 </div></section>
 
+<section class="pitch" id="pitch" aria-label="มุมของผมต่อคอนเทนต์ไลฟ์สไตล์"><div class="wrap">
+ <blockquote><span class="lead">คอนเทนต์ไลฟ์สไตล์ที่ดีสำหรับผม</span> คือคอนเทนต์ที่ช่วยเติมเต็ม<wbr><span class="k">มุมมองที่มีต่อชีวิต</span> อ่านแล้ว<wbr><span class="k">เจอความหมาย</span><wbr><span class="k">หรือแง่มุมอื่น ๆ</span> ที่ทำให้ชีวิตขยาย<wbr><span class="k">เป็นวงกว้าง</span><wbr><span class="k">มากขึ้น</span></blockquote>
+</div></section>
+
 <section class="works" id="more"><div class="wrap">
  <h2>งานอื่นที่พาไปเจอผู้คน</h2>
  <div class="mos">
-  <a class="w big" href="https://youtu.be/-AW0sDDOHYc" target="_blank" rel="noopener"><img src="img/yt--AW0sDDOHYc.jpg" loading="lazy" alt="ผู้คนต่อแถวริมถนน ภาพจากสารคดีเรื่องคนไร้บ้าน"><b>วันหนึ่งเราอาจจะเป็นคนไร้บ้าน</b><span>ผู้กำกับสารคดี จัดแสดงใน Bangkok Design Week 2023</span></a>
-  <a class="w tall" href="https://www.instagram.com/p/DYjtnOeJf7m/" target="_blank" rel="noopener"><img src="img/daralai.jpg" loading="lazy" alt="โปสเตอร์ ดาราลัย เดอะมิวสิคัล"><b>ดาราลัย เดอะมิวสิคัล</b><span>ตัดต่อวิดีโอโปรโมต 4 ชิ้น</span></a>
-  <a class="w" href="https://youtu.be/lzloxBXcAaU" target="_blank" rel="noopener"><img src="img/v/lzloxBXcAaU.jpg" loading="lazy" alt="ภาพจากโฆษณา คอมมูที่ใช่ แค่ปัดขวา"><b>Tinder University 2022</b><span>ทีมชนะเลิศ ผู้ช่วยผู้กำกับและตัดต่อ</span></a>
-  <a class="w" href="https://youtu.be/CfPcBgIVSyo" target="_blank" rel="noopener"><img src="img/vita.jpg" loading="lazy" alt="ภาพจากโฆษณา Suntory VITA"><b>Suntory VITA</b><span>กำกับโฆษณาร่วมกับทีม Adit House</span></a>
-  <a class="w" href="https://www.facebook.com/reel/2798270823889246" target="_blank" rel="noopener"><img src="img/power.jpg" loading="lazy" alt="ภาพปกคลิปพิเศษ THE POWER ศึกทรงพลัง"><b>THE POWER ศึกทรงพลัง</b><span>คัดฟุตเทจและตัดวิดีโอโปรโมต กับ Ittipata</span></a>
+  <div class="w big"><a href="#work-homeless"><span class="im"><img src="img/yt--AW0sDDOHYc.jpg" loading="lazy" alt="ผู้คนต่อแถวริมถนน ภาพจากสารคดีเรื่องคนไร้บ้าน"></span><b>วันหนึ่งเราอาจจะเป็นคนไร้บ้าน</b><span>ผู้กำกับสารคดี จัดแสดงใน Bangkok Design Week 2023</span></a><a class="btn eo" data-ui href="#work-homeless">เปิดหน้านี้เพื่อแก้</a></div>
+  <div class="w tall"><a href="#work-daralai"><span class="im"><img src="img/daralai.jpg" loading="lazy" alt="โปสเตอร์ ดาราลัย เดอะมิวสิคัล"><span class="ct" data-ui>3 คลิป</span></span><b>ดาราลัย เดอะมิวสิคัล</b><span>ตัดต่อวิดีโอโปรโมต 4 ชิ้น</span></a><a class="btn eo" data-ui href="#work-daralai">เปิดหน้านี้เพื่อแก้</a></div>
+  <div class="w"><a href="#work-brands"><span class="im"><img src="img/vita.jpg" loading="lazy" alt="ภาพจากโฆษณา Suntory VITA"><span class="ct" data-ui>9 คลิป</span></span><b>โฆษณาแบรนด์</b><span>Suntory VITA, Rii และ YukiYuki กำกับร่วมกับทีม Adit House</span></a><a class="btn eo" data-ui href="#work-brands">เปิดหน้านี้เพื่อแก้</a></div>
+  <div class="w"><a href="#work-power"><span class="im"><img src="img/power.jpg" loading="lazy" alt="ภาพปกคลิปพิเศษ THE POWER ศึกทรงพลัง"><span class="ct" data-ui>4 คลิป</span></span><b>THE POWER ศึกทรงพลัง</b><span>คัดฟุตเทจและตัดวิดีโอโปรโมต กับ Ittipata</span></a><a class="btn eo" data-ui href="#work-power">เปิดหน้านี้เพื่อแก้</a></div>
+  <div class="w"><a href="#work-tinder"><span class="im"><img src="img/v/lzloxBXcAaU.jpg" loading="lazy" alt="ภาพจากโฆษณา คอมมูที่ใช่ แค่ปัดขวา"></span><b>Tinder University 2022</b><span>ทีมชนะเลิศ ผู้ช่วยผู้กำกับและตัดต่อ</span></a><a class="btn eo" data-ui href="#work-tinder">เปิดหน้านี้เพื่อแก้</a></div>
  </div>
 </div></section>
 
@@ -476,6 +522,158 @@ main>section:first-child{margin-top:clamp(28px,4vw,48px)}main>.write:first-child
  </div></div>
 </footer>
 <a class="up" data-ui href="#page" aria-label="กลับขึ้นบนสุด"><svg viewBox="0 0 34 34" aria-hidden="true"><path d="M17 31V4M6 15 17 4l11 11"/></svg></a>
+<!--หน้าย่อยของแต่ละงาน-->
+<article class="sheet" id="work-coa" role="dialog" aria-modal="true" aria-label="Coming of Age" hidden><div>
+ <div class="bk"><a class="btn alt back" data-ui href="#cloud">กลับไปหน้าพอร์ต</a></div>
+ <header class="sign"><div><img class="clogo" src="img/logo/the-cloud.jpg" alt="โลโก้ The Cloud" loading="lazy"><h2>Coming of Age</h2><p>รายการสัมภาษณ์ชีวิตของ The Cloud เลือกมา 15 ตอนที่ผมตัดต่อ ปี 2568–2569</p><nav class="hops" data-ui aria-label="รายการใน The Cloud"><a href="#work-coa" aria-current="page">Coming of Age</a><a href="#work-aram">อารามบอย</a><a href="#work-eat">Eat Direction</a></nav></div></header>
+ <dl class="facts">
+  <div><dt>ไอเดีย</dt><dd data-ph="เขียนไอเดียหรือโจทย์ของงานนี้">เก็บลำดับและความหมายของบทสนทนาไว้ แล้วเลือกภาพประกอบให้สัมพันธ์กับเรื่องที่แขกเล่า</dd></div>
+  <div><dt>หน้าที่</dt><dd data-ph="เขียนว่าเปรมทำอะไรบ้าง">ฟังบทสัมภาษณ์เต็มก่อนเลือกช่วงที่จะเก็บและตัดทอน จากนั้นตัดต่อช่วงเปิดรายการและเลือกภาพประกอบ</dd></div>
+  <div><dt>ผลลัพธ์</dt><dd data-ph="เขียนความสำเร็จหรือสิ่งที่เกิดขึ้นหลังงานออก"></dd></div>
+ </dl>
+ <ul class="clips">
+  <li><a class="clip" href="https://youtu.be/tCmTjkrlwMo" target="_blank" rel="noopener"><span class="im"><img src="img/v/tCmTjkrlwMo.jpg" width="640" height="360" loading="lazy" alt=""></span><small>EP. 310</small><b>ฮีน ศศิธร 10 ปีในนิวยอร์ก ชิงรางวัลสุพรรณหงส์ และหนังเรื่อง ‘ล่าม’</b></a><p class="cn" data-ph="เขียนไอเดียหรือหน้าที่ในคลิปนี้"></p></li>
+  <li><a class="clip" href="https://youtu.be/w6HiD1YgqxQ" target="_blank" rel="noopener"><span class="im"><img src="img/v/w6HiD1YgqxQ.jpg" width="640" height="360" loading="lazy" alt=""></span><small>EP. 307</small><b>หลิงหลิง คอง วันที่ท้อ ชีวิตก่อนดัง บทแซฟฟิกในใจซ่อนรักและวาดฝันวันวิวาห์</b></a><p class="cn" data-ph="เขียนไอเดียหรือหน้าที่ในคลิปนี้"></p></li>
+  <li><a class="clip" href="https://youtu.be/hMYJCrUX6mM" target="_blank" rel="noopener"><span class="im"><img src="img/v/hMYJCrUX6mM.jpg" width="640" height="360" loading="lazy" alt=""></span><small>EP. 304</small><b>เป็นเอก ผู้ไม่รู้จักความรัก ชอบความลึกลับของผู้หญิง และหนังใหม่ ‘ครัวสาว’</b></a><p class="cn" data-ph="เขียนไอเดียหรือหน้าที่ในคลิปนี้"></p></li>
+  <li><a class="clip" href="https://youtu.be/jTCcSNZwNCY" target="_blank" rel="noopener"><span class="im"><img src="img/v/jTCcSNZwNCY.jpg" width="640" height="360" loading="lazy" alt=""></span><small>EP. 299</small><b>เอินเอิน เด็กแสบในอินเดีย ไอดอลใน THE STAR สู่นางรำหลวงในสอดสร้อยมาลา</b></a><p class="cn" data-ph="เขียนไอเดียหรือหน้าที่ในคลิปนี้"></p></li>
+  <li><a class="clip" href="https://youtu.be/bTwIgIT5IXM" target="_blank" rel="noopener"><span class="im"><img src="img/v/bTwIgIT5IXM.jpg" width="640" height="360" loading="lazy" alt=""></span><small>EP. 296</small><b>60 ปี บอย ถกลเกียรติ จากซิตคอมถึงเมืองไทยรัชดาลัย และละครแบบ one31</b></a><p class="cn" data-ph="เขียนไอเดียหรือหน้าที่ในคลิปนี้"></p></li>
+  <li><a class="clip" href="https://youtu.be/8uWTKZAryvk" target="_blank" rel="noopener"><span class="im"><img src="img/v/8uWTKZAryvk.jpg" width="640" height="360" loading="lazy" alt=""></span><small>EP. 294</small><b>จูน สาวิตรี Food Blogger สมัครเล่น เป็นพิธีกรอาชีพ ไม่เคยเปลี่ยนงาน 20 ปี</b></a><p class="cn" data-ph="เขียนไอเดียหรือหน้าที่ในคลิปนี้"></p></li>
+  <li><a class="clip" href="https://youtu.be/DkaI31kjle0" target="_blank" rel="noopener"><span class="im"><img src="img/v/DkaI31kjle0.jpg" width="640" height="360" loading="lazy" alt=""></span><small>EP. 291</small><b>เบ็คกี้ รีเบคก้า ในวัยที่เป็นแนนโน๊ะ เป็นนักเรียนกฎหมาย เป็น CEO</b></a><p class="cn" data-ph="เขียนไอเดียหรือหน้าที่ในคลิปนี้"></p></li>
+  <li><a class="clip" href="https://youtu.be/M0iCZmYRA2A" target="_blank" rel="noopener"><span class="im"><img src="img/v/M0iCZmYRA2A.jpg" width="640" height="360" loading="lazy" alt=""></span><small>EP. 288</small><b>ไหม ศิริกัญญา กว่าจะเป็นนักคิดแห่งพรรคประชาชน จากบ้านคนขับรถเมล์ในชลบุรี</b></a><p class="cn" data-ph="เขียนไอเดียหรือหน้าที่ในคลิปนี้"></p></li>
+  <li><a class="clip" href="https://youtu.be/jsjkD7ghI8Q" target="_blank" rel="noopener"><span class="im"><img src="img/v/jsjkD7ghI8Q.jpg" width="640" height="360" loading="lazy" alt=""></span><small>EP. 285</small><b>สิน ยงยุทธ สร้างหนังดังจาก GDH สู่ Netflix ตั้งแต่สตรีเหล็ก แฟนฉัน สาธุ 2</b></a><p class="cn" data-ph="เขียนไอเดียหรือหน้าที่ในคลิปนี้"></p></li>
+  <li><a class="clip" href="https://youtu.be/dMGSDKp0LNQ" target="_blank" rel="noopener"><span class="im"><img src="img/v/dMGSDKp0LNQ.jpg" width="640" height="360" loading="lazy" alt=""></span><small>EP. 284</small><b>แบ่งยุคลูกทุ่งไทยกับ ครูสลา ผู้แต่งเพลงนับพัน ปั้นดาวนับร้อยแห่งตึกแกรมมี่</b></a><p class="cn" data-ph="เขียนไอเดียหรือหน้าที่ในคลิปนี้"></p></li>
+  <li><a class="clip" href="https://youtu.be/hMgqO0oLNIQ" target="_blank" rel="noopener"><span class="im"><img src="img/v/hMgqO0oLNIQ.jpg" width="640" height="360" loading="lazy" alt=""></span><small>EP. 280</small><b>จุลพร นันทพานิช สถาปนิกผู้สร้างระบบนิเวศ ทำบ้านจากภูมิปัญญาโบราณให้ร่วมสมัย</b></a><p class="cn" data-ph="เขียนไอเดียหรือหน้าที่ในคลิปนี้"></p></li>
+  <li><a class="clip" href="https://youtu.be/qMGNS1nrsmw" target="_blank" rel="noopener"><span class="im"><img src="img/v/qMGNS1nrsmw.jpg" width="640" height="360" loading="lazy" alt=""></span><small>EP. 276 (2/2)</small><b>ธงทอง จันทรางศุ วัย 70 ปี บรรยายพระราชพิธี งานการเมือง ศาสนา วิชาการ</b></a><p class="cn" data-ph="เขียนไอเดียหรือหน้าที่ในคลิปนี้"></p></li>
+  <li><a class="clip" href="https://youtu.be/zzU4u5mpZKo" target="_blank" rel="noopener"><span class="im"><img src="img/v/zzU4u5mpZKo.jpg" width="640" height="360" loading="lazy" alt=""></span><small>EP. 275 (1/2)</small><b>วัยเด็กของ ธงทอง จันทรางศุ การเมือง พระสหาย เรียนกฎหมายในนิวยอร์ก</b></a><p class="cn" data-ph="เขียนไอเดียหรือหน้าที่ในคลิปนี้"></p></li>
+  <li><a class="clip" href="https://youtu.be/U8G5JxglVIE" target="_blank" rel="noopener"><span class="im"><img src="img/v/U8G5JxglVIE.jpg" width="640" height="360" loading="lazy" alt=""></span><small>EP. 266</small><b>สุรชัย พุฒิกุลางกูร Illustrator มือหนึ่งของโลก ทำ AI สร้างภาพวิธีใหม่ของโลก</b></a><p class="cn" data-ph="เขียนไอเดียหรือหน้าที่ในคลิปนี้"></p></li>
+  <li><a class="clip" href="https://youtu.be/ZLpO-QHfWFU" target="_blank" rel="noopener"><span class="im"><img src="img/v/ZLpO-QHfWFU.jpg" width="640" height="360" loading="lazy" alt=""></span><small>EP. 263</small><b>ป๋อมแป๋มจัดโชว์เดี่ยว เกิด แก่ เจ็บ ยาย ชีวิตที่ร้องไห้เป็นหลังเสียคุณพ่อ</b></a><p class="cn" data-ph="เขียนไอเดียหรือหน้าที่ในคลิปนี้"></p></li>
+ </ul>
+</div></article>
+<article class="sheet" id="work-aram" role="dialog" aria-modal="true" aria-label="อารามบอย" hidden><div>
+ <div class="bk"><a class="btn alt back" data-ui href="#cloud">กลับไปหน้าพอร์ต</a></div>
+ <header class="sign"><div><img class="clogo" src="img/logo/the-cloud.jpg" alt="โลโก้ The Cloud" loading="lazy"><h2>อารามบอย</h2><p>รายการของ The Cloud เลือกมา 4 ตอนที่ผมตัดต่อ ปี 2568–2569</p><nav class="hops" data-ui aria-label="รายการใน The Cloud"><a href="#work-coa">Coming of Age</a><a href="#work-aram" aria-current="page">อารามบอย</a><a href="#work-eat">Eat Direction</a></nav></div></header>
+ <dl class="facts">
+  <div><dt>ไอเดีย</dt><dd data-ph="เขียนไอเดียหรือโจทย์ของงานนี้"></dd></div>
+  <div><dt>หน้าที่</dt><dd data-ph="เขียนว่าเปรมทำอะไรบ้าง">ดูสัมภาษณ์ทั้งหมด คัดและตัดทอนบทสนทนาโดยรักษาบริบท ออกแบบช่วงเปิดรายการ และเลือกภาพประกอบ</dd></div>
+  <div><dt>ผลลัพธ์</dt><dd data-ph="เขียนความสำเร็จหรือสิ่งที่เกิดขึ้นหลังงานออก"></dd></div>
+ </dl>
+ <ul class="clips duo">
+  <li><a class="clip" href="https://youtu.be/QLOly0aa6tc" target="_blank" rel="noopener"><span class="im"><img src="img/v/QLOly0aa6tc.jpg" width="640" height="360" loading="lazy" alt=""></span><small>EP. 41</small><b>จิตรกรรมล้ำค่า พระที่นั่งทรงผนวช และตำนาน ร.5 ปราบจระเข้ ft. ดร.กฤษฎ์เลิศ</b></a><p class="cn" data-ph="เขียนไอเดียหรือหน้าที่ในคลิปนี้"></p></li>
+  <li><a class="clip" href="https://youtu.be/0FAYhfor1YE" target="_blank" rel="noopener"><span class="im"><img src="img/v/0FAYhfor1YE.jpg" width="640" height="360" loading="lazy" alt=""></span><small>EP. 31</small><b>ครูทองอยู่-ครูคงแป๊ะ การแบตเทิลของของ 2 จิตรกรเอกยุคต้นกรุงรัตนโกสินทร์</b></a><p class="cn" data-ph="เขียนไอเดียหรือหน้าที่ในคลิปนี้"></p></li>
+  <li><a class="clip" href="https://youtu.be/uL1hKF-JAjc" target="_blank" rel="noopener"><span class="im"><img src="img/v/uL1hKF-JAjc.jpg" width="640" height="360" loading="lazy" alt=""></span><small>EP. 23</small><b>อยู่ตรงไหน แปลว่าอะไร ความหมายช่อฟ้า ใบระกา หางหงส์</b></a><p class="cn" data-ph="เขียนไอเดียหรือหน้าที่ในคลิปนี้"></p></li>
+  <li><a class="clip" href="https://youtu.be/DIqM2T4wO50" target="_blank" rel="noopener"><span class="im"><img src="img/v/DIqM2T4wO50.jpg" width="640" height="360" loading="lazy" alt=""></span><small>EP. 19</small><b>คำพยากรณ์รัชกาลที่ 3 และเบื้องหลังเจดีย์ทรงเรือสำเภาที่วัดยานนาวา</b></a><p class="cn" data-ph="เขียนไอเดียหรือหน้าที่ในคลิปนี้"></p></li>
+ </ul>
+</div></article>
+<article class="sheet" id="work-eat" role="dialog" aria-modal="true" aria-label="Eat Direction" hidden><div>
+ <div class="bk"><a class="btn alt back" data-ui href="#cloud">กลับไปหน้าพอร์ต</a></div>
+ <header class="sign"><div><img class="clogo" src="img/logo/the-cloud.jpg" alt="โลโก้ The Cloud" loading="lazy"><h2>Eat Direction</h2><p>รายการของ The Cloud เลือกมา 4 ตอนที่ผมตัดต่อ ปี 2568–2569</p><nav class="hops" data-ui aria-label="รายการใน The Cloud"><a href="#work-coa">Coming of Age</a><a href="#work-aram">อารามบอย</a><a href="#work-eat" aria-current="page">Eat Direction</a></nav></div></header>
+ <dl class="facts">
+  <div><dt>ไอเดีย</dt><dd data-ph="เขียนไอเดียหรือโจทย์ของงานนี้"></dd></div>
+  <div><dt>หน้าที่</dt><dd data-ph="เขียนว่าเปรมทำอะไรบ้าง">ดูสัมภาษณ์ทั้งหมด คัดและตัดทอนบทสนทนาโดยรักษาบริบท ออกแบบช่วงเปิดรายการ และเลือกภาพประกอบ</dd></div>
+  <div><dt>ผลลัพธ์</dt><dd data-ph="เขียนความสำเร็จหรือสิ่งที่เกิดขึ้นหลังงานออก"></dd></div>
+ </dl>
+ <ul class="clips duo">
+  <li><a class="clip" href="https://youtu.be/fkQ3ftJraJk" target="_blank" rel="noopener"><span class="im"><img src="img/v/fkQ3ftJraJk.jpg" width="640" height="360" loading="lazy" alt=""></span><small>EP. 40</small><b>จะแข่ง HYROX และมาราธอน ต้องวางแผนการกินยังไง โดยนักกำหนดอาหาร</b></a><p class="cn" data-ph="เขียนไอเดียหรือหน้าที่ในคลิปนี้"></p></li>
+  <li><a class="clip" href="https://youtu.be/x1jHv_dDqdI" target="_blank" rel="noopener"><span class="im"><img src="img/v/x1jHv_dDqdI.jpg" width="640" height="360" loading="lazy" alt=""></span><small>EP. 37</small><b>วิธีกินโปรตีนสำหรับเด็ก คนแก่ คนคุมอาหาร และคนออกกำลังกาย จากนักโภชนาการ</b></a><p class="cn" data-ph="เขียนไอเดียหรือหน้าที่ในคลิปนี้"></p></li>
+  <li><a class="clip" href="https://youtu.be/NSkwMQr1oCM" target="_blank" rel="noopener"><span class="im"><img src="img/v/NSkwMQr1oCM.jpg" width="640" height="360" loading="lazy" alt=""></span><small>EP. 27</small><b>วิธีเลือกและสังเกตปลาคุณภาพดี อัปเดตปี 2025</b></a><p class="cn" data-ph="เขียนไอเดียหรือหน้าที่ในคลิปนี้"></p></li>
+  <li><a class="clip" href="https://youtu.be/lIOT_nOV118" target="_blank" rel="noopener"><span class="im"><img src="img/v/lIOT_nOV118.jpg" width="640" height="360" loading="lazy" alt=""></span><small>EP. 23</small><b>ใส่ผงชูรสเท่าไหร่ ใส่ตอนไหน ปลอดภัยและอร่อยที่สุด</b></a><p class="cn" data-ph="เขียนไอเดียหรือหน้าที่ในคลิปนี้"></p></li>
+ </ul>
+</div></article>
+<article class="sheet" id="work-homeless" role="dialog" aria-modal="true" aria-label="วันหนึ่งเราอาจจะเป็นคนไร้บ้าน" hidden><div>
+ <div class="bk"><a class="btn alt back" data-ui href="#more">กลับไปหน้าพอร์ต</a></div>
+ <header class="sign"><div><h2>วันหนึ่งเราอาจจะเป็นคนไร้บ้าน</h2><p>สารคดี ปี 2565</p><p class="tag">ผลงานในวิชาเรียน</p><nav class="hops" data-ui aria-label="งานอื่น"><a href="#work-homeless" aria-current="page">คนไร้บ้าน</a><a href="#work-daralai">ดาราลัย</a><a href="#work-brands">โฆษณาแบรนด์</a><a href="#work-power">THE POWER</a><a href="#work-tinder">Tinder University</a></nav></div></header>
+ <dl class="facts">
+  <div><dt>ไอเดีย</dt><dd data-ph="เขียนไอเดียหรือโจทย์ของงานนี้">ชวนสำรวจความเปราะบางของผู้คนในสังคมและระบบสวัสดิการที่ไม่เข้มแข็ง</dd></div>
+  <div><dt>หน้าที่</dt><dd data-ph="เขียนว่าเปรมทำอะไรบ้าง">ผู้กำกับสารคดี</dd></div>
+  <div><dt>ผลลัพธ์</dt><dd data-ph="เขียนความสำเร็จหรือสิ่งที่เกิดขึ้นหลังงานออก">ได้รับคัดเลือกให้จัดแสดงใน Bangkok Design Week 2023</dd></div>
+ </dl>
+ <ul class="clips solo">
+  <li><a class="clip" href="https://youtu.be/-AW0sDDOHYc" target="_blank" rel="noopener"><span class="im"><img src="img/yt--AW0sDDOHYc.jpg" width="1100" height="825" loading="lazy" alt=""></span><b>สารคดีฉบับเต็ม</b></a><p class="cn" data-ph="เขียนไอเดียหรือหน้าที่ในคลิปนี้"></p></li>
+ </ul>
+</div></article>
+<article class="sheet" id="work-daralai" role="dialog" aria-modal="true" aria-label="ดาราลัย เดอะมิวสิคัล" hidden><div>
+ <div class="bk"><a class="btn alt back" data-ui href="#more">กลับไปหน้าพอร์ต</a></div>
+ <header class="sign"><div><h2>ดาราลัย เดอะมิวสิคัล</h2><p>วิดีโอโปรโมตละครเวทีของ GoyNattyDream ปี 2569</p><nav class="hops" data-ui aria-label="งานอื่น"><a href="#work-homeless">คนไร้บ้าน</a><a href="#work-daralai" aria-current="page">ดาราลัย</a><a href="#work-brands">โฆษณาแบรนด์</a><a href="#work-power">THE POWER</a><a href="#work-tinder">Tinder University</a></nav></div></header>
+ <dl class="facts">
+  <div><dt>ไอเดีย</dt><dd data-ph="เขียนไอเดียหรือโจทย์ของงานนี้">เล่าเส้นทางชีวิตของก้อย นัตตี้ และดรีม ให้ผู้ชมรู้จักทั้งสามคนก่อนชมละครเวที</dd></div>
+  <div><dt>หน้าที่</dt><dd data-ph="เขียนว่าเปรมทำอะไรบ้าง">คัดประเด็นจากบทสัมภาษณ์คนละประมาณ 20 นาที เรียงใหม่ตามอารมณ์ของเรื่อง แล้วเลือกภาพจากคลังฟุตเทจและดนตรีให้เข้ากับบุคลิกของแต่ละคน</dd></div>
+  <div><dt>ผลลัพธ์</dt><dd data-ph="เขียนความสำเร็จหรือสิ่งที่เกิดขึ้นหลังงานออก">เผยแพร่วิดีโอรายบุคคล 3 ชิ้น ส่วนโชว์รีลรวมทั้งสามคนได้รับคำตอบรับที่ดีจากผู้จัด แต่ไม่ได้เผยแพร่ เพราะแคมเปญเข้าสู่ช่วงโปรโมตส่วนอื่นของละครเวทีแล้ว</dd></div>
+ </dl>
+ <ul class="clips">
+  <li><a class="clip" href="https://www.instagram.com/p/DYjtnOeJf7m/" data-tall data-embed="https://www.instagram.com/p/DYjtnOeJf7m/embed/" target="_blank" rel="noopener"><span class="im"><img src="img/gnd-goy.jpg" width="640" height="480" loading="lazy" alt=""></span><b>เรื่องราวของก้อย</b></a><p class="cn" data-ph="เขียนไอเดียหรือหน้าที่ในคลิปนี้">ยอดถูกใจราว 176,000</p></li>
+  <li><a class="clip" href="https://www.instagram.com/p/DYoEgYTymxX/" data-tall data-embed="https://www.instagram.com/p/DYoEgYTymxX/embed/" target="_blank" rel="noopener"><span class="im"><img src="img/gnd-natty.jpg" width="640" height="480" loading="lazy" alt=""></span><b>เรื่องราวของนัตตี้</b></a><p class="cn" data-ph="เขียนไอเดียหรือหน้าที่ในคลิปนี้">ยอดถูกใจราว 22,000</p></li>
+  <li><a class="clip" href="https://www.instagram.com/p/DYvvd7kpG9j/" data-tall data-embed="https://www.instagram.com/p/DYvvd7kpG9j/embed/" target="_blank" rel="noopener"><span class="im"><img src="img/gnd-dream.jpg" width="640" height="480" loading="lazy" alt=""></span><b>เรื่องราวของดรีม</b></a><p class="cn" data-ph="เขียนไอเดียหรือหน้าที่ในคลิปนี้">ยอดถูกใจราว 43,000</p></li>
+ </ul>
+ <p class="small muted src">ยอดถูกใจจากโพสต์บน Instagram วันที่ 26 ธันวาคม 2569</p>
+</div></article>
+<article class="sheet" id="work-brands" role="dialog" aria-modal="true" aria-label="โฆษณาแบรนด์" hidden><div>
+ <div class="bk"><a class="btn alt back" data-ui href="#more">กลับไปหน้าพอร์ต</a></div>
+ <header class="sign"><div><h2>โฆษณาแบรนด์</h2><p>กำกับร่วมกับทีม Adit House</p><nav class="hops" data-ui aria-label="งานอื่น"><a href="#work-homeless">คนไร้บ้าน</a><a href="#work-daralai">ดาราลัย</a><a href="#work-brands" aria-current="page">โฆษณาแบรนด์</a><a href="#work-power">THE POWER</a><a href="#work-tinder">Tinder University</a></nav></div></header>
+ 
+ <section class="brand"><h3>Suntory VITA</h3>
+ <dl class="facts">
+  <div><dt>ไอเดีย</dt><dd data-ph="เขียนไอเดียหรือโจทย์ของงานนี้">แบรนด์ต้องการนำเสนอผลิตภัณฑ์ในฐานะของขวัญ แต่ละเรื่องใช้สถานการณ์ต่างกันเพื่อเล่าการมอบของขวัญภายในเวลาประมาณ 15 วินาที</dd></div>
+  <div><dt>หน้าที่</dt><dd data-ph="เขียนว่าเปรมทำอะไรบ้าง">คิดและนำเสนอไอเดียต่อลูกค้า กำกับ และตัดต่อ</dd></div>
+  <div><dt>ผลลัพธ์</dt><dd data-ph="เขียนความสำเร็จหรือสิ่งที่เกิดขึ้นหลังงานออก">โฆษณาหลัก 3 ชิ้น และฉบับรวม 6 วินาที 1 ชิ้น ปี 2567</dd></div>
+ </dl>
+ <ul class="clips five">
+  <li><a class="clip" href="https://youtu.be/CfPcBgIVSyo" data-tall target="_blank" rel="noopener"><span class="im"><img src="img/v/vita-1.jpg" width="576" height="720" loading="lazy" alt=""></span><b>โฆษณาชิ้นที่ 1</b></a><p class="cn" data-ph="เขียนไอเดียหรือหน้าที่ในคลิปนี้"></p></li>
+  <li><a class="clip" href="https://youtu.be/YdFmVHHdOTE" data-tall target="_blank" rel="noopener"><span class="im"><img src="img/v/vita-2.jpg" width="576" height="720" loading="lazy" alt=""></span><b>โฆษณาชิ้นที่ 2</b></a><p class="cn" data-ph="เขียนไอเดียหรือหน้าที่ในคลิปนี้"></p></li>
+  <li><a class="clip" href="https://youtu.be/_lFWvH2OhS4" data-tall target="_blank" rel="noopener"><span class="im"><img src="img/v/vita-3.jpg" width="576" height="720" loading="lazy" alt=""></span><b>โฆษณาชิ้นที่ 3</b></a><p class="cn" data-ph="เขียนไอเดียหรือหน้าที่ในคลิปนี้"></p></li>
+  <li class="wide"><a class="clip" href="https://youtu.be/-dRNmlCQa2c" target="_blank" rel="noopener"><span class="im"><img src="img/v/vita-4.jpg" width="900" height="506" loading="lazy" alt=""></span><b>ฉบับรวม 6 วินาที</b></a><p class="cn" data-ph="เขียนไอเดียหรือหน้าที่ในคลิปนี้"></p></li>
+ </ul>
+ </section>
+ <section class="brand"><h3>Rii</h3>
+ <dl class="facts">
+  <div><dt>ไอเดีย</dt><dd data-ph="เขียนไอเดียหรือโจทย์ของงานนี้"></dd></div>
+  <div><dt>หน้าที่</dt><dd data-ph="เขียนว่าเปรมทำอะไรบ้าง">พัฒนาแนวคิด กำกับ และตัดต่อคลิปโฆษณาสั้น</dd></div>
+  <div><dt>ผลลัพธ์</dt><dd data-ph="เขียนความสำเร็จหรือสิ่งที่เกิดขึ้นหลังงานออก"></dd></div>
+ </dl>
+ <ul class="clips five">
+  <li><a class="clip" href="https://www.tiktok.com/@riicotton/video/7321619255051504901" target="_blank" rel="noopener"><span class="im"><img src="img/v/rii-1.jpg" width="540" height="960" loading="lazy" alt=""></span><b>คลิปสั้น 1</b></a><p class="cn" data-ph="เขียนไอเดียหรือหน้าที่ในคลิปนี้"></p></li>
+  <li><a class="clip" href="https://www.tiktok.com/@riicotton/video/7327214601752382726" target="_blank" rel="noopener"><span class="im"><img src="img/v/rii-2.jpg" width="540" height="960" loading="lazy" alt=""></span><b>คลิปสั้น 2</b></a><p class="cn" data-ph="เขียนไอเดียหรือหน้าที่ในคลิปนี้"></p></li>
+  <li><a class="clip" href="https://youtu.be/SnXKtzUmn8A" target="_blank" rel="noopener"><span class="im"><img src="img/v/rii-3.jpg" width="405" height="720" loading="lazy" alt=""></span><b>ให้ Rii เป็นของขวัญในวันพิเศษ</b></a><p class="cn" data-ph="เขียนไอเดียหรือหน้าที่ในคลิปนี้"></p></li>
+ </ul>
+ </section>
+ <section class="brand"><h3>YukiYuki</h3>
+ <dl class="facts">
+  <div><dt>ไอเดีย</dt><dd data-ph="เขียนไอเดียหรือโจทย์ของงานนี้"></dd></div>
+  <div><dt>หน้าที่</dt><dd data-ph="เขียนว่าเปรมทำอะไรบ้าง">พัฒนาแนวคิดและกำกับคลิปโฆษณาสั้น ปี 2566</dd></div>
+  <div><dt>ผลลัพธ์</dt><dd data-ph="เขียนความสำเร็จหรือสิ่งที่เกิดขึ้นหลังงานออก"></dd></div>
+ </dl>
+ <ul class="clips five">
+  <li><a class="clip" href="https://drive.google.com/file/d/1byNNQUXQShU4UKXjqedoOyMIQ4N3Gx6B/view" data-tall data-embed="https://drive.google.com/file/d/1byNNQUXQShU4UKXjqedoOyMIQ4N3Gx6B/preview" target="_blank" rel="noopener"><span class="im"><img src="img/v/yuki-1.jpg" width="608" height="1080" loading="lazy" alt=""></span><b>คลิปสั้น</b></a><p class="cn" data-ph="เขียนไอเดียหรือหน้าที่ในคลิปนี้"></p></li>
+  <li><a class="clip" href="https://youtu.be/QY2ddEpUqo8" target="_blank" rel="noopener"><span class="im"><img src="img/v/yuki-2.jpg" width="405" height="720" loading="lazy" alt=""></span><b>น่ารักสดใสใช้ได้ทุกวัน</b></a><p class="cn" data-ph="เขียนไอเดียหรือหน้าที่ในคลิปนี้"></p></li>
+ </ul>
+ </section>
+</div></article>
+<article class="sheet" id="work-power" role="dialog" aria-modal="true" aria-label="THE POWER ศึกทรงพลัง" hidden><div>
+ <div class="bk"><a class="btn alt back" data-ui href="#more">กลับไปหน้าพอร์ต</a></div>
+ <header class="sign"><div><h2>THE POWER ศึกทรงพลัง</h2><p>รายการโทรทัศน์ทางช่อง 3 ทำกับ Ittipata ปี 2569</p><nav class="hops" data-ui aria-label="งานอื่น"><a href="#work-homeless">คนไร้บ้าน</a><a href="#work-daralai">ดาราลัย</a><a href="#work-brands">โฆษณาแบรนด์</a><a href="#work-power" aria-current="page">THE POWER</a><a href="#work-tinder">Tinder University</a></nav></div></header>
+ <dl class="facts">
+  <div><dt>ไอเดีย</dt><dd data-ph="เขียนไอเดียหรือโจทย์ของงานนี้">รายการมีทั้งการแข่งขัน เรียลลิตี้ และทอล์กโชว์ ในคลิปเบื้องหลังผมคัดช่วงสัมภาษณ์และภาพที่ช่วยเล่าความรู้สึกของผู้เข้าแข่งขัน</dd></div>
+  <div><dt>หน้าที่</dt><dd data-ph="เขียนว่าเปรมทำอะไรบ้าง">เตรียมฟุตเทจ EP.8 ครบ 5 เบรกและตัดต่อเบรก 1 ตัดสปอตโปรโมต ตัดเนื้อหาพิเศษ EP.1 และ EP.2 และใช้ AI ช่วยถอดบทสัมภาษณ์พร้อมไทม์โค้ดให้ทีมย้อนหาต้นฉบับได้</dd></div>
+  <div><dt>ผลลัพธ์</dt><dd data-ph="เขียนความสำเร็จหรือสิ่งที่เกิดขึ้นหลังงานออก">EP.8 ออกอากาศทางช่อง 3 และดูย้อนหลังได้บน AIS PLAY</dd></div>
+ </dl>
+ <ul class="clips duo">
+  <li><a class="clip" href="https://www.facebook.com/reel/2798270823889246" data-embed="https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Freel%2F2798270823889246&amp;show_text=false" target="_blank" rel="noopener"><span class="im"><img src="img/v/power-spot.jpg" width="900" height="506" loading="lazy" alt=""></span><b>สปอตโปรโมตทางช่อง 3</b></a><p class="cn" data-ph="เขียนไอเดียหรือหน้าที่ในคลิปนี้"></p></li>
+  <li><a class="clip" href="https://aisplay.ais.th/" data-out target="_blank" rel="noopener"><span class="im"><img src="img/v/power-ep8.jpg" width="760" height="428" loading="lazy" alt=""></span><b>EP.8 เบรก 1</b></a><p class="cn" data-ph="เขียนไอเดียหรือหน้าที่ในคลิปนี้">เปิด AIS PLAY แล้วค้นหา THE POWER EP.8</p></li>
+  <li><a class="clip" href="https://aisplay.ais.th/" data-out target="_blank" rel="noopener"><span class="im"><img src="img/v/power-ep1.jpg" width="900" height="507" loading="lazy" alt=""></span><b>เนื้อหาพิเศษ EP.1</b></a><p class="cn" data-ph="เขียนไอเดียหรือหน้าที่ในคลิปนี้">ตัดต่อสำหรับ AIS PLAY</p></li>
+  <li><a class="clip" href="https://aisplay.ais.th/" data-out target="_blank" rel="noopener"><span class="im"><img src="img/v/power-ep2.jpg" width="900" height="507" loading="lazy" alt=""></span><b>เนื้อหาพิเศษ EP.2</b></a><p class="cn" data-ph="เขียนไอเดียหรือหน้าที่ในคลิปนี้">ตัดต่อสำหรับ AIS PLAY</p></li>
+ </ul>
+</div></article>
+<article class="sheet" id="work-tinder" role="dialog" aria-modal="true" aria-label="Tinder University 2022" hidden><div>
+ <div class="bk"><a class="btn alt back" data-ui href="#more">กลับไปหน้าพอร์ต</a></div>
+ <header class="sign"><div><h2>Tinder University 2022</h2><p>โฆษณาจากการประกวด Tinder University ปี 2565</p><nav class="hops" data-ui aria-label="งานอื่น"><a href="#work-homeless">คนไร้บ้าน</a><a href="#work-daralai">ดาราลัย</a><a href="#work-brands">โฆษณาแบรนด์</a><a href="#work-power">THE POWER</a><a href="#work-tinder" aria-current="page">Tinder University</a></nav></div></header>
+ <dl class="facts">
+  <div><dt>ไอเดีย</dt><dd data-ph="เขียนไอเดียหรือโจทย์ของงานนี้"></dd></div>
+  <div><dt>หน้าที่</dt><dd data-ph="เขียนว่าเปรมทำอะไรบ้าง">ผู้ช่วยผู้กำกับ และตัดต่อภาพรวม</dd></div>
+  <div><dt>ผลลัพธ์</dt><dd data-ph="เขียนความสำเร็จหรือสิ่งที่เกิดขึ้นหลังงานออก">ทีมชนะเลิศ Tinder University 2022</dd></div>
+ </dl>
+ <ul class="clips solo">
+  <li><a class="clip" href="https://youtu.be/lzloxBXcAaU" target="_blank" rel="noopener"><span class="im"><img src="img/v/lzloxBXcAaU.jpg" width="640" height="360" loading="lazy" alt=""></span><b>คอมมูที่ใช่ แค่ปัดขวา</b></a><p class="cn" data-ph="เขียนไอเดียหรือหน้าที่ในคลิปนี้"></p></li>
+ </ul>
+</div></article>
 <article class="reader" id="read-santa" role="dialog" aria-modal="true" aria-label="ซานตาคลอสในวงคาราโอเกะหน้าบ้าน ทำไมคนไทยถึงอินกับเทศกาลจากทั่วโลก?" hidden><div>
 <a class="btn alt back" data-ui href="#writing">กลับไปหน้าพอร์ต</a>
 <div class="rcover rc-santa"><img src="img/c-santa.jpg" alt=""><div><h2 data-sync="t-santa">ซานตาคลอสในวงคาราโอเกะหน้าบ้าน ทำไมคนไทยถึงอินกับเทศกาลจากทั่วโลก?</h2></div></div><p class="kind muted" data-sync="k-santa">บทความไลฟ์สไตล์ เขียนเดือนธันวาคม 2569</p>
@@ -513,10 +711,11 @@ const $=(s,r=document)=>r.querySelector(s),$$=(s,r=document)=>[...r.querySelecto
 const page=$('#page'),KEY='prem-draft-v1';
 let last=null;
 
-/* ---------- หน้าอ่านงานเขียน: เปิดปิดตาม #read-... ---------- */
+/* ---------- หน้าอ่านงานเขียน #read-... และหน้าย่อยของแต่ละงาน #work-... ---------- */
+const PAGES='.reader,.sheet';
 function route(){
-  const id=location.hash.slice(1),r=id.startsWith('read-')?document.getElementById(id):null;
-  $$('.reader').forEach(x=>x.hidden=x!==r);
+  const id=location.hash.slice(1),r=/^(read|work)-/.test(id)?document.getElementById(id):null;
+  $$(PAGES).forEach(x=>x.hidden=x!==r);
   document.body.classList.toggle('reading',!!r);
   ['.skip','.top','.up','.hero','main','footer.end'].forEach(s=>{const e=$(s,page);if(e)e.inert=!!r});
   if(r){r.scrollTop=0;$('.back',r).focus({preventScroll:true})}
@@ -527,10 +726,13 @@ addEventListener('hashchange',route);
 const up=()=>$('.up',page)?.classList.toggle('on',scrollY>innerHeight);
 addEventListener('scroll',up,{passive:true});
 page.addEventListener('click',e=>{
-  const a=e.target.closest('a[href^="#read-"]');
-  if(a)last=a.closest('.cover')?.querySelector('a')||a;
+  const a=e.target.closest('a[href^="#read-"],a[href^="#work-"]');
+  if(a&&!a.closest(PAGES))last=a.closest('.cover,.w,.progs li')?.querySelector('a')||a;
 });
-addEventListener('keydown',e=>{if(e.key==='Escape'&&document.body.classList.contains('reading')&&!editing)location.hash='writing'});
+addEventListener('keydown',e=>{
+  const r=$$(PAGES).find(x=>!x.hidden);
+  if(e.key==='Escape'&&r&&!editing&&!box?.open)location.hash=$('.back',r).getAttribute('href');
+});
 
 /* ---------- เล่นคลิปในหน้า ----------
    มีไฟล์วิดีโอ (data-mp4) เล่นจากไฟล์ ไม่มีก็ฝังจากต้นทาง
@@ -540,8 +742,9 @@ const canEmbed=/^https?:$/.test(location.protocol)&&!window.claude&&!/claude(use
 function player(a){
   if(a.dataset.mp4)return{file:a.dataset.mp4};
   if(!canEmbed)return null;
-  const h=a.href;let m;
-  if(m=h.match(/^https:\/\/youtu\.be\/([\w-]{11})/))return{src:'https://www.youtube-nocookie.com/embed/'+m[1]+'?autoplay=1&rel=0&playsinline=1'};
+  const h=a.href,tall='tall' in a.dataset;let m;
+  if(a.dataset.embed)return{src:a.dataset.embed,tall};
+  if(m=h.match(/^https:\/\/youtu\.be\/([\w-]{11})/))return{src:'https://www.youtube-nocookie.com/embed/'+m[1]+'?autoplay=1&rel=0&playsinline=1',tall};
   if(m=h.match(/^https:\/\/www\.instagram\.com\/reel\/([\w-]+)/))return{src:'https://www.instagram.com/reel/'+m[1]+'/embed/',tall:1};
   return null;
 }
@@ -554,7 +757,7 @@ function play(a,p){
     box.addEventListener('close',()=>{if(!box.open)$('.stage',box).replaceChildren()});
     box.addEventListener('click',e=>{if(e.target===box||e.target.closest('button'))box.close()});
   }
-  const name=(a.querySelector('img')?.alt||a.textContent).trim(),s=$('.stage',box);
+  const name=(a.querySelector('img')?.alt||a.querySelector('b')?.textContent||a.textContent).trim(),s=$('.stage',box);
   box.setAttribute('aria-label',name);box.classList.toggle('tall',!!p.tall);$('a',box).href=a.href;
   let v;
   if(p.file){
@@ -581,7 +784,7 @@ const INLINE=new Set(['A','B','STRONG','EM','I','SPAN','BR','WBR']);
 function blocks(root,out=[]){
   for(const el of root.children){
     if(el.closest('[data-ui]')||/^(IMG|svg|SVG)$/.test(el.tagName))continue;
-    if(el.matches('.body')){out.push(el);continue}
+    if(el.matches('.body,[data-ph]')){out.push(el);continue}
     const text=[...el.childNodes].some(n=>n.nodeType===3&&n.data.trim());
     const leaf=el.textContent.trim()&&!$('img,svg,div,p,h1,h2,h3,ul,ol,li,figure',el)&&[...el.querySelectorAll('*')].every(c=>INLINE.has(c.tagName));
     const phrase=leaf&&[...el.children].every(c=>c.matches('.k,br,wbr'));
@@ -604,7 +807,7 @@ function mark(){
 function clean(){
   const c=page.cloneNode(true);unmark(c);
   $$('[inert]',c).forEach(e=>e.removeAttribute('inert'));
-  $$('.reader',c).forEach(e=>e.setAttribute('hidden',''));
+  $$(PAGES,c).forEach(e=>e.setAttribute('hidden',''));
   $$('details',c).forEach(e=>e.removeAttribute('open'));
   $$('.body',c).forEach(b=>{
     $$('*',b).forEach(e=>{
@@ -665,7 +868,7 @@ page.addEventListener('paste',e=>{
 page.addEventListener('click',e=>{
   if(!editing)return;
   const a=e.target.closest('a,summary');
-  if(a&&!a.matches('.eo,.back'))e.preventDefault();
+  if(a&&!a.matches('.eo,.back,.hops a'))e.preventDefault();
 },true);
 /* กันส่วนพับหุบเองตอนพิมพ์วรรคในหัวข้อ */
 page.addEventListener('toggle',e=>{if(editing&&!e.target.open)e.target.open=true},true);

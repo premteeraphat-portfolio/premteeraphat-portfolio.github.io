@@ -231,9 +231,9 @@ body.reading{overflow:hidden}
 
 .ch{display:flex;gap:clamp(18px,2.6vw,36px);align-items:center;margin-bottom:clamp(28px,4vw,52px)}
 .ch h2{font-size:clamp(28px,4.6vw,56px);max-width:15em}
-.km{flex:none;position:relative;width:clamp(100px,10.5vw,138px);aspect-ratio:124/140;background:url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 124 140%22%3E%3Cg stroke-linejoin=%22round%22 stroke-linecap=%22round%22%3E%3Cg stroke=%22%23fff%22 stroke-width=%2213%22 fill=%22%23fff%22%3E%3Cpath d=%22M24 122V42Q24 8 56 8h20q34 0 34 34v80z%22/%3E%3Cpath d=%22M5 130q2-13 8-16h92q8 4 12 16z%22/%3E%3C/g%3E%3Cg stroke=%22%231f2427%22 stroke-width=%224%22%3E%3Cpath d=%22M24 122V42Q24 8 58 8h16q34 0 34 34v80z%22 fill=%22%23b9c4be%22/%3E%3Cpath d=%22M12 122V42Q12 8 46 8h18q34 0 34 34v80z%22 fill=%22%23fff%22/%3E%3Cpath d=%22M12 50v-8Q12 8 46 8h18q34 0 34 34v8z%22 fill=%22%2300694b%22/%3E%3Cpath d=%22M12 50h86v8H12z%22 fill=%22%23f7e14b%22/%3E%3Cpath d=%22M5 130q1-12 6-16 2 5 3 8 3-10 9-13 0 9 3 12 3-5 7-6 0 6 1 9h46q0-6 3-9 3 4 4 6 3-10 9-13 1 8 3 12 4-6 9-7 0 9 6 17z%22 fill=%22%233fa26b%22/%3E%3C/g%3E%3Cg fill=%22%23fff%22 stroke=%22%231f2427%22 stroke-width=%222.4%22%3E%3Ccircle cx=%2285%22 cy=%22108%22 r=%224.6%22/%3E%3Ccircle cx=%2295%22 cy=%22108%22 r=%224.6%22/%3E%3Ccircle cx=%2287%22 cy=%22114%22 r=%224.6%22/%3E%3Ccircle cx=%2293%22 cy=%22114%22 r=%224.6%22/%3E%3Ccircle cx=%2290%22 cy=%22103%22 r=%224.6%22/%3E%3C/g%3E%3Ccircle cx=%2290%22 cy=%22109%22 r=%223.6%22 fill=%22%23f7e14b%22/%3E%3C/g%3E%3C/svg%3E") center/contain no-repeat;font:700 clamp(24px,2.55vw,33px)/1 var(--head);color:var(--ink);rotate:-2deg}
-.km::before{content:"พ.ศ.";position:absolute;left:9.7%;width:69.4%;top:17.5%;text-align:center;color:#fff;font-size:.62em}
-.km span{position:absolute;left:9.7%;width:69.4%;top:50%;text-align:center}
+.km{flex:none;position:relative;width:clamp(108px,11vw,146px);aspect-ratio:126/158;background:url("img/km.svg") center/contain no-repeat;font:700 clamp(22px,2.15vw,28.5px)/1 var(--head);color:var(--ink)}
+.km::before{content:"พ.ศ.";position:absolute;left:13%;width:58%;top:50.5%;text-align:center;font-size:.6em}
+.km span{position:absolute;left:13%;width:58%;top:63.5%;text-align:center}
 .play{position:relative;display:block;color:#fff;text-decoration:none;overflow:hidden;font:600 clamp(16px,1.7vw,21px)/1.4 var(--head)}
 .play img{width:100%;transition:transform .5s}
 .play:hover img{transform:scale(1.03)}
@@ -319,7 +319,7 @@ body.reading{overflow:hidden}
 .editing summary{cursor:text}
 @media(max-width:1000px){.with{grid-template-columns:minmax(0,1fr)}.posts{grid-template-columns:repeat(3,minmax(0,1fr))}.orgs{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:820px){.home .two,.page-row,.pol .grid{grid-template-columns:minmax(0,1fr)}.ten .wrap{grid-template-columns:minmax(0,1fr)}.fig.three{grid-template-columns:minmax(0,1fr)}.wall{grid-template-columns:repeat(2,minmax(0,1fr))}.wall a:nth-child(-n+2){grid-column:1/-1}.w,.w.big{grid-column:1/-1}.w.tall{grid-column:1/-1}.w.big img{height:auto}.w.tall img{height:auto;aspect-ratio:1/1}.cred .btn{margin:0}.full img{height:64vw;min-height:250px}}
-@media(max-width:480px){.ch{align-items:flex-start;gap:16px}.ch h2{font-size:26px}.dist .k{white-space:normal}.km{width:86px;font-size:21px}.dest a{grid-template-columns:26px minmax(0,1fr) 72px;gap:10px}.dest svg{width:26px}.dest img{width:72px;height:50px}.logos li{width:54px;height:54px}.logos .wide{width:108px}.orgs li{grid-template-columns:60px minmax(0,1fr);gap:4px 16px}.orgs img{width:60px;height:60px;grid-row:span 2}.yr{grid-column:2}.chula{flex-direction:column;align-items:flex-start}}
+@media(max-width:480px){.ch{align-items:flex-start;gap:16px}.ch h2{font-size:26px}.dist .k{white-space:normal}.km{width:96px;font-size:19px}.dest a{grid-template-columns:26px minmax(0,1fr) 72px;gap:10px}.dest svg{width:26px}.dest img{width:72px;height:50px}.logos li{width:54px;height:54px}.logos .wide{width:108px}.orgs li{grid-template-columns:60px minmax(0,1fr);gap:4px 16px}.orgs img{width:60px;height:60px;grid-row:span 2}.yr{grid-column:2}.chula{flex-direction:column;align-items:flex-start}}
 @media(prefers-reduced-motion:reduce){.play img{transition:none}}
 </style>
 </head>
@@ -390,7 +390,7 @@ body.reading{overflow:hidden}
 </div></section>
 
 <section class="dist" id="distance"><div class="wrap">
- <div class="ch"><div class="km"><span>2568</span></div><h2>“ต่างจังหวัดนึกฝันอยากเป็นอะไร <span class="k">ใช่ว่าจะได้เป็นกันง่าย ๆ”</span></h2></div>
+ <div class="ch"><div class="km"><span>2568</span></div><h2>“ต่างจังหวัดนึกฝัน<wbr><span class="k">อยากเป็นอะไร</span> <span class="k">ใช่ว่าจะได้เป็นกันง่าย ๆ”</span></h2></div>
  </div>
  <a class="play full" href="https://youtu.be/jYtcsE8SSkE" target="_blank" rel="noopener"><img src="img/dream.jpg" width="1280" height="720" alt="ชายหนุ่มสองคนนั่งหันหลังข้างกัน มีกีตาร์อยู่ระหว่างกลาง มองทุ่งนาและต้นตาล"><svg class="pl" viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="30"/><path d="M26 20v24l20-12z"/></svg><span>ดูตัวอย่าง ครั้งหนึ่งเคยฝันดี</span></a>
  <div class="wrap">

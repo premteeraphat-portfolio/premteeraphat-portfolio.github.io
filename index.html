@@ -154,7 +154,7 @@ blockquote+p{margin-top:16px}
 }
 @media(max-width:480px){.time li,.about .time li{grid-template-columns:minmax(0,1fr)}body{font-size:16px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
-.k{white-space:nowrap}
+.k{white-space:nowrap}@media(max-width:350px){.k{white-space:normal}}
 
 .covers{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:clamp(40px,4.5vw,60px) clamp(18px,2.4vw,32px)}
 .write .cover{grid-column:span 3}.write .cover:nth-child(-n+2){grid-column:span 6}.cover:nth-child(-n+2) .art{aspect-ratio:3/2}
@@ -228,7 +228,7 @@ body.reading{overflow:hidden}
 .player :focus-visible{outline:3px solid #fff;outline-offset:3px}
 .editing [contenteditable]:focus{outline:3px solid var(--red);outline-offset:4px}
 @media(max-width:1000px){.write .cover{grid-column:span 6}}
-@media(max-width:520px){.write .cover.cover{grid-column:1/-1}.covers{gap:44px}.write .cover .art{aspect-ratio:4/3}}
+@media(max-width:520px){.write .cover.cover{grid-column:1/-1}.covers{grid-template-columns:minmax(0,1fr);gap:44px}.a-santa span{font-size:38px;bottom:4%}.write .cover .art{aspect-ratio:4/3}}
 @media(prefers-reduced-motion:reduce){.art{transition:none}}
 
 .ch{display:flex;gap:clamp(18px,2.6vw,36px);align-items:center;margin-bottom:clamp(28px,4vw,52px)}

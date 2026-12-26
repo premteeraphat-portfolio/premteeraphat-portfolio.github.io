@@ -328,7 +328,6 @@ main>section:first-child{margin-top:clamp(28px,4vw,48px)}main>.write:first-child
 .posts img,.from>a img,.sky>a img,.aw img{width:100%;aspect-ratio:4/5;object-fit:cover}
 .pol{background:#f7e14b;color:var(--ink)}
 .pol .ch{margin-bottom:20px}.inlogo{background:#fff;padding:8px;width:clamp(76px,8vw,104px);border-radius:10px}
-.pol .ch h2{font-size:clamp(28px,3.6vw,46px)}
 .clogo{width:clamp(76px,8vw,104px);border-radius:50%}
 .wall{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-top:clamp(28px,4vw,48px)}
 .wall a:nth-child(-n+2){grid-column:span 2}
@@ -371,13 +370,10 @@ main>section:first-child{margin-top:clamp(28px,4vw,48px)}main>.write:first-child
 .way h3{font-size:20px;line-height:1.5}.way p{max-width:40em}
 .from,.sky{display:grid;gap:clamp(24px,4vw,64px);align-items:center}
 .from{grid-template-columns:minmax(0,1.7fr) minmax(0,1fr)}.sky{grid-template-columns:minmax(0,1fr) minmax(0,1.7fr)}
-:is(.from,.idea,.pgs,.sky,.tri,.mcu,.trail) h3{margin-bottom:10px}:is(.from,.idea,.pgs,.sky,.bts)>h3,:is(.from,.idea,.pgs,.sky)>div>h3{font-size:clamp(23px,2.6vw,34px)}:is(.from,.idea,.pgs,.sky) p{max-width:36em}:is(.from,.idea,.pgs,.sky,.mt,.sum) p+p{margin-top:.9em}
+:is(.from,.idea,.pgs,.sky,.tri,.mcu,.trail) h3{margin-bottom:10px}:is(.from,.idea,.pgs,.sky,.bts)>h3,:is(.from,.idea,.pgs,.sky)>div>h3{font-size:clamp(23px,2.6vw,34px)}:is(.from,.idea,.pgs,.sky) p{max-width:36em}:is(.from,.idea,.pgs,.sky,.mt,.intro,.ptx) p+p{margin-top:.9em}
 .big{display:block;font:700 clamp(34px,4.4vw,58px)/1.2 var(--head)}
 .trail{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(16px,2vw,28px);margin-top:clamp(20px,3vw,36px)}
 .trail>li:first-child{grid-column:span 2}.trail .ph{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(0,1fr);gap:clamp(16px,2vw,28px);margin-bottom:18px}.trail img{width:100%;aspect-ratio:9/16;object-fit:cover;border-radius:10px}
-.trail h3{font-size:22px}
-.sum{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,64px);margin-top:clamp(36px,4vw,56px);padding-top:clamp(20px,2.4vw,32px);border-top:2px solid var(--ink)}
-.sum .small{margin-top:12px}.sum .btn{margin-top:20px}
 .side{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(32px,5vw,72px);align-items:start}
 .side .lede{margin-block:20px 12px}.side .course{margin-top:14px}
 .side .way{margin:0}.side .way>li{grid-template-columns:40px minmax(0,1fr)}.side .way p{grid-column:2}
@@ -386,9 +382,9 @@ main>section:first-child{margin-top:clamp(28px,4vw,48px)}main>.write:first-child
 .story{padding-bottom:0}.life{margin-block:clamp(24px,3vw,40px) clamp(56px,7vw,96px)}
 .life>div{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2.4fr);gap:6px clamp(24px,4vw,56px);padding-block:20px;border-top:1px solid #cdd4d0}.life>div:first-child{border-top:2px solid var(--ink)}
 .life h3{font-size:21px;line-height:1.55}.life p{font-size:18px;max-width:38em}.life .tri b{display:block;font:700 19px/1.5 var(--head);color:var(--green)}.life .tri span{display:block;font-size:16px;line-height:1.7}
-@media(max-width:820px){.duet{grid-template-columns:repeat(2,minmax(0,1fr))}.tell{grid-column:1/-1;padding:0}.from,.sky,.mcu,.side,.sum,.tri{grid-template-columns:minmax(0,1fr)}.from>a,.sky>a{max-width:340px}.trail{grid-template-columns:repeat(2,minmax(0,1fr))}.w,.w:nth-child(-n+3){grid-column:span 6}}
+@media(max-width:820px){.duet{grid-template-columns:repeat(2,minmax(0,1fr))}.tell{grid-column:1/-1;padding:0}.from,.sky,.mcu,.side,.tri{grid-template-columns:minmax(0,1fr)}.from>a,.sky>a{max-width:340px}.trail{grid-template-columns:repeat(2,minmax(0,1fr))}.w,.w:nth-child(-n+3){grid-column:span 6}}
 @media(min-width:521px) and (max-width:820px){.progs li{grid-row:auto;grid-template:none/repeat(2,minmax(0,1fr))}.progs li>:not(.clip){grid-column:1/-1}}
-@media(max-width:520px){.from>a,.sky>a{max-width:none}.duet{grid-template-columns:minmax(0,1fr);gap:36px}.way>li{grid-template-columns:40px minmax(0,1fr);gap:2px 16px}.way p{grid-column:2}.life>div{grid-template-columns:minmax(0,1fr)}.trail{gap:28px}.trail>li{grid-column:1/-1!important}.trail>li+li{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr);gap:16px}.trail>li+li .ph{margin:0;align-self:start}.w.w{grid-column:1/-1}.mos{gap:18px}.w>a:first-child{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr);gap:14px;align-items:center}.w .tx{margin:0;font-size:15px}.w b{font-size:18px}.w .ct{left:6px;bottom:6px;font-size:14px;padding:3px 9px}.four{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:520px){.from>a,.sky>a{max-width:none}.duet{grid-template-columns:minmax(0,1fr);gap:36px}.way>li{grid-template-columns:40px minmax(0,1fr);gap:2px 16px}.way p{grid-column:2}.life>div{grid-template-columns:minmax(0,1fr)}.trail{gap:44px}.trail>li{grid-column:1/-1!important}.trail>li+li{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:14px 16px}.trail>li+li .ph{margin:0}.trail>li+li .pth{align-self:end;border:0;padding:0}.trail>li+li .ptx{grid-column:1/-1}.w.w{grid-column:1/-1}.mos{gap:18px}.w>a:first-child{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr);gap:14px;align-items:center}.w .tx{margin:0;font-size:15px}.w b{font-size:18px}.w .ct{left:6px;bottom:6px;font-size:14px;padding:3px 9px}.four{grid-template-columns:minmax(0,1fr)}}
 /* ถ่างจังหวัด: โครงการเดียว สามสื่อ (บรีฟ 27 ธ.ค. 2569) */
 .dist{--gap:clamp(44px,5.4vw,72px)}.dist .wrap>:is(.from,.idea,.movie,.pgs,.sky,.bts){margin-top:var(--gap)}.dist [id]{scroll-margin-top:24px}
 .lab{font:600 17px/1.5 var(--head);color:var(--green);margin-bottom:4px}
@@ -410,6 +406,18 @@ main>section:first-child{margin-top:clamp(28px,4vw,48px)}main>.write:first-child
 @media(max-width:820px){.from,.idea,.movie,.pgs,.sky{grid-template-columns:minmax(0,1fr)}.from>a,.sky>a{max-width:440px}.sky>div{order:-1}.idea{gap:18px}.idea .wm{width:170px}}
 @media(max-width:620px){.mh h3 span{display:block}.dist .ch .lab{font-size:14px;white-space:nowrap}.aw{grid-template-columns:minmax(0,1fr)}
 .fan svg{display:none}.hub{margin:0;text-align:left}.fan ul{grid-template-columns:minmax(0,1fr);gap:0;margin-left:26px}.fan li{position:relative;text-align:left;padding:18px 0 0 26px}.fan li::before,.fan li::after{content:"";position:absolute;left:0;background:var(--green)}.fan li::before{top:0;bottom:0;width:2px}.fan li:last-child::before{bottom:auto;height:62px}.fan li::after{top:61px;width:26px;height:2px}.fan li:first-child::after{top:59px;height:6px}.fan li p{margin-top:6px}}
+/* อินการเมือง: ช่อง TikTok ที่ทำเอง (บรีฟ 27 ธ.ค. 2569) */
+.nm{font:700 clamp(28px,3.3vw,42px)/1.3 var(--head)}.pol .ch{margin-bottom:clamp(20px,2.6vw,34px)}.pol .lab{color:#00573e}.pol .ch .lab{margin:0}
+.pol h2{font-size:clamp(29px,5.3vw,66px);line-height:1.32;text-wrap:wrap}
+.intro{display:grid;grid-template-columns:minmax(0,1.7fr) minmax(0,1fr);gap:clamp(28px,5vw,80px);align-items:center;margin-top:clamp(20px,2.6vw,34px)}.intro p{max-width:36em}
+.res{border-left:2px solid var(--ink);padding-left:clamp(20px,2.6vw,36px)}.res .fig{display:grid;gap:18px;margin:0}.res .fig b{display:block;font-size:clamp(40px,4.6vw,58px);line-height:1.2}.res .small{margin-top:14px}
+.hd{font-size:clamp(23px,2.6vw,34px);margin-top:clamp(44px,5.4vw,72px)}
+.trail .ph a{position:relative}.ph span{position:absolute;left:10px;bottom:10px;background:var(--green);color:#fff;font:600 15px/1.4 var(--head);padding:4px 11px;border-radius:7px;box-shadow:inset 0 0 0 2px var(--green),inset 0 0 0 3.5px #fff}
+.pth{border-top:2px solid var(--ink);padding-top:12px}.trail .pth h3{font-size:22px;line-height:1.4}.ptx{font-size:16px;line-height:1.75}.trail>li:first-child .ptx{max-width:36em}
+.note{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:18px 40px;margin-top:clamp(32px,4vw,52px);padding-top:clamp(18px,2.2vw,28px);border-top:2px solid var(--ink)}.note p{max-width:40em}
+@media(max-width:820px){.intro{grid-template-columns:minmax(0,1fr)}.res{border-left:0;padding-left:0}.res .fig{grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}.res .fig b{font-size:clamp(26px,8.4vw,52px)}}
+@media(max-width:520px){.nm{font-size:clamp(19px,5.6vw,24px)}.pol h2{font-size:min(29px,7.3vw)}.trail .pth h3{font-size:clamp(18px,5.6vw,22px)}}
+@media(max-width:360px){.dist .ch .lab{white-space:normal}}
 </style>
 <style data-k id="custom">
 #page [data-c=cnnmzo3][data-c=cnnmzo3]{background:#fff!important}
@@ -574,17 +582,27 @@ main>section:first-child{margin-top:clamp(28px,4vw,48px)}main>.write:first-child
 </div></section>
 
 <section class="pol" id="politics"><div class="wrap">
- <div class="ch"><img class="inlogo" src="img/logo/in.png" alt="โลโก้อินการเมือง" loading="lazy"><h2>ทำการเมืองเป็นเรื่องสนุก</h2></div>
- <ol class="trail">
-  <li><div class="ph"><a href="https://www.instagram.com/reel/DFc4BWLyYwz/" target="_blank" rel="noopener"><img src="img/p-vote.jpg" loading="lazy" alt="คลิป ชวนกลับบ้านไปเลือกตั้ง อบจ. 1 กุมภาพันธ์ 2568"></a><a href="https://www.instagram.com/reel/DFfTki8SFSA/" target="_blank" rel="noopener"><img src="img/p-mystery.jpg" loading="lazy" alt="คลิป คดีปริศนาเลือกตั้ง อบจ. เปรมพูดหน้ากล้อง"></a></div><div><h3>เริ่มจากชวนคนไปเลือก อบจ.</h3><p>ปี 2568 ตอนทำถ่างจังหวัด ผมทำคลิปชวนคนกลับบ้านไปเลือกตั้ง อบจ. และตั้งคำถามกับวันเลือกตั้งและการใช้สิทธินอกพื้นที่ ปี 2569 ผมใช้ช่องเดิมทำต่อคนเดียวในชื่ออินการเมือง คิด เขียน ถ่าย ตัดต่อ และพูดเองทั้งหมด</p></div></li>
-  <li><div class="ph"><a href="https://www.tiktok.com/@inthaipolitics/video/7603250688935644423" target="_blank" rel="noopener"><img src="img/in1.jpg" width="540" height="960" loading="lazy" alt="คลิปจัดอันดับพรรคการเมือง เปรมมองกล้องขณะมีชื่อพรรคปรากฏเหนือศีรษะ"></a></div><div><h3>จัดอันดับพรรคการเมือง</h3><p>เอาคลิปจัดอันดับสิ่งที่ชอบ มาใช้กับพรรคการเมือง พร้อมบอกเหตุผล อัดสดตามเทรนด์แล้วตัดด้วยมีม ยอดชมกว่าแปดแสน</p></div></li>
-  <li><div class="ph"><a href="https://www.tiktok.com/@inthaipolitics/video/7604890177521175816" target="_blank" rel="noopener"><img src="img/in3.jpg" width="540" height="960" loading="lazy" alt="คลิป ยอมรับผลเลือกตั้งได้ แต่ยอมรับการโกงเลือกตั้งไม่ได้ เปรมพูดหน้ากล้อง"></a></div><div><h3>เรียกร้องให้นับคะแนนใหม่</h3><p>หลังเลือกตั้ง ผมทำคลิปรณรงค์ด้วยจังหวะปลุกเร้า ข้อสงสัยเรื่องคะแนนในคลิปเป็นข้อสังเกตของผมเอง</p></div></li>
- </ol>
- <div class="sum">
-  <div><ul class="fig"><li><b>821,100</b><span>ยอดชมคลิปจัดอันดับพรรค</span></li><li><b>116,800</b><span>ถูกใจทั้งช่อง</span></li></ul><p class="small">ตัวเลขโดยประมาณ ธันวาคม 2569</p></div>
-  <div><p>ผมมีจุดยืนทางการเมืองของตัวเอง เนื้อหาในช่องเป็นความเห็นส่วนตัว ผมทำเองโดยไม่มีพรรคไหนจ้างหรือกำกับ</p><p data-ph="ถ้าอยากบอกจุดยืนให้ชัดกว่านี้ เขียนเพิ่มตรงนี้"></p>
-  <a class="btn" href="https://www.tiktok.com/@inthaipolitics" target="_blank" rel="noopener">เปิดช่อง @inthaipolitics</a></div>
+ <div class="ch"><img class="inlogo" src="img/logo/in.png" alt="โลโก้อินการเมือง" loading="lazy"><div><p class="nm">อินการเมือง</p><p class="lab">Independent TikTok Channel · พ.ศ. 2568–2569</p></div></div>
+ <h2>การเมืองเป็นเรื่องของทุกคน<br>แล้วทำไมมันจะเป็น<wbr><span class="k">เรื่องสนุก</span><wbr><span class="k">ไม่ได้ล่ะ?</span></h2>
+ <div class="intro">
+  <div><p>ผมเป็นคนหนึ่งที่อินกับการเมือง<span class="k">พอ ๆ</span> กับที่อินกับภาพยนตร์ เพลง หรือเรื่อง<span class="k">สนุก ๆ</span> บนอินเทอร์เน็ต เลยอยากลองหยิบวิธีการเล่าเรื่องที่เราคุ้นเคยในชีวิตประจำวัน มาใช้เล่าเรื่องการเมืองดูบ้าง</p>
+   <p>อินการเมืองคือช่อง TikTok ที่ผมใช้ทดลองเล่าเรื่องการเมืองผ่านอารมณ์ขัน มีม <span class="k">เทรนด์</span>บนโลกออนไลน์ ไปจนถึงการ<span class="k">ตั้งคำถาม</span>และแสดง<span class="k">ความคิดเห็น</span>ต่อเหตุการณ์ที่กำลังเกิดขึ้นในสังคม</p>
+   <p>เป็นพื้นที่ที่ผมได้ลองทำทุกอย่างด้วย<span class="k">ตัวเอง</span> ตั้งแต่คิดประเด็น เขียนบท ถ่ายทำ <span class="k">ตัดต่อ</span> ไปจนถึงการเป็นคนเล่าเรื่องหน้ากล้อง</p></div>
+  <div class="res"><ul class="fig"><li><b>821,100</b><span>ยอดชมคลิปจัดอันดับพรรคการเมือง</span></li><li><b>116,800</b><span>ยอดถูกใจสะสมทั้งช่อง</span></li></ul><p class="small">ข้อมูลโดยประมาณ ณ ธันวาคม 2569</p></div>
  </div>
+ <h3 class="hd">จากประเด็นการเมือง สู่คอนเทนต์บน TikTok</h3>
+ <ol class="trail">
+  <li><div class="ph"><a href="https://www.instagram.com/reel/DFc4BWLyYwz/" target="_blank" rel="noopener"><img src="img/p-vote.jpg" loading="lazy" alt="คลิป ชวนกลับบ้านไปเลือกตั้ง อบจ. 1 กุมภาพันธ์ 2568"><span>ดูคลิป</span></a><a href="https://www.instagram.com/reel/DFfTki8SFSA/" target="_blank" rel="noopener"><img src="img/p-mystery.jpg" loading="lazy" alt="คลิป คดีปริศนาเลือกตั้ง อบจ. เปรมพูดหน้ากล้อง"><span>ดูคลิป</span></a></div>
+   <div class="pth"><p class="lab">Civic Communication</p><h3>ชวนกลับบ้านไปใช้สิทธิ์</h3></div>
+   <div class="ptx"><p>จุดเริ่มต้นมาจากช่วงที่ผมกำลังทำโครงการ<span class="k">ถ่างจังหวัด</span>ในปี 2568 ผมสนใจว่าการเลือกตั้งท้องถิ่นมีความหมายต่อชีวิตของคนต่างจังหวัดอย่างไร จึงลองทำคลิปชวนคนกลับบ้านไปเลือกตั้ง อบจ. พร้อม<span class="k">ตั้งคำถาม</span>ถึงเงื่อนไขที่ทำให้การออกไปใช้สิทธิ์ของแต่ละคนไม่ง่ายเท่ากัน</p><p>จากคลิปเหล่านั้น ผมนำช่องเดิมมาพัฒนาต่อเป็นอินการเมืองในปี 2569</p></div></li>
+  <li><div class="ph"><a href="https://www.tiktok.com/@inthaipolitics/video/7603250688935644423" target="_blank" rel="noopener"><img src="img/in1.jpg" width="540" height="960" loading="lazy" alt="คลิปจัดอันดับพรรคการเมือง เปรมมองกล้องขณะมีชื่อพรรคปรากฏเหนือศีรษะ"><span>ดูบน TikTok</span></a></div>
+   <div class="pth"><p class="lab">Trend Adaptation</p><h3>ถ้าเราจัดอันดับพรรคการเมืองเหมือนจัดอันดับของโปรด?</h3></div>
+   <div class="ptx"><p>ผมลองหยิบ<span class="k">เทรนด์</span>การจัดอันดับสิ่งที่ชอบบน TikTok มาใช้กับพรรคการเมือง พร้อมเล่าเหตุผลประกอบในแบบของ<span class="k">ตัวเอง</span> ใช้จังหวะการพูดและมีมช่วยสร้างความสนุกให้กับคลิป</p><p>เป็นการทดลองนำภาษาของอินเทอร์เน็ตมาใช้เล่าเรื่องการเมืองที่ได้รับ<span class="k">ผลตอบรับ</span>เกิน<span class="k">ความคาดหมาย</span> ด้วยยอดชมกว่า 8 แสนครั้ง</p></div></li>
+  <li><div class="ph"><a href="https://www.tiktok.com/@inthaipolitics/video/7604890177521175816" target="_blank" rel="noopener"><img src="img/in3.jpg" width="540" height="960" loading="lazy" alt="คลิป ยอมรับผลเลือกตั้งได้ แต่ยอมรับการโกงเลือกตั้งไม่ได้ เปรมพูดหน้ากล้อง"><span>ดูบน TikTok</span></a></div>
+   <div class="pth"><p class="lab">Social Commentary</p><h3>เมื่อเรื่องการเมืองไม่ใช่เรื่องตลกเสมอไป</h3></div>
+   <div class="ptx"><p>นอกจากคอนเทนต์<span class="k">สนุก ๆ</span> ผมยังใช้ช่องนี้เป็นพื้นที่<span class="k">ตั้งคำถาม</span>และแสดง<span class="k">ความคิดเห็น</span>ต่อเหตุการณ์ทางการเมือง</p><p>อย่างคลิปหลังการเลือกตั้งที่ผม<span class="k">เรียกร้อง</span>ให้มีการนับคะแนนใหม่ โดยนำ<span class="k">ข้อสงสัย</span>ของ<span class="k">ตัวเอง</span>มาถ่ายทอด<span class="k">ผ่านการ</span>พูดหน้ากล้องและการ<span class="k">ตัดต่อ</span>ที่เน้นจังหวะทางอารมณ์</p></div></li>
+ </ol>
+ <div class="note"><p class="small">อินการเมืองเป็นช่องอิสระที่นำเสนอความคิดเห็นส่วนตัวของผม โดยไม่ได้รับการว่าจ้างหรือกำกับจากพรรคการเมือง</p><a class="btn" href="https://www.tiktok.com/@inthaipolitics" target="_blank" rel="noopener">เปิดช่อง @inthaipolitics</a></div>
 </div></section>
 
 <section class="less" id="homeless"><div class="wrap">

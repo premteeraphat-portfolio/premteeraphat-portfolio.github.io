@@ -284,7 +284,6 @@ body:has(.sheet:not([hidden])) .fmt{display:none}
 .play .pl{position:absolute;left:50%;top:50%;width:clamp(64px,8vw,104px);translate:-50% -50%}
 .pl circle{fill:var(--green);stroke:#fff;stroke-width:3}.pl path{fill:#fff}
 .play>span{position:absolute;left:0;bottom:0;background:var(--green);padding:10px 18px;border-top-right-radius:10px}
-.full img{height:min(82vh,56vw);min-height:320px;object-fit:cover}
 .dest a{grid-template-columns:34px minmax(0,1fr) 92px}
 .dest img{width:92px;height:54px;object-fit:cover;object-position:50% 30%;border-radius:6px;border:2px solid #fff}
 .with{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:16px 28px;align-items:center;padding-block:28px clamp(40px,5vw,64px);font-family:var(--head);font-size:18px}
@@ -323,15 +322,10 @@ main>section:first-child{margin-top:clamp(28px,4vw,48px)}main>.write:first-child
 .more-d summary:focus-visible{outline:3px solid var(--red);outline-offset:3px}
 .more-d dl.case{margin-top:12px}
 .dist{padding-bottom:clamp(56px,7vw,96px)}
-.dist .ch h2{color:var(--red)}
-.cred{display:flex;flex-wrap:wrap;gap:20px clamp(28px,5vw,72px);align-items:center;margin-top:28px}
-.cred b{display:block;font:700 clamp(20px,2vw,25px)/1.5 var(--head)}
-.cred .btn{margin-left:auto}
-.page-row{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.7fr);gap:clamp(24px,4vw,64px);margin-block:clamp(48px,6vw,80px);align-items:start}
-.pg{display:grid;gap:18px;justify-items:start}.wm{width:min(240px,100%)}
-.posts a,.from>a,.sky>a,.won>a,.ph a{display:block;transition:filter .2s}:is(.posts,.from,.sky,.won,.ph) a:hover{filter:brightness(1.08)}
-.posts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;width:100%}
-.posts img,.from>a img,.sky>a img,.won>a img{width:100%;aspect-ratio:4/5;object-fit:cover}
+.wm{width:min(240px,100%)}
+.posts a,.from>a,.sky>a,.aw a,.ph a{display:block;transition:filter .2s}:is(.posts,.from,.sky,.aw,.ph) a:hover{filter:brightness(1.08)}
+.posts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;width:100%}.pgs .posts>:first-child{grid-area:span 2/span 2}.pgs .posts>:first-child img{height:100%}
+.posts img,.from>a img,.sky>a img,.aw img{width:100%;aspect-ratio:4/5;object-fit:cover}
 .pol{background:#f7e14b;color:var(--ink)}
 .pol .ch{margin-bottom:20px}.inlogo{background:#fff;padding:8px;width:clamp(76px,8vw,104px);border-radius:10px}
 .pol .ch h2{font-size:clamp(28px,3.6vw,46px)}
@@ -358,8 +352,8 @@ main>section:first-child{margin-top:clamp(28px,4vw,48px)}main>.write:first-child
 .tools img{width:46px;height:46px}
 .editing summary{cursor:text}
 @media(max-width:1000px){.with{grid-template-columns:minmax(0,1fr)}.orgs{grid-template-columns:minmax(0,1fr)}}
-@media(max-width:820px){.home .two,.page-row{grid-template-columns:minmax(0,1fr)}.fig.three{grid-template-columns:minmax(0,1fr)}.wall{grid-template-columns:repeat(2,minmax(0,1fr))}.wall a:nth-child(-n+2){grid-column:1/-1}.cred .btn{margin:0}.full img{height:64vw;min-height:250px}}
-@media(max-width:480px){.ch{align-items:flex-start;gap:16px}.ch h2{font-size:26px}.dist .k{white-space:normal}.km{font-size:25px}.dest a{grid-template-columns:26px minmax(0,1fr) 72px;gap:10px}.dest svg{width:26px}.dest img{width:72px;height:50px}.logos li{width:54px;height:54px}.logos .wide{width:108px}.orgs li{grid-template-columns:60px minmax(0,1fr);gap:4px 16px}.orgs img{width:60px;height:60px;grid-row:span 2}.yr{grid-column:2}.chula{flex-direction:column;align-items:flex-start}}
+@media(max-width:820px){.home .two{grid-template-columns:minmax(0,1fr)}.fig.three{grid-template-columns:minmax(0,1fr)}.wall{grid-template-columns:repeat(2,minmax(0,1fr))}.wall a:nth-child(-n+2){grid-column:1/-1}}
+@media(max-width:480px){.ch{align-items:flex-start;gap:16px}.ch h2{font-size:26px}.km{font-size:25px}.dest a{grid-template-columns:26px minmax(0,1fr) 72px;gap:10px}.dest svg{width:26px}.dest img{width:72px;height:50px}.logos li{width:54px;height:54px}.logos .wide{width:108px}.orgs li{grid-template-columns:60px minmax(0,1fr);gap:4px 16px}.orgs img{width:60px;height:60px;grid-row:span 2}.yr{grid-column:2}.chula{flex-direction:column;align-items:flex-start}}
 @media(prefers-reduced-motion:reduce){.play img{transition:none}}
 /* เรียงตามแผน 26 ธ.ค. 2569 */
 .rest{margin-top:clamp(32px,4vw,52px)}.rest summary{list-style:none;width:fit-content;cursor:pointer;border-radius:9px}.rest summary::-webkit-details-marker{display:none}.rest summary:focus-visible{outline:3px solid var(--red);outline-offset:3px}
@@ -375,10 +369,9 @@ main>section:first-child{margin-top:clamp(28px,4vw,48px)}main>.write:first-child
 .way>li::before{content:counter(way);width:40px;height:40px;display:grid;place-items:center;border-radius:9px;background:var(--green);box-shadow:inset 0 0 0 2px var(--green),inset 0 0 0 3.5px #fff;color:#fff;font:700 20px/1 var(--head)}
 .way>li:not(:last-child)::after{content:"";position:absolute;left:18px;width:4px;top:50px;bottom:2px;background:repeating-linear-gradient(currentColor 0 9px,transparent 9px 17px);opacity:.55}
 .way h3{font-size:20px;line-height:1.5}.way p{max-width:40em}
-.from,.sky,.won{display:grid;gap:clamp(24px,4vw,64px);align-items:center}
-.from{grid-template-columns:minmax(0,1.7fr) minmax(0,1fr)}.sky{grid-template-columns:minmax(0,1fr) minmax(0,1.7fr);margin-top:clamp(56px,7vw,96px)}
-.won{grid-template-columns:minmax(0,1.4fr) repeat(2,minmax(0,1fr));gap:clamp(12px,1.6vw,20px);margin-top:clamp(40px,5vw,64px)}
-:is(.from,.sky,.won,.tri,.mcu,.trail) h3{margin-bottom:10px}:is(.from,.sky,.won) h3{font-size:clamp(23px,2.6vw,34px)}:is(.from,.sky,.won) p{max-width:36em}:is(.from,.sky,.won,.sum) p+p{margin-top:.9em}
+.from,.sky{display:grid;gap:clamp(24px,4vw,64px);align-items:center}
+.from{grid-template-columns:minmax(0,1.7fr) minmax(0,1fr)}.sky{grid-template-columns:minmax(0,1fr) minmax(0,1.7fr)}
+:is(.from,.idea,.pgs,.sky,.tri,.mcu,.trail) h3{margin-bottom:10px}:is(.from,.idea,.pgs,.sky,.bts)>h3,:is(.from,.idea,.pgs,.sky)>div>h3{font-size:clamp(23px,2.6vw,34px)}:is(.from,.idea,.pgs,.sky) p{max-width:36em}:is(.from,.idea,.pgs,.sky,.mt,.sum) p+p{margin-top:.9em}
 .big{display:block;font:700 clamp(34px,4.4vw,58px)/1.2 var(--head)}
 .trail{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(16px,2vw,28px);margin-top:clamp(20px,3vw,36px)}
 .trail>li:first-child{grid-column:span 2}.trail .ph{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(0,1fr);gap:clamp(16px,2vw,28px);margin-bottom:18px}.trail img{width:100%;aspect-ratio:9/16;object-fit:cover;border-radius:10px}
@@ -393,9 +386,30 @@ main>section:first-child{margin-top:clamp(28px,4vw,48px)}main>.write:first-child
 .story{padding-bottom:0}.life{margin-block:clamp(24px,3vw,40px) clamp(56px,7vw,96px)}
 .life>div{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2.4fr);gap:6px clamp(24px,4vw,56px);padding-block:20px;border-top:1px solid #cdd4d0}.life>div:first-child{border-top:2px solid var(--ink)}
 .life h3{font-size:21px;line-height:1.55}.life p{font-size:18px;max-width:38em}.life .tri b{display:block;font:700 19px/1.5 var(--head);color:var(--green)}.life .tri span{display:block;font-size:16px;line-height:1.7}
-@media(max-width:820px){.duet{grid-template-columns:repeat(2,minmax(0,1fr))}.tell{grid-column:1/-1;padding:0}.from,.sky,.mcu,.side,.sum,.tri{grid-template-columns:minmax(0,1fr)}.from>a,.sky>a{max-width:340px}.won{grid-template-columns:repeat(2,minmax(0,1fr))}.won>div{grid-column:1/-1;margin-bottom:8px}.trail{grid-template-columns:repeat(2,minmax(0,1fr))}.w,.w:nth-child(-n+3){grid-column:span 6}}
+@media(max-width:820px){.duet{grid-template-columns:repeat(2,minmax(0,1fr))}.tell{grid-column:1/-1;padding:0}.from,.sky,.mcu,.side,.sum,.tri{grid-template-columns:minmax(0,1fr)}.from>a,.sky>a{max-width:340px}.trail{grid-template-columns:repeat(2,minmax(0,1fr))}.w,.w:nth-child(-n+3){grid-column:span 6}}
 @media(min-width:521px) and (max-width:820px){.progs li{grid-row:auto;grid-template:none/repeat(2,minmax(0,1fr))}.progs li>:not(.clip){grid-column:1/-1}}
 @media(max-width:520px){.from>a,.sky>a{max-width:none}.duet{grid-template-columns:minmax(0,1fr);gap:36px}.way>li{grid-template-columns:40px minmax(0,1fr);gap:2px 16px}.way p{grid-column:2}.life>div{grid-template-columns:minmax(0,1fr)}.trail{gap:28px}.trail>li{grid-column:1/-1!important}.trail>li+li{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr);gap:16px}.trail>li+li .ph{margin:0;align-self:start}.w.w{grid-column:1/-1}.mos{gap:18px}.w>a:first-child{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr);gap:14px;align-items:center}.w .tx{margin:0;font-size:15px}.w b{font-size:18px}.w .ct{left:6px;bottom:6px;font-size:14px;padding:3px 9px}.four{grid-template-columns:minmax(0,1fr)}}
+/* ถ่างจังหวัด: โครงการเดียว สามสื่อ (บรีฟ 27 ธ.ค. 2569) */
+.dist{--gap:clamp(44px,5.4vw,72px)}.dist .wrap>:is(.from,.idea,.movie,.pgs,.sky,.bts){margin-top:var(--gap)}.dist [id]{scroll-margin-top:24px}
+.lab{font:600 17px/1.5 var(--head);color:var(--green);margin-bottom:4px}
+.dist .ch{margin-bottom:clamp(16px,2vw,26px)}.dist .ch h2{font-size:clamp(46px,8.4vw,104px);line-height:1.2}
+.hook{font:700 clamp(23px,3.3vw,40px)/1.4 var(--head);color:var(--red);text-wrap:balance}.hook+.lede{margin-top:12px}
+.idea{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.7fr);gap:clamp(24px,4vw,64px);align-items:center}
+.fan{max-width:1000px;margin:clamp(32px,4vw,48px) auto 0}
+.hub{width:fit-content;margin-inline:auto;padding:12px 26px 13px;border-radius:12px;background:var(--green);box-shadow:inset 0 0 0 3px var(--green),inset 0 0 0 5px #fff;color:#fff;font:600 16px/1.5 var(--head);text-align:center}.hub b{display:block;font-size:24px;line-height:1.35}
+.fan svg{display:block;overflow:visible;stroke-linecap:round;width:100%;height:64px;fill:none;stroke:var(--green);stroke-width:2}.fan path{vector-effect:non-scaling-stroke}.fan path:first-child{stroke-width:6}
+.fan ul{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(14px,2vw,24px)}.fan li{text-align:center}
+.fan li a{display:grid;align-content:center;min-height:88px;padding:12px 14px;border:2px solid var(--green);border-radius:12px;font-family:var(--head);line-height:1.4;text-decoration:none}.fan li:first-child a{border-width:6px;padding:8px 10px}.fan a:hover b{text-decoration:underline}
+.fan small{font-size:15px;color:var(--soft)}.fan li b{font-size:21px}.fan li p{font-size:16px;line-height:1.65;margin-top:10px;text-wrap:balance}
+.movie{display:grid;grid-template-columns:minmax(0,2.1fr) minmax(0,1fr);gap:clamp(20px,2.6vw,36px) clamp(24px,3.2vw,48px);align-items:start}.mh,.aw{grid-column:1/-1}
+.mh h3{font-size:clamp(32px,5vw,60px);line-height:1.25;margin-top:10px}.mh h3 span{font-size:.5em;font-weight:600;color:var(--soft);white-space:nowrap}
+.movie .play img{aspect-ratio:16/9;object-fit:cover}.role{font:600 20px/1.5 var(--head)}.role b{display:block;font-size:16px;color:var(--green)}.mt .btn{margin-top:18px}
+.aw{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(20px,3vw,44px);padding-top:clamp(18px,2.2vw,28px);border-top:2px solid var(--ink)}.aw li{display:grid;grid-template-columns:clamp(96px,11vw,132px) minmax(0,1fr);gap:20px;align-items:center}.aw h3{font-size:clamp(20px,2vw,25px);margin-bottom:4px}
+.pgs{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(24px,4vw,64px);align-items:center}:is(.pgs,.sky)>div>.btn{margin-top:22px}
+.bts .more-d{margin-top:10px}.bts .more-d[open]{margin-bottom:28px}
+@media(max-width:820px){.from,.idea,.movie,.pgs,.sky{grid-template-columns:minmax(0,1fr)}.from>a,.sky>a{max-width:440px}.sky>div{order:-1}.idea{gap:18px}.idea .wm{width:170px}}
+@media(max-width:620px){.mh h3 span{display:block}.dist .ch .lab{font-size:14px;white-space:nowrap}.aw{grid-template-columns:minmax(0,1fr)}
+.fan svg{display:none}.hub{margin:0;text-align:left}.fan ul{grid-template-columns:minmax(0,1fr);gap:0;margin-left:26px}.fan li{position:relative;text-align:left;padding:18px 0 0 26px}.fan li::before,.fan li::after{content:"";position:absolute;left:0;background:var(--green)}.fan li::before{top:0;bottom:0;width:2px}.fan li:last-child::before{bottom:auto;height:62px}.fan li::after{top:61px;width:26px;height:2px}.fan li:first-child::after{top:59px;height:6px}.fan li p{margin-top:6px}}
 </style>
 <style data-k id="custom">
 #page [data-c=cnnmzo3][data-c=cnnmzo3]{background:#fff!important}
@@ -488,43 +502,75 @@ main>section:first-child{margin-top:clamp(28px,4vw,48px)}main>.write:first-child
 </div></section>
 
 <section class="dist" id="distance"><div class="wrap">
- <div class="ch"><div class="km"><span>2568</span></div><h2>“ต่างจังหวัดนึกฝัน<wbr><span class="k">อยากเป็นอะไร</span> <span class="k">ใช่ว่าจะได้เป็นกันง่าย ๆ”</span></h2></div>
+ <div class="ch"><div class="km"><span>2568</span></div><div><p class="lab">TRANSMEDIA STORYTELLING</p><h2>ถ่างจังหวัด</h2></div></div>
+ <p class="hook">“ต่างจังหวัดนึกฝัน<wbr><span class="k">อยากเป็นอะไร</span> <span class="k">ใช่ว่าจะได้เป็นกันง่าย ๆ”</span></p>
+ <p class="lede">โครงการปริญญานิพนธ์ที่สำรวจความเหลื่อมล้ำของโอกาสในชีวิต ผ่านภาพยนตร์และการเล่าเรื่องข้ามสื่อ</p>
  <div class="from">
-  <div><h3>เพื่อนที่โตมาด้วยกัน</h3>
-   <p>เพื่อนบางคนที่โตมาด้วยกันเก่งกว่าผมตั้งหลายเรื่อง แต่พอถึงวัยที่ต้องเลือกว่าจะเรียนอะไร ทำงานอะไร ผมกลับมีตัวเลือกเยอะกว่าเขาอยู่พอสมควร ผมสงสัยเรื่องนี้มานาน จนวันหนึ่งเอาไปทำหนังจบ</p>
-   <p>โรงเรียนดี ๆ อยู่ในเมือง โรงพยาบาลแน่น รถสาธารณะไปไม่ถึง งานที่เลือกได้ก็มีอยู่ไม่กี่แบบ</p>
-   <p>ผมเลยเอาตัวเองกับเพื่อนวัยเด็กมาเป็นต้นทางของยศกับปลื้ม ตัวละครสองคนในเรื่อง ต่างกันตรงที่ผมได้เลือกซิ่วมาเข้านิเทศฯ เอง</p></div>
+  <div><p class="lab">แรงบันดาลใจ</p><h3>เราเติบโตมาด้วยกัน แต่กลับมีสิทธิ์ฝันไม่เท่ากัน</h3>
+   <p>ผมเกิดและเติบโตแถวชานเมืองโคราช ในครอบครัวที่เปิดร้านขายของชำ มีเพื่อนวัยเด็กหลายคนที่ผมมองว่าเขาเก่งและมีศักยภาพ บางเรื่องเก่งกว่าผมเสียด้วยซ้ำ แต่พอถึงวัยที่เราต้องเลือกว่าจะเรียนอะไร อยากทำงานอะไร หรืออยากเติบโตไปเป็นใคร ผมกลับพบว่าตัวเองมีทางเลือกในชีวิตมากกว่าเพื่อนอยู่พอสมควร</p>
+   <p>พอมีโอกาสเข้ามาเรียนในกรุงเทพฯ ผมเริ่มเข้าใจมากขึ้นว่าความแตกต่างเหล่านั้นไม่ได้เกิดขึ้นจากความสามารถหรือความพยายามของแต่ละคนเพียงอย่างเดียว แต่ยังมีเรื่องของครอบครัว การศึกษา เศรษฐกิจ และโครงสร้างของสังคมที่เราเติบโตมา</p>
+   <p>ผมจึงหยิบเอาเรื่องราวของตัวเองกับเพื่อนวัยเด็กมาเป็นต้นทางของภาพยนตร์เรื่องหนึ่ง ว่าด้วยเพื่อนสองคนที่เคยมีความฝันร่วมกัน แต่กลับมีต้นทุนในการเดินทางไปถึงความฝันนั้นไม่เท่ากัน</p></div>
   <a href="https://www.instagram.com/p/DJlaa5Oy-dm/" target="_blank" rel="noopener"><img src="img/p-why.jpg" loading="lazy" alt="โพสต์ แรงบันดาลใจของเรื่อง เขียนโดยเปรม"></a>
  </div>
- <div class="page-row"><div class="pg"><img class="wm" src="img/logo/tang.png" alt="โลโก้ถ่างจังหวัด" loading="lazy"><p>ผมถ่างคำว่าต่างจังหวัดออก ให้เห็นความเหลื่อมล้ำที่อยู่ข้างใน อีกความหมายคือเพื่อนสองคนที่ถูกดึงให้ห่างจากกัน</p><p>เรื่องเดียวนี้เล่าสามทาง คือเพจ หนังสั้น และเพจของวงดนตรีสมมติ</p></div>
-  <div class="pg"><div class="posts"><a href="https://www.instagram.com/p/DHLgjIEy-sY/" target="_blank" rel="noopener"><img src="img/p-good.jpg" loading="lazy" alt="โพสต์ ข้อดีของต่างจังหวัดและความเป็นจริง"></a><a href="https://www.instagram.com/p/DIOeI27yBzi/" target="_blank" rel="noopener"><img src="img/p-quake.jpg" loading="lazy" alt="โพสต์ แผ่นดินไหวและภัยพิบัติไม่ได้รู้สึกถึงแค่กรุงเทพฯ"></a><a href="https://www.instagram.com/p/DIv-10RSW95/" target="_blank" rel="noopener"><img src="img/p-cm.jpg" loading="lazy" alt="โพสต์ พ.ร.บ. เชียงใหม่มหานคร"></a></div><p>เพจที่ชวนคุยเรื่องความเหลื่อมล้ำก่อนหนังฉาย เปรมเป็นหัวหน้าทีม วางทิศทาง และพูดหน้ากล้อง</p><a class="btn" href="https://www.instagram.com/thedistance_withinus/" target="_blank" rel="noopener">เปิดเพจถ่างจังหวัด</a></div></div>
+ <div class="idea"><img class="wm" src="img/logo/tang.png" alt="โลโก้ถ่างจังหวัด" loading="lazy">
+  <div><p class="lab">แนวคิดโครงการ</p><h3>ทำไมต้องถ่างจังหวัด?</h3>
+   <p>ผมอยากลองถ่างคำว่า ‘ต่างจังหวัด’ ออกมาดู ว่าภายใต้คำที่เราใช้เรียกบ้านเกิดของผู้คนมากมาย มีปัญหาอะไรซ่อนอยู่บ้าง</p>
+   <p>ขณะเดียวกัน คำว่าถ่างยังสะท้อนความสัมพันธ์ของตัวละครสองคนในภาพยนตร์ ที่<span class="k">ค่อย ๆ</span> ถูกถ่างให้ห่างออกจากกันด้วยเงื่อนไขของชีวิตที่แตกต่างกัน</p>
+   <p>ผมเลือกเล่าเรื่องนี้ผ่านสื่อสามรูปแบบ เพราะอยากให้ผู้ชมได้ทั้งทำความเข้าใจปัญหา สัมผัสความรู้สึกของคนที่อยู่ท่ามกลางปัญหานั้น และมีโอกาสสำรวจชีวิตของตัวละครไปไกลกว่าที่ภาพยนตร์เรื่องหนึ่งจะเล่าได้</p></div>
  </div>
- <a class="play full" href="https://youtu.be/jYtcsE8SSkE" target="_blank" rel="noopener"><img src="img/dream.jpg" width="1280" height="720" alt="ชายหนุ่มสองคนนั่งหันหลังข้างกัน มีกีตาร์อยู่ระหว่างกลาง มองทุ่งนาและต้นตาล"><svg class="pl" viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="30"/><path d="M26 20v24l20-12z"/></svg><span>ดูตัวอย่าง ครั้งหนึ่งเคยฝันดี</span></a>
- <div class="wrap">
- <div class="cred"><p><b>เขียนบท กำกับ ตัดต่อ</b>หนังสั้นปริญญานิพนธ์ของเปรม</p><a class="btn" href="https://youtu.be/T3IltTHFMz0" target="_blank" rel="noopener">ดูภาพยนตร์เต็ม · 36 นาที</a></div>
- <div class="sky">
+ <div class="fan">
+  <p class="hub"><b>ถ่างจังหวัด</b>โครงการปริญญานิพนธ์</p>
+  <svg viewBox="0 0 600 100" preserveAspectRatio="none" aria-hidden="true"><path d="M300 0 100 100"/><path d="M300 0V100M300 0 500 100"/></svg>
+  <ul>
+   <li><a href="#distance-film"><small>ภาพยนตร์สั้น สื่อหลัก</small><b>ครั้งหนึ่งเคยฝันดี</b></a><p>ถ่ายทอดประเด็นผ่าน<span class="k">ความสัมพันธ์</span>และความฝันของ<span class="k">ตัวละคร</span></p></li>
+   <li><a href="#distance-page"><small>เพจ</small><b>ถ่างจังหวัด</b></a><p>พื้นที่สื่อสารประเด็นทางสังคมและประชาสัมพันธ์โครงการ</p></li>
+   <li><a href="#distance-band"><small>วงดนตรีสมมติบน Facebook</small><b>Sky Piercing</b></a><p>ขยายเรื่องราวและภูมิหลังของ<span class="k">ตัวละคร</span>นอกเหนือจากภาพยนตร์</p></li>
+  </ul>
+ </div>
+ <div class="movie" id="distance-film">
+  <div class="mh"><p class="lab">ภาพยนตร์สั้น</p><h3>ครั้งหนึ่งเคยฝันดี <span>Once a Good Dream</span></h3></div>
+  <a class="play" href="https://youtu.be/jYtcsE8SSkE" target="_blank" rel="noopener"><img src="img/dream.jpg" width="1280" height="720" alt="ชายหนุ่มสองคนนั่งหันหลังข้างกัน มีกีตาร์อยู่ระหว่างกลาง มองทุ่งนาและต้นตาล"><svg class="pl" viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="30"/><path d="M26 20v24l20-12z"/></svg><span>ดูตัวอย่าง ครั้งหนึ่งเคยฝันดี</span></a>
+  <div class="mt">
+   <p>ผมอยากเล่าเรื่องความเหลื่อมล้ำผ่านความสัมพันธ์ของเพื่อนสองคนอย่างยศกับปลื้ม มากกว่าการอธิบายปัญหาผ่านตัวเลขหรือข้อมูลทางสังคมเพียงอย่างเดียว</p>
+   <p>อยากให้คนดูได้รู้จักความฝันของพวกเขา หัวเราะไปกับพวกเขา ก่อนจะ<span class="k">ค่อย ๆ</span> เห็นว่าเงื่อนไขในชีวิตสามารถเปลี่ยนแปลงความสัมพันธ์ของคนสองคนที่เคยสนิทกันได้อย่างไร</p>
+   <p class="role"><b>บทบาท</b>เขียนบท กำกับ ตัดต่อ</p>
+   <a class="btn" href="https://youtu.be/T3IltTHFMz0" target="_blank" rel="noopener">ชมภาพยนตร์เต็ม 36 นาที</a></div>
+  <ul class="aw">
+   <li><a href="https://www.instagram.com/p/DR4VACMEhs6/" target="_blank" rel="noopener"><img src="img/p-forum.jpg" loading="lazy" alt="โพสต์ หนังได้รับคัดเลือกเข้าชิงรางวัล Digital Forum"></a><div><h3>เข้าชิงรางวัล Digital Forum</h3><p>เทศกาลภาพยนตร์สั้น ครั้งที่ 29 ฉายเดือนธันวาคม 2568</p></div></li>
+   <li><a href="https://www.instagram.com/p/DJg8oQ8yYfP/" target="_blank" rel="noopener"><img src="img/f-poster.jpg" loading="lazy" alt="โปสเตอร์หนังสั้น ครั้งหนึ่งเคยฝันดี"></a><div><h3>ฉายครั้งแรกที่ Nitade Showcase</h3><p>คณะนิเทศศาสตร์ จุฬาฯ เดือนพฤษภาคม 2568</p></div></li>
+  </ul>
+ </div>
+ <div class="pgs" id="distance-page">
+  <div><p class="lab">เพจถ่างจังหวัด</p><h3>จากเรื่องราวในหนัง สู่เรื่องราวในสังคม</h3>
+   <p>นอกเหนือจากภาพยนตร์ ผมกับทีมยังอยากชวนผู้ชมมองย้อนกลับมาที่สังคม<span class="k">จริง ๆ</span> ผ่านประเด็นเรื่องการกระจายอำนาจ การศึกษา โครงสร้างพื้นฐาน และโอกาสในการใช้ชีวิตของคนต่างจังหวัด</p>
+   <p>เราจึงสร้างเพจถ่างจังหวัดขึ้นมาเป็นพื้นที่สื่อสารประเด็นเหล่านี้ ผ่านบทความ กราฟิก และวิดีโอที่เข้าถึงง่าย</p>
+   <p>ผมรับหน้าที่วางทิศทางของเพจ เสนอและพัฒนาประเด็นร่วมกับทีม รวมถึงเป็นผู้เล่าเรื่องหน้ากล้องในคอนเทนต์วิดีโอ โดยมีรุ่นน้องในทีมรับผิดชอบงานบทความและกราฟิกเป็นหลัก</p>
+   <a class="btn" href="https://www.instagram.com/thedistance_withinus/" target="_blank" rel="noopener">เปิดเพจถ่างจังหวัด</a></div>
+  <div class="posts"><a href="https://www.instagram.com/p/DHLgjIEy-sY/" target="_blank" rel="noopener"><img src="img/p-good.jpg" loading="lazy" alt="โพสต์ ข้อดีของต่างจังหวัดและความเป็นจริง"></a><a href="https://www.instagram.com/p/DIOeI27yBzi/" target="_blank" rel="noopener"><img src="img/p-quake.jpg" loading="lazy" alt="โพสต์ แผ่นดินไหวและภัยพิบัติไม่ได้รู้สึกถึงแค่กรุงเทพฯ"></a><a href="https://www.instagram.com/p/DIv-10RSW95/" target="_blank" rel="noopener"><img src="img/p-cm.jpg" loading="lazy" alt="โพสต์ พ.ร.บ. เชียงใหม่มหานคร"></a></div>
+ </div>
+ <div class="sky" id="distance-band">
   <a href="https://www.instagram.com/p/DJtDIpwylzt/" target="_blank" rel="noopener"><img src="img/f-timeline.jpg" loading="lazy" alt="โพสต์ จักรวาลถ่างจังหวัด ไทม์ไลน์ของวง Sky Piercing ในหนัง"></a>
-  <div><h3>Sky Piercing วงดนตรีสมมติของยศกับปลื้ม</h3>
-   <p>ก่อนเหตุการณ์ในหนัง ยศกับปลื้มเคยตั้งวงด้วยกัน ผมเลยทำเพจ Facebook ให้วงนี้เหมือนมีอยู่จริง เล่าตั้งแต่ตั้งวง ปล่อยเพลงแรกและเพลงเดียวชื่อ ‘ฝันเสียดฟ้า’ จนถึงวันประกาศยุบวง</p>
-   <p>ผมคิดเรื่อง เขียนโพสต์ ถ่ายภาพ และเขียนเนื้อเพลงให้วงนี้</p></div>
+  <div><p class="lab">Sky Piercing</p><h3>วงดนตรีที่เคยมีความฝันร่วมกัน</h3>
+   <p>ก่อนที่เรื่องราวในภาพยนตร์จะเริ่มต้น ตัวละครทั้งสองเคยมีวงดนตรีด้วยกันชื่อ Sky Piercing</p>
+   <p>ผมเลยลองสร้างวงดนตรีวงนี้ให้เหมือนเคยมีตัวตนอยู่จริง ผ่านเพจ Facebook ที่บันทึกเรื่องราวตั้งแต่วันก่อตั้งวง ความฝันของสมาชิก การปล่อยเพลงแรกและเพลงเดียวอย่าง ‘ฝันเสียดฟ้า’ จนถึงวันที่พวกเขาประกาศยุบวง</p>
+   <p>ผมอยากให้ผู้ชมได้รู้จักช่วงเวลาที่ทั้งคู่เคยมีความสุขกับความฝันของตัวเอง เพื่อให้วันที่ความฝันนั้นพังทลายลงในภาพยนตร์ มีความหมายมากกว่าเดิม</p>
+   <p>สำหรับสื่อชิ้นนี้ ผมเป็นคนวางเรื่องราว เขียนโพสต์ ถ่ายภาพ และเขียนเนื้อเพลงด้วยตัวเอง</p>
+   <a class="btn" href="https://www.facebook.com/profile.php?id=61573463890559" target="_blank" rel="noopener">เปิดเพจ Sky Piercing</a></div>
  </div>
+ <div class="bts"><h3>เบื้องหลังและผลลัพธ์</h3>
  <details class="more-d"><summary>เบื้องหลังการตัดสินใจของผู้กำกับ (เล่าตอนจบของหนัง)</summary><dl class="case">
   <div><dt>ฉากที่ผมชอบที่สุด</dt><dd>การทะเลาะครั้งสุดท้ายของยศกับปลื้ม ต่างคนต่างอัดอั้น ว่าใครกันแน่ที่ไม่มีทางเลือก</dd></div>
   <div><dt>ฉากที่ตัดออก</dt><dd>ผมเคยถ่ายฉากคืนดีไว้ ยศดีดกีตาร์ไม่เอาไหน จนเพื่อนออกมาเล่นให้ ทั้งคู่ได้เล่นเพลงแรกและเพลงสุดท้ายด้วยกัน</dd></div>
   <div><dt>ทำไมถึงตัด</dt><dd>ภาพกับการแสดงยังไปไม่ถึง ผมยังทำให้ตัวเองเชื่อไม่ได้ว่าสองคนนี้คืนดีกัน เลยให้หนังจบตรงที่ทุกอย่างพังลง</dd></div>
  </dl></details>
- <div class="won">
-  <div><h3>เข้าชิงรางวัล Digital Forum</h3><p>เทศกาลภาพยนตร์สั้น ครั้งที่ 29 ฉายเดือนธันวาคม 2568</p><p>ก่อนหน้านั้นฉายครั้งแรกที่ Nitade Showcase คณะนิเทศศาสตร์ จุฬาฯ เดือนพฤษภาคม 2568</p></div>
-  <a href="https://www.instagram.com/p/DR4VACMEhs6/" target="_blank" rel="noopener"><img src="img/p-forum.jpg" loading="lazy" alt="โพสต์ หนังได้รับคัดเลือกเข้าชิงรางวัล Digital Forum"></a><a href="https://www.instagram.com/p/DJg8oQ8yYfP/" target="_blank" rel="noopener"><img src="img/f-poster.jpg" loading="lazy" alt="โปสเตอร์หนังสั้น ครั้งหนึ่งเคยฝันดี"></a>
- </div>
- <details class="more-d"><summary>ทีมเพจและลำดับงาน</summary><dl class="case">
-  <div><dt>ทีมเพจ</dt><dd>เปรมเสนอประเด็นและพัฒนาร่วมกับทีม บทความและกราฟิกพัฒนาโดยรุ่นน้องในทีมเป็นหลัก</dd></div>
+ <details class="more-d"><summary>การเดินทางของถ่างจังหวัด</summary><dl class="case">
+  <div><dt>ทีมเพจ</dt><dd>เปรมเป็นหัวหน้าทีม เสนอประเด็นและพัฒนาร่วมกับทีม บทความและกราฟิกพัฒนาโดยรุ่นน้องในทีมเป็นหลัก</dd></div>
   <div><dt>ก.พ. 2568</dt><dd>คลิปชวนไปเลือกตั้ง อบจ. และตั้งคำถามกับการจัดการเลือกตั้ง</dd></div>
   <div><dt>มี.ค. 2568</dt><dd>โพสต์แนะนำโปรเจกต์ แล้วเริ่มเล่าประเด็นต่างจังหวัด</dd></div>
   <div><dt>พ.ค. 2568</dt><dd>ฉายหนังที่ Nitade Showcase คณะนิเทศศาสตร์ จุฬาฯ</dd></div>
   <div><dt>ธ.ค. 2568</dt><dd>ฉายในเทศกาลภาพยนตร์สั้น ครั้งที่ 29</dd></div>
   <div><dt>ผลลัพธ์</dt><dd>คลิปบางชิ้นมียอดชมประมาณ 11,000 ครั้ง จากเพจที่มีผู้ติดตาม 124 คน (ธันวาคม 2569)</dd></div>
- </dl></details>
+ </dl></details></div>
 </div></section>
 
 <section class="pol" id="politics"><div class="wrap">

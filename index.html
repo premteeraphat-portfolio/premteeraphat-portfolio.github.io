@@ -239,7 +239,6 @@ body:not(.editing) .facts>div:has(dd:empty),body:not(.editing) .way>li:has(p:emp
 .progs li{display:grid;grid-row:span 6;grid-template-rows:subgrid;gap:18px;align-items:start}.progs h3{font-size:clamp(23px,2.5vw,32px)}.progs li>p{font-size:17px;line-height:1.7;margin-top:-10px}.cloud .clip small{color:#f7e14b}.cloud .clip b{font-size:17px}
 .progs .go{display:inline-flex;align-items:center;justify-self:start;min-height:44px;padding:6px 16px;border:2px solid #fff;border-radius:9px;font:600 17px/1.4 var(--head);text-decoration:none}
 .progs .go:hover{background:#fff;color:var(--green)}
-.cloud .short{margin-top:clamp(28px,3.6vw,44px)}
 .w>a:first-child{display:block;text-decoration:none}.w .im{position:relative;display:block}
 .w .ct{position:absolute;left:10px;bottom:10px;background:var(--green);color:#fff;font:600 16px/1.4 var(--head);padding:5px 12px;border-radius:7px;box-shadow:inset 0 0 0 2px var(--green),inset 0 0 0 3.5px #fff}
 body:has(.sheet:not([hidden])) .fmt{display:none}
@@ -428,6 +427,14 @@ main>section:first-child{margin-top:clamp(28px,4vw,48px)}main>.write:first-child
 @media(max-width:820px){.why,.cred,.turn>div>div,.hear{grid-template-columns:minmax(0,1fr)}.cred{gap:24px}}
 @media(max-width:620px){.less .play img{aspect-ratio:4/3}.folk{grid-template-columns:minmax(0,1fr);gap:28px}}
 @media(max-width:520px){.less h2{font-size:min(29px,7.3vw)}.turn>div{padding:22px 18px}.turn h3{font-size:min(27px,6.5vw)}}
+/* The Cloud: ส่วนเปิด สามรายการ วิธีทำงาน และหน้ารวมผลงาน (บรีฟ 27 ธ.ค. 2569) */
+.cloud .ch{margin-bottom:clamp(20px,2.6vw,34px)}.cloud .ch .lab{margin:0;color:#fff}
+.cloud h2{font-size:clamp(29px,5.3vw,66px);line-height:1.32;text-wrap:wrap}.sub{font:600 clamp(19px,2.1vw,26px)/1.6 var(--head);margin-top:clamp(12px,1.4vw,18px);text-wrap:balance}
+.cloud .res{border-color:#ffffff80}.cloud .fig .k{display:inline}
+.tale{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.7fr);gap:14px clamp(24px,4vw,64px);margin-top:clamp(36px,4.6vw,60px)}.tale h3{font-size:clamp(25px,3vw,38px);line-height:1.38}.tale p{max-width:36em}.tale p+p{margin-top:.9em}
+.cloud .tale{margin-top:clamp(44px,5.4vw,72px);padding-top:clamp(24px,3vw,40px);border-top:2px solid #ffffff80}.sheet .tale p{font-size:18px}.sheet .tale+.clips{margin-top:clamp(36px,4.6vw,60px)}
+@media(max-width:820px){.tale{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:520px){.cloud h2{font-size:min(29px,7.3vw)}.sheet .tale p{font-size:17px}}
 </style>
 <style data-k id="custom">
 #page [data-c=cnnmzo3][data-c=cnnmzo3]{background:#fff!important}
@@ -640,14 +647,25 @@ main>section:first-child{margin-top:clamp(28px,4vw,48px)}main>.write:first-child
 </div></section>
 
 <section class="cloud" id="cloud">
- <div class="wrap"><div class="ch"><img class="clogo" src="img/logo/the-cloud.jpg" alt="โลโก้ The Cloud" loading="lazy"><h2><span class="k">ฟังบทสนทนาเต็ม</span> <span class="k">แล้วเลือกว่าคนดู</span><wbr><span class="k">ต้องได้ยินอะไร</span></h2></div>
- <p class="lede">ฟรีแลนซ์ตัดต่อวิดีโอ ตั้งแต่มิถุนายน 2568 ประมาณ 30–40 คลิป บทสัมภาษณ์ยาวครั้งละ 90–120 นาที ผมคงลำดับเดิมไว้เป็นส่วนใหญ่ แล้วคอยฟังว่าตรงไหนพูดซ้ำ ตรงไหนรวบจนคนดูจะฟังไม่รู้เรื่อง</p>
+ <div class="wrap"><div class="ch"><img class="clogo" src="img/logo/the-cloud.jpg" alt="โลโก้ The Cloud" loading="lazy"><div><p class="nm">The Cloud</p><p class="lab">Freelance Video Editor · <span class="k">มิถุนายน 2568 – ปัจจุบัน</span></p></div></div>
+ <h2>เรียบเรียงเรื่องราวของผู้คน<br>พร้อมกับเรียนรู้โลก</h2>
+ <p class="sub">จากเรื่องราวชีวิตของผู้คน ประวัติศาสตร์ <span class="k">ศิลปวัฒนธรรม</span> <span class="k">ไปจนถึง</span>วิทยาศาสตร์บนโต๊ะอาหาร</p>
+ <div class="intro">
+  <div><p>The Cloud เป็นสื่อออนไลน์ที่เล่าเรื่องผู้คน สังคม <span class="k">ศิลปวัฒนธรรม</span> และวิถีชีวิต ผมมีโอกาสร่วมงาน<span class="k">ในฐานะ</span><span class="k">ฟรีแลนซ์</span>ตัดต่อวิดีโอตั้งแต่เดือนมิถุนายน 2568 จนถึงปัจจุบัน</p>
+   <p>สิ่งที่ผมชอบในการทำงานที่นี่คือ ทุกครั้งที่เปิด<span class="k">ฟุตเทจ</span>ขึ้นมา ผมมักได้เรียนรู้อะไร<span class="k">ใหม่ ๆ</span> เสมอ ตั้งแต่ชีวิตของผู้คนที่เติบโตมา<span class="k">แตกต่าง</span>จากเรา ประวัติศาสตร์ที่ซ่อนอยู่ตาม<span class="k">วัดวาอาราม</span> <span class="k">ไปจนถึง</span>เรื่องใกล้ตัวอย่างอาหารที่เรากินอยู่ทุกวัน</p>
+   <p>หน้าที่ของผมคือทำให้<span class="k">เรื่องราว</span>เหล่านั้นกระชับ <span class="k">น่าติดตาม</span> และยังคงเสน่ห์ของคนที่กำลังเล่าเรื่องเอาไว้</p></div>
+  <div class="res"><ul class="fig"><li><b>30–40</b><span>วิดีโอที่ร่วมตัดต่อ<span class="k">โดยประมาณ</span></span></li><li><b>3</b><span>รายการหลักที่<span class="k">ร่วมงาน</span></span></li></ul></div>
+ </div>
  <ul class="progs">
-  <li><h3>Coming of Age</h3><p>รายการสัมภาษณ์ชีวิต ช่วงเปิดรายการใช้เวลาตัดหลายชั่วโมง เพื่อเล่าจุดเปลี่ยนของคนคนหนึ่งด้วยภาพกับเสียง</p><a class="clip" href="https://youtu.be/w6HiD1YgqxQ" target="_blank" rel="noopener"><span class="im"><img src="img/v/w6HiD1YgqxQ.jpg" width="640" height="360" loading="lazy" alt=""></span><small>EP. 307</small><b>หลิงหลิง คอง วันที่ท้อ ชีวิตก่อนดัง บทแซฟฟิกในใจซ่อนรักและวาดฝันวันวิวาห์</b></a><a class="clip" href="https://youtu.be/hMYJCrUX6mM" target="_blank" rel="noopener"><span class="im"><img src="img/v/hMYJCrUX6mM.jpg" width="640" height="360" loading="lazy" alt=""></span><small>EP. 304</small><b>เป็นเอก ผู้ไม่รู้จักความรัก ชอบความลึกลับของผู้หญิง และหนังใหม่ ‘ครัวสาว’</b></a><a class="go" data-ui href="#work-coa">ดูครบ 15 คลิป</a><a class="btn eo" data-ui href="#work-coa">เปิดหน้านี้เพื่อแก้</a></li>
-  <li><h3>อารามบอย</h3><p>วัด จิตรกรรม และสถาปัตยกรรมไทย หลังจากตัดรายการนี้ ผมเที่ยววัดสนุกขึ้นเยอะครับ เดี๋ยวนี้เดินเข้าวัดแล้วต้องเงยหน้าดูหน้าบัน</p><a class="clip" href="https://youtu.be/DIqM2T4wO50" target="_blank" rel="noopener"><span class="im"><img src="img/v/DIqM2T4wO50.jpg" width="640" height="360" loading="lazy" alt=""></span><small>EP. 19</small><b>คำพยากรณ์รัชกาลที่ 3 และเบื้องหลังเจดีย์ทรงเรือสำเภาที่วัดยานนาวา</b></a><a class="clip" href="https://youtu.be/0FAYhfor1YE" target="_blank" rel="noopener"><span class="im"><img src="img/v/0FAYhfor1YE.jpg" width="640" height="360" loading="lazy" alt=""></span><small>EP. 31</small><b>ครูทองอยู่-ครูคงแป๊ะ การแบตเทิลของของ 2 จิตรกรเอกยุคต้นกรุงรัตนโกสินทร์</b></a><a class="go" data-ui href="#work-aram">ดูครบ 4 คลิป</a><a class="btn eo" data-ui href="#work-aram">เปิดหน้านี้เพื่อแก้</a></li>
-  <li><h3>Eat Direction</h3><p>อาหารและโภชนาการ เอาเรื่องวิทยาศาสตร์มาตอบคำถามบนโต๊ะกินข้าว</p><a class="clip" href="https://youtu.be/lIOT_nOV118" target="_blank" rel="noopener"><span class="im"><img src="img/v/lIOT_nOV118.jpg" width="640" height="360" loading="lazy" alt=""></span><small>EP. 23</small><b>ใส่ผงชูรสเท่าไหร่ ใส่ตอนไหน ปลอดภัยและอร่อยที่สุด</b></a><a class="clip" href="https://youtu.be/fkQ3ftJraJk" target="_blank" rel="noopener"><span class="im"><img src="img/v/fkQ3ftJraJk.jpg" width="640" height="360" loading="lazy" alt=""></span><small>EP. 40</small><b>จะแข่ง HYROX และมาราธอน ต้องวางแผนการกินยังไง โดยนักกำหนดอาหาร</b></a><a class="go" data-ui href="#work-eat">ดูครบ 4 คลิป</a><a class="btn eo" data-ui href="#work-eat">เปิดหน้านี้เพื่อแก้</a></li>
+  <li><h3>Coming of Age</h3><p>รายการสัมภาษณ์ที่ชวนผู้คนจาก<span class="k">หลากหลาย</span>วงการกลับมาทบทวนเส้นทางชีวิตของตัวเอง ผมสนุกกับการค้นหาช่วงเวลาสำคัญใน<span class="k">บทสนทนา</span> แล้วนำมา<span class="k">เรียบเรียง</span>เป็นช่วงเปิดรายการที่ชวนให้คนดูอยากรู้จักชีวิตของ<span class="k">คนคนนี้</span>ต่อไป</p><a class="clip" href="https://youtu.be/w6HiD1YgqxQ" target="_blank" rel="noopener"><span class="im"><img src="img/v/w6HiD1YgqxQ.jpg" width="640" height="360" loading="lazy" alt=""></span><small>EP. 307</small><b>หลิงหลิง คอง วันที่ท้อ ชีวิตก่อนดัง บทแซฟฟิกในใจซ่อนรักและวาดฝันวันวิวาห์</b></a><a class="clip" href="https://youtu.be/hMYJCrUX6mM" target="_blank" rel="noopener"><span class="im"><img src="img/v/hMYJCrUX6mM.jpg" width="640" height="360" loading="lazy" alt=""></span><small>EP. 304</small><b>เป็นเอก ผู้ไม่รู้จักความรัก ชอบความลึกลับของผู้หญิง และหนังใหม่ ‘ครัวสาว’</b></a><a class="go" data-ui href="#work-coa">ดูครบ 15 คลิป</a><a class="btn eo" data-ui href="#work-coa">เปิดหน้านี้เพื่อแก้</a></li>
+  <li><h3>อารามบอย</h3><p>รายการที่พาไปทำความรู้จักประวัติศาสตร์ ศิลปะ และสถาปัตยกรรมไทยผ่าน<span class="k">วัดวาอาราม</span> เป็นงานที่ทำให้การไปเที่ยววัดของผมสนุกขึ้นมาก เดี๋ยวนี้เวลาเข้าวัด ผมเริ่มเงยหน้ามอง<span class="k">หน้าบัน</span>และสังเกตภาพจิตรกรรมฝาผนังมากกว่าเมื่อก่อน</p><a class="clip" href="https://youtu.be/DIqM2T4wO50" target="_blank" rel="noopener"><span class="im"><img src="img/v/DIqM2T4wO50.jpg" width="640" height="360" loading="lazy" alt=""></span><small>EP. 19</small><b>คำพยากรณ์รัชกาลที่ 3 และเบื้องหลังเจดีย์ทรงเรือสำเภาที่วัดยานนาวา</b></a><a class="clip" href="https://youtu.be/0FAYhfor1YE" target="_blank" rel="noopener"><span class="im"><img src="img/v/0FAYhfor1YE.jpg" width="640" height="360" loading="lazy" alt=""></span><small>EP. 31</small><b>ครูทองอยู่-ครูคงแป๊ะ การแบตเทิลของของ 2 จิตรกรเอกยุคต้นกรุงรัตนโกสินทร์</b></a><a class="go" data-ui href="#work-aram">ดูครบ 4 คลิป</a><a class="btn eo" data-ui href="#work-aram">เปิดหน้านี้เพื่อแก้</a></li>
+  <li><h3>Eat Direction</h3><p>รายการที่หยิบเรื่องอาหารและโภชนาการในชีวิตประจำวันมาอธิบายผ่านความรู้ทางวิทยาศาสตร์ ตั้งแต่การเลือกซื้อปลา การใช้ผงชูรส ไปจนถึงการกินโปรตีน เรื่องใกล้ตัวที่ผมเองก็เพิ่งค้นพบว่ามีอะไรให้<span class="k">ทำความเข้าใจ</span>อีกเยอะ</p><a class="clip" href="https://youtu.be/lIOT_nOV118" target="_blank" rel="noopener"><span class="im"><img src="img/v/lIOT_nOV118.jpg" width="640" height="360" loading="lazy" alt=""></span><small>EP. 23</small><b>ใส่ผงชูรสเท่าไหร่ ใส่ตอนไหน ปลอดภัยและอร่อยที่สุด</b></a><a class="clip" href="https://youtu.be/fkQ3ftJraJk" target="_blank" rel="noopener"><span class="im"><img src="img/v/fkQ3ftJraJk.jpg" width="640" height="360" loading="lazy" alt=""></span><small>EP. 40</small><b>จะแข่ง HYROX และมาราธอน ต้องวางแผนการกินยังไง โดยนักกำหนดอาหาร</b></a><a class="go" data-ui href="#work-eat">ดูครบ 4 คลิป</a><a class="btn eo" data-ui href="#work-eat">เปิดหน้านี้เพื่อแก้</a></li>
  </ul>
- <p class="short">ส่วนวิดีโอสั้น ผมปรับช่วงที่ทีมคัดไว้ให้เข้ากับแพลตฟอร์ม</p></div>
+ <div class="tale"><h3>จาก<span class="k">บทสนทนา</span><wbr><span class="k">หนึ่งถึงสองชั่วโมง</span> <span class="k">สู่เรื่องราวที่น่าติดตาม</span></h3>
+  <div><p>ผมเริ่มจากการฟัง<span class="k">บทสนทนา</span>ทั้งหมดเพื่อ<span class="k">ทำความเข้าใจ</span><span class="k">เรื่องราว</span> ก่อน<span class="k">ตัดทอน</span>ส่วนที่ซ้ำหรือ<span class="k">ไม่จำเป็น</span> โดยพยายามรักษาลำดับ<span class="k">ความคิด</span>และบริบทของผู้พูดเอาไว้</p>
+   <p>อีกส่วนที่ผมให้เวลากับมันมากคือการตัดต่อช่วงเปิดรายการ การเลือกประโยค <span class="k">ภาพประกอบ</span> และจังหวะที่จะชวนให้คนดูสนใจ<span class="k">เรื่องราว</span><span class="k">ตรงหน้า</span> โดยไม่ทำให้<span class="k">ความหมาย</span>ของ<span class="k">บทสนทนา</span>เปลี่ยนไปจากเดิม</p>
+   <p>สำหรับวิดีโอสั้น ผมจะนำช่วงที่ทีมคัดเลือกไว้มาปรับจังหวะและรูปแบบการ<span class="k">นำเสนอ</span>ให้เหมาะกับ<span class="k">การรับชม</span>บนโซเชียลมีเดีย</p></div>
+ </div></div>
 </section>
 
 <section class="ten" id="ten"><div class="wrap">
@@ -727,13 +745,11 @@ main>section:first-child{margin-top:clamp(28px,4vw,48px)}main>.write:first-child
 <!--หน้าย่อยของแต่ละงาน-->
 <article class="sheet" id="work-coa" role="dialog" aria-modal="true" aria-label="Coming of Age" hidden><div>
  <div class="bk"><a class="btn alt back" data-ui href="#cloud">กลับไปหน้าพอร์ต</a></div>
- <header class="sign"><div><img class="clogo" src="img/logo/the-cloud.jpg" alt="โลโก้ The Cloud" loading="lazy"><h2>Coming of Age</h2><p>รายการสัมภาษณ์ชีวิตของ The Cloud เลือกมา 15 ตอนที่ผมตัดต่อ ปี 2568–2569</p><nav class="hops" data-ui aria-label="รายการใน The Cloud"><a href="#work-coa" aria-current="page">Coming of Age</a><a href="#work-aram">อารามบอย</a><a href="#work-eat">Eat Direction</a></nav></div></header>
- <dl class="facts">
-  <div><dt>ไอเดีย</dt><dd data-ph="เขียนไอเดียหรือโจทย์ของงานนี้">เก็บลำดับและความหมายของบทสนทนาไว้ แล้วเลือกภาพประกอบให้สัมพันธ์กับเรื่องที่แขกเล่า</dd></div>
-  <div><dt>หน้าที่</dt><dd data-ph="เขียนว่าเปรมทำอะไรบ้าง">ฟังบทสัมภาษณ์เต็มก่อนเลือกช่วงที่จะเก็บและตัดทอน จากนั้นตัดต่อช่วงเปิดรายการและเลือกภาพประกอบ</dd></div>
-  <div><dt>ผลลัพธ์</dt><dd data-ph="เขียนความสำเร็จหรือสิ่งที่เกิดขึ้นหลังงานออก"></dd></div>
-  <div><dt>เบื้องหลัง</dt><dd data-ph="เล่าสิ่งที่เจอหรือได้เรียนรู้ตอนทำงานนี้">การฟังคนต่างอาชีพเล่าชีวิต ทำให้ผมเห็นว่าเส้นทางเติบโตของแต่ละคนคาดเดายากแค่ไหน</dd></div>
- </dl>
+ <header class="sign"><div><img class="clogo" src="img/logo/the-cloud.jpg" alt="โลโก้ The Cloud" loading="lazy"><h2>Coming of Age</h2><p>รายการสัมภาษณ์ชีวิตของ <span class="k">The Cloud ·</span> <span class="k">รวมผลงานที่ผมตัดต่อ 15 ตอน ·</span> <span class="k">พ.ศ. 2568–2569</span></p><nav class="hops" data-ui aria-label="รายการใน The Cloud"><a href="#work-coa" aria-current="page">Coming of Age</a><a href="#work-aram">อารามบอย</a><a href="#work-eat">Eat Direction</a></nav></div></header>
+ <div class="tale"><h3>การทำความรู้จักชีวิต<span class="k">คนคนหนึ่ง</span>ผ่าน<span class="k">บทสนทนา</span></h3>
+  <div><p>ความสนุกของการตัดต่อรายการนี้คือการได้ฟัง<span class="k">เรื่องราว</span>ชีวิตของผู้คนที่เติบโตมา<span class="k">แตกต่างกัน</span> แต่ละคนมีเส้นทางชีวิตที่<span class="k">คาดเดาได้ยาก</span> และหลายครั้งสิ่งที่ทำให้<span class="k">เรื่องราว</span>น่าสนใจก็ไม่ใช่<span class="k">ความสำเร็จ</span>ในปลายทาง แต่เป็นเหตุการณ์<span class="k">เล็ก ๆ</span> ระหว่างทางที่หล่อหลอมให้เขากลายมาเป็นคนในวันนี้</p>
+   <p>ความท้าทายของผมคือการรักษาเสน่ห์ของเรื่องเล่าเหล่านั้นไว้ พร้อมกับ<span class="k">เรียบเรียง</span>ให้คนดูอยากติดตามไปจนจบ<span class="k">บทสนทนา</span></p></div>
+ </div>
  <ul class="clips">
   <li><a class="clip" href="https://youtu.be/tCmTjkrlwMo" target="_blank" rel="noopener"><span class="im"><img src="img/v/tCmTjkrlwMo.jpg" width="640" height="360" loading="lazy" alt=""></span><small>EP. 310</small><b>ฮีน ศศิธร 10 ปีในนิวยอร์ก ชิงรางวัลสุพรรณหงส์ และหนังเรื่อง ‘ล่าม’</b></a><p class="cn" data-ph="เขียนไอเดียหรือหน้าที่ในคลิปนี้"></p></li>
   <li><a class="clip" href="https://youtu.be/w6HiD1YgqxQ" target="_blank" rel="noopener"><span class="im"><img src="img/v/w6HiD1YgqxQ.jpg" width="640" height="360" loading="lazy" alt=""></span><small>EP. 307</small><b>หลิงหลิง คอง วันที่ท้อ ชีวิตก่อนดัง บทแซฟฟิกในใจซ่อนรักและวาดฝันวันวิวาห์</b></a><p class="cn" data-ph="เขียนไอเดียหรือหน้าที่ในคลิปนี้"></p></li>
@@ -754,13 +770,11 @@ main>section:first-child{margin-top:clamp(28px,4vw,48px)}main>.write:first-child
 </div></article>
 <article class="sheet" id="work-aram" role="dialog" aria-modal="true" aria-label="อารามบอย" hidden><div>
  <div class="bk"><a class="btn alt back" data-ui href="#cloud">กลับไปหน้าพอร์ต</a></div>
- <header class="sign"><div><img class="clogo" src="img/logo/the-cloud.jpg" alt="โลโก้ The Cloud" loading="lazy"><h2>อารามบอย</h2><p>รายการของ The Cloud เลือกมา 4 ตอนที่ผมตัดต่อ ปี 2568–2569</p><nav class="hops" data-ui aria-label="รายการใน The Cloud"><a href="#work-coa">Coming of Age</a><a href="#work-aram" aria-current="page">อารามบอย</a><a href="#work-eat">Eat Direction</a></nav></div></header>
- <dl class="facts">
-  <div><dt>ไอเดีย</dt><dd data-ph="เขียนไอเดียหรือโจทย์ของงานนี้"></dd></div>
-  <div><dt>หน้าที่</dt><dd data-ph="เขียนว่าเปรมทำอะไรบ้าง">ดูสัมภาษณ์ทั้งหมด คัดและตัดทอนบทสนทนาโดยรักษาบริบท ออกแบบช่วงเปิดรายการ และเลือกภาพประกอบ</dd></div>
-  <div><dt>ผลลัพธ์</dt><dd data-ph="เขียนความสำเร็จหรือสิ่งที่เกิดขึ้นหลังงานออก"></dd></div>
-  <div><dt>เบื้องหลัง</dt><dd data-ph="เล่าสิ่งที่เจอหรือได้เรียนรู้ตอนทำงานนี้">งานตัดต่อพาผมไปรู้จักเรื่องที่เมื่อก่อนไม่รู้ด้วยซ้ำว่าตัวเองจะสนใจ เดี๋ยวนี้เที่ยววัดแล้วผมมองหน้าบันกับจิตรกรรมฝาผนังมากขึ้น</dd></div>
- </dl>
+ <header class="sign"><div><img class="clogo" src="img/logo/the-cloud.jpg" alt="โลโก้ The Cloud" loading="lazy"><h2>อารามบอย</h2><p>รายการประวัติศาสตร์ ศิลปะ และสถาปัตยกรรมไทยของ <span class="k">The Cloud ·</span> <span class="k">รวมผลงานที่ผมตัดต่อ 4 ตอน ·</span> <span class="k">พ.ศ. 2568–2569</span></p><nav class="hops" data-ui aria-label="รายการใน The Cloud"><a href="#work-coa">Coming of Age</a><a href="#work-aram" aria-current="page">อารามบอย</a><a href="#work-eat">Eat Direction</a></nav></div></header>
+ <div class="tale"><h3><span class="k">เรื่องราว</span>ที่ซ่อนอยู่ตาม<span class="k">วัดวาอาราม</span></h3>
+  <div><p>การตัดต่อรายการอารามบอยทำให้ผมได้รู้จักประวัติศาสตร์และศิลปะไทยผ่าน<span class="k">รายละเอียด</span>ที่เมื่อก่อนไม่เคยสังเกต ทั้ง<span class="k">หน้าบัน</span> ช่อฟ้า ใบระกา หรือ<span class="k">เรื่องราว</span>ในภาพจิตรกรรมฝาผนัง</p>
+   <p>การเลือกภาพประกอบจึงมี<span class="k">ความสำคัญ</span>มากสำหรับรายการนี้ เพราะนอกจากจะช่วยให้คนดูเห็นภาพแล้ว ยังช่วยให้<span class="k">รายละเอียด</span>ทางประวัติศาสตร์และศิลปะที่กำลังถูกอธิบายเข้าใจได้ง่ายขึ้นด้วย</p></div>
+ </div>
  <ul class="clips duo">
   <li><a class="clip" href="https://youtu.be/QLOly0aa6tc" target="_blank" rel="noopener"><span class="im"><img src="img/v/QLOly0aa6tc.jpg" width="640" height="360" loading="lazy" alt=""></span><small>EP. 41</small><b>จิตรกรรมล้ำค่า พระที่นั่งทรงผนวช และตำนาน ร.5 ปราบจระเข้ ft. ดร.กฤษฎ์เลิศ</b></a><p class="cn" data-ph="เขียนไอเดียหรือหน้าที่ในคลิปนี้"></p></li>
   <li><a class="clip" href="https://youtu.be/0FAYhfor1YE" target="_blank" rel="noopener"><span class="im"><img src="img/v/0FAYhfor1YE.jpg" width="640" height="360" loading="lazy" alt=""></span><small>EP. 31</small><b>ครูทองอยู่-ครูคงแป๊ะ การแบตเทิลของของ 2 จิตรกรเอกยุคต้นกรุงรัตนโกสินทร์</b></a><p class="cn" data-ph="เขียนไอเดียหรือหน้าที่ในคลิปนี้"></p></li>
@@ -770,13 +784,11 @@ main>section:first-child{margin-top:clamp(28px,4vw,48px)}main>.write:first-child
 </div></article>
 <article class="sheet" id="work-eat" role="dialog" aria-modal="true" aria-label="Eat Direction" hidden><div>
  <div class="bk"><a class="btn alt back" data-ui href="#cloud">กลับไปหน้าพอร์ต</a></div>
- <header class="sign"><div><img class="clogo" src="img/logo/the-cloud.jpg" alt="โลโก้ The Cloud" loading="lazy"><h2>Eat Direction</h2><p>รายการของ The Cloud เลือกมา 4 ตอนที่ผมตัดต่อ ปี 2568–2569</p><nav class="hops" data-ui aria-label="รายการใน The Cloud"><a href="#work-coa">Coming of Age</a><a href="#work-aram">อารามบอย</a><a href="#work-eat" aria-current="page">Eat Direction</a></nav></div></header>
- <dl class="facts">
-  <div><dt>ไอเดีย</dt><dd data-ph="เขียนไอเดียหรือโจทย์ของงานนี้"></dd></div>
-  <div><dt>หน้าที่</dt><dd data-ph="เขียนว่าเปรมทำอะไรบ้าง">ดูสัมภาษณ์ทั้งหมด คัดและตัดทอนบทสนทนาโดยรักษาบริบท ออกแบบช่วงเปิดรายการ และเลือกภาพประกอบ</dd></div>
-  <div><dt>ผลลัพธ์</dt><dd data-ph="เขียนความสำเร็จหรือสิ่งที่เกิดขึ้นหลังงานออก"></dd></div>
-  <div><dt>เบื้องหลัง</dt><dd data-ph="เล่าสิ่งที่เจอหรือได้เรียนรู้ตอนทำงานนี้">ตัดรายการนี้แล้วผมกลายเป็นคนสนใจปลา ผงชูรส และโปรตีน</dd></div>
- </dl>
+ <header class="sign"><div><img class="clogo" src="img/logo/the-cloud.jpg" alt="โลโก้ The Cloud" loading="lazy"><h2>Eat Direction</h2><p>รายการอาหารและโภชนาการของ <span class="k">The Cloud ·</span> <span class="k">รวมผลงานที่ผมตัดต่อ 4 ตอน ·</span> <span class="k">พ.ศ. 2568–2569</span></p><nav class="hops" data-ui aria-label="รายการใน The Cloud"><a href="#work-coa">Coming of Age</a><a href="#work-aram">อารามบอย</a><a href="#work-eat" aria-current="page">Eat Direction</a></nav></div></header>
+ <div class="tale"><h3>เรื่องบนโต๊ะอาหารที่มีอะไรให้เรียนรู้อีกมาก</h3>
+  <div><p>ใครจะคิดว่างานตัดต่อจะทำให้ผมสนใจเรื่องการเลือกซื้อปลา ผงชูรส และการกินโปรตีนขึ้นมาได้</p>
+   <p>ความท้าทายของรายการนี้คือการ<span class="k">เรียบเรียง</span><span class="k">บทสนทนา</span>ที่มี<span class="k">รายละเอียด</span>ทางวิทยาศาสตร์และโภชนาการ ให้กระชับและเข้าใจง่าย โดยยังรักษาบริบทของ<span class="k">คำอธิบาย</span>จาก<span class="k">ผู้เชี่ยวชาญ</span>เอาไว้</p></div>
+ </div>
  <ul class="clips duo">
   <li><a class="clip" href="https://youtu.be/fkQ3ftJraJk" target="_blank" rel="noopener"><span class="im"><img src="img/v/fkQ3ftJraJk.jpg" width="640" height="360" loading="lazy" alt=""></span><small>EP. 40</small><b>จะแข่ง HYROX และมาราธอน ต้องวางแผนการกินยังไง โดยนักกำหนดอาหาร</b></a><p class="cn" data-ph="เขียนไอเดียหรือหน้าที่ในคลิปนี้"></p></li>
   <li><a class="clip" href="https://youtu.be/x1jHv_dDqdI" target="_blank" rel="noopener"><span class="im"><img src="img/v/x1jHv_dDqdI.jpg" width="640" height="360" loading="lazy" alt=""></span><small>EP. 37</small><b>วิธีกินโปรตีนสำหรับเด็ก คนแก่ คนคุมอาหาร และคนออกกำลังกาย จากนักโภชนาการ</b></a><p class="cn" data-ph="เขียนไอเดียหรือหน้าที่ในคลิปนี้"></p></li>

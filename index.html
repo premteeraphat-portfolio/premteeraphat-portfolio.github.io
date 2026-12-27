@@ -374,15 +374,12 @@ main>section:first-child{margin-top:clamp(28px,4vw,48px)}main>.write:first-child
 .big{display:block;font:700 clamp(34px,4.4vw,58px)/1.2 var(--head)}
 .trail{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(16px,2vw,28px);margin-top:clamp(20px,3vw,36px)}
 .trail>li:first-child{grid-column:span 2}.trail .ph{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(0,1fr);gap:clamp(16px,2vw,28px);margin-bottom:18px}.trail img{width:100%;aspect-ratio:9/16;object-fit:cover;border-radius:10px}
-.side{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(32px,5vw,72px);align-items:start}
-.side .lede{margin-block:20px 12px}.side .course{margin-top:14px}
-.side .way{margin:0}.side .way>li{grid-template-columns:40px minmax(0,1fr)}.side .way p{grid-column:2}
 .tri{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(20px,3vw,44px)}.ten .tri{margin-top:clamp(20px,2.4vw,32px)}.ten .tri p{font-size:16px;line-height:1.75}
 .mcu{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:clamp(20px,3.4vw,52px);align-items:center;margin-top:clamp(28px,4vw,52px)}.mcu .big{margin-top:14px}.ten .line{margin-top:clamp(28px,3vw,40px)}.ten .line+.lede{margin-block:16px}
 .story{padding-bottom:0}.life{margin-block:clamp(24px,3vw,40px) clamp(56px,7vw,96px)}
 .life>div{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2.4fr);gap:6px clamp(24px,4vw,56px);padding-block:20px;border-top:1px solid #cdd4d0}.life>div:first-child{border-top:2px solid var(--ink)}
 .life h3{font-size:21px;line-height:1.55}.life p{font-size:18px;max-width:38em}.life .tri b{display:block;font:700 19px/1.5 var(--head);color:var(--green)}.life .tri span{display:block;font-size:16px;line-height:1.7}
-@media(max-width:820px){.duet{grid-template-columns:repeat(2,minmax(0,1fr))}.tell{grid-column:1/-1;padding:0}.from,.sky,.mcu,.side,.tri{grid-template-columns:minmax(0,1fr)}.from>a,.sky>a{max-width:340px}.trail{grid-template-columns:repeat(2,minmax(0,1fr))}.w,.w:nth-child(-n+3){grid-column:span 6}}
+@media(max-width:820px){.duet{grid-template-columns:repeat(2,minmax(0,1fr))}.tell{grid-column:1/-1;padding:0}.from,.sky,.mcu,.tri{grid-template-columns:minmax(0,1fr)}.from>a,.sky>a{max-width:340px}.trail{grid-template-columns:repeat(2,minmax(0,1fr))}.w,.w:nth-child(-n+3){grid-column:span 6}}
 @media(min-width:521px) and (max-width:820px){.progs li{grid-row:auto;grid-template:none/repeat(2,minmax(0,1fr))}.progs li>:not(.clip){grid-column:1/-1}}
 @media(max-width:520px){.from>a,.sky>a{max-width:none}.duet{grid-template-columns:minmax(0,1fr);gap:36px}.way>li{grid-template-columns:40px minmax(0,1fr);gap:2px 16px}.way p{grid-column:2}.life>div{grid-template-columns:minmax(0,1fr)}.trail{gap:44px}.trail>li{grid-column:1/-1!important}.trail>li+li{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:14px 16px}.trail>li+li .ph{margin:0}.trail>li+li .pth{align-self:end;border:0;padding:0}.trail>li+li .ptx{grid-column:1/-1}.w.w{grid-column:1/-1}.mos{gap:18px}.w>a:first-child{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr);gap:14px;align-items:center}.w .tx{margin:0;font-size:15px}.w b{font-size:18px}.w .ct{left:6px;bottom:6px;font-size:14px;padding:3px 9px}.four{grid-template-columns:minmax(0,1fr)}}
 /* ถ่างจังหวัด: โครงการเดียว สามสื่อ (บรีฟ 27 ธ.ค. 2569) */
@@ -419,6 +416,18 @@ main>section:first-child{margin-top:clamp(28px,4vw,48px)}main>.write:first-child
 @media(max-width:820px){.intro{grid-template-columns:minmax(0,1fr)}.res{border-left:0;padding-left:0}.res .fig{grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}.res .fig b{font-size:clamp(26px,8.4vw,52px)}}
 @media(max-width:520px){.nm{font-size:clamp(19px,5.6vw,24px)}.pol h2{font-size:min(29px,7.3vw)}.trail .pth h3{font-size:clamp(18px,5.6vw,22px)}}
 @media(max-width:360px){.dist .ch .lab{white-space:normal}}
+/* UNHOUSEABLE: สารคดีสั้น (บรีฟ 27 ธ.ค. 2569) ชื่อสะกดตามในหนัง */
+.less{--gap:clamp(44px,5.4vw,72px)}.less .ch{margin-bottom:clamp(20px,2.6vw,34px)}.less .ch .lab{margin:0}.less .nm{letter-spacing:.06em}
+.less h2{font-size:clamp(29px,5.3vw,66px);line-height:1.32;text-wrap:wrap}
+.why,.cred,.turn>div>div{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.9em clamp(28px,5vw,72px)}.why{margin-top:clamp(20px,2.6vw,34px)}.why p,.hear p{max-width:36em}:is(.why,.hear) p+p{margin-top:.9em}
+.less .play{margin-top:clamp(28px,3.6vw,48px)}.less .play img{aspect-ratio:16/9;object-fit:cover;object-position:50% 60%}.less .pl{top:74%}
+.cred{margin-top:clamp(24px,3vw,40px)}.cred>div{border-top:2px solid var(--ink);padding-top:14px}.cred h3{font-size:clamp(23px,2.6vw,34px);margin-bottom:6px}.cred p{max-width:34em}
+.hear{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.7fr);gap:14px clamp(24px,4vw,64px);margin-top:var(--gap)}.hear h3{font-size:clamp(26px,3.3vw,42px)}
+.folk{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(16px,2vw,28px);margin-top:clamp(28px,3.4vw,44px)}.folk img{width:100%;height:auto;aspect-ratio:3/2;object-fit:cover}.folk .lab{margin:12px 0 0}
+.turn{margin-top:var(--gap)}.turn>div{padding:clamp(24px,4.6vw,60px)}.turn h3{font-size:clamp(27px,4.4vw,54px);text-wrap:wrap}:is(.less h2,.turn) .k{white-space:nowrap}.say{font:600 clamp(19px,2.1vw,26px)/1.75 var(--head);max-width:38em;margin-block:clamp(16px,2vw,26px) clamp(22px,2.8vw,36px)}.turn>div>div{border-top:2px solid #ffffff80;padding-top:clamp(18px,2.2vw,28px)}
+@media(max-width:820px){.why,.cred,.turn>div>div,.hear{grid-template-columns:minmax(0,1fr)}.cred{gap:24px}}
+@media(max-width:620px){.less .play img{aspect-ratio:4/3}.folk{grid-template-columns:minmax(0,1fr);gap:28px}}
+@media(max-width:520px){.less h2{font-size:min(29px,7.3vw)}.turn>div{padding:22px 18px}.turn h3{font-size:min(27px,6.5vw)}}
 </style>
 <style data-k id="custom">
 #page [data-c=cnnmzo3][data-c=cnnmzo3]{background:#fff!important}
@@ -602,21 +611,32 @@ main>section:first-child{margin-top:clamp(28px,4vw,48px)}main>.write:first-child
 </div></section>
 
 <section class="less" id="homeless"><div class="wrap">
- <div class="ch"><div class="km"><span>2565</span></div><h2>วันหนึ่งเราอาจจะเป็นคนไร้บ้าน</h2></div>
- <div class="side">
-  <div><a class="play" href="https://youtu.be/-AW0sDDOHYc" target="_blank" rel="noopener"><img src="img/yt--AW0sDDOHYc.jpg" width="1100" height="825" loading="lazy" alt="ผู้คนต่อแถวริมถนน ภาพจากสารคดีเรื่องคนไร้บ้าน"><svg class="pl" viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="30"/><path d="M26 20v24l20-12z"/></svg><span>ดูสารคดีฉบับเต็ม</span></a>
-   <p class="lede">สารคดีที่ชวนสำรวจความเปราะบางของผู้คนในสังคมและระบบสวัสดิการที่ไม่เข้มแข็ง</p>
-   <p><b>ผู้กำกับสารคดี</b> กลุ่มมุ่งมั่นฉายหนังคัดเลือกไปฉายที่โฮสเทลย่านเยาวราช ช่วง Bangkok Design Week 2023</p><span class="course">ผลงานในวิชาเรียน</span></div>
- <ol class="way">
-  <li><h3>เลือกประเด็น</h3><p>หลังโควิด ผมสนใจว่าคนตกงานมีอะไรคอยรับ ก่อนจะเสียที่อยู่</p></li>
-  <li><h3>ตั้งสมมติฐาน</h3><p>คนไร้บ้านเป็นเรื่องใกล้ตัว ถ้าระบบสวัสดิการรับเราไว้ไม่ได้ วันหนึ่งเราอาจเป็นคนไร้บ้าน</p></li>
-  <li><h3>ค้นข้อมูล</h3><p>รวบรวมข้อมูลงานของมูลนิธิ แล้วเตรียมคำถามแยกสำหรับแหล่งข่าวแต่ละกลุ่ม</p></li>
-  <li><h3>ลงพื้นที่</h3><p>สนามหลวง คลองหลอด และแถวอนุสาวรีย์ประชาธิปไตย</p></li>
-  <li><h3>สัมภาษณ์สามกลุ่ม</h3><p>คนไร้บ้าน คนทำงานมูลนิธิ และนักวิชาการ</p></li>
-  <li><h3>โยงชีวิตคนกับโครงสร้าง</h3><p>ผมจำจากอาจารย์ธนพรได้ว่า เมื่อเรามองชีวิตคนผ่านบุญกรรม เราอาจมองข้ามบทบาทของรัฐในการจัดสวัสดิการ หนังพาเรื่องของคนบนถนนไปถึงข้อสรุปเรื่องความเปราะบางของระบบสวัสดิการ</p></li>
-  <li><h3>กำกับการเล่า</h3><p>วางโครงเรื่องและทิศทาง ให้เพื่อนในทีมตัดต่อ</p></li>
- </ol>
+ <div class="ch"><div class="km"><span>2565</span></div><div><p class="nm">UNHOUSEABLE</p><p class="lab">สารคดีสั้น · ผลงานในวิชาเรียน</p></div></div>
+ <h2>เมื่อชีวิตล้มลง<br>สังคมมีอะไร<wbr><span class="k">คอยรองรับ</span><wbr><span class="k">เราบ้าง?</span></h2>
+ <div class="why">
+  <p class="lede">สารคดีเรื่องนี้เริ่มต้นขึ้นในช่วงที่ผมเรียนอยู่<span class="k">ปีสอง</span> เป็นช่วงที่สังคมไทยเพิ่งผ่านวิกฤตโควิดมาไม่นาน หลายคนสูญเสียงาน สูญเสียรายได้ และบางคนสูญเสียกระทั่งบ้านที่เคยอาศัยอยู่</p>
+  <div><p>ผมเริ่มสนใจว่า ในวันที่ชีวิตของใครสักคนต้องเผชิญกับวิกฤต สังคมของเรามีอะไรคอยรองรับเขาบ้าง ก่อนที่ชีวิตจะตกหล่นลงไปไกลกว่าเดิม</p>
+   <p>ความสนใจนี้พาผมไปทำความรู้จักกับปัญหา<span class="k">คนไร้บ้าน</span> และตั้งคำถามถึง<span class="k">ความแข็งแรง</span>ของระบบสวัสดิการทางสังคมไทย</p></div>
  </div>
+ <a class="play" href="https://youtu.be/-AW0sDDOHYc" target="_blank" rel="noopener"><img src="img/yt--AW0sDDOHYc.jpg" width="1100" height="825" loading="lazy" alt="ผู้คนต่อแถวริมถนน ภาพจากสารคดี UNHOUSEABLE"><svg class="pl" viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="30"/><path d="M26 20v24l20-12z"/></svg><span>ชมสารคดีฉบับเต็ม</span></a>
+ <div class="cred">
+  <div><p class="lab">บทบาท</p><h3>ผู้กำกับสารคดี</h3><p>พัฒนาประเด็น ค้นคว้าข้อมูล สัมภาษณ์ เรียบเรียงโครงเรื่อง และกำหนดทิศทางการตัดต่อ</p></div>
+  <div><p class="lab">การจัดแสดง</p><h3>Bangkok Design Week 2023</h3><p>ได้รับคัดเลือกโดยกลุ่มมุ่งมั่นฉายหนัง ให้จัดฉายที่โฮสเทลแห่งหนึ่งในย่านเยาวราช ในช่วง Bangkok Design Week 2023</p></div>
+ </div>
+ <div class="hear"><h3>ออกไปฟังชีวิตของผู้คน</h3>
+  <div><p>ผมเริ่มจากการค้นคว้าข้อมูล พัฒนาประเด็นและ<span class="k">ชุดคำถาม</span> ก่อนลงพื้นที่บริเวณ<span class="k">สนามหลวง</span> <span class="k">คลองหลอด</span> และย่านอนุสาวรีย์ประชาธิปไตย</p>
+   <p>เราเล่าเรื่องผ่านผู้คนสามกลุ่ม ได้แก่ คนไร้บ้าน <span class="k">คนทำงานมูลนิธิ</span> และนักวิชาการ เพื่อทำความเข้าใจปัญหาเดียวกันจากมุมมองที่แตกต่างกัน</p>
+   <p>เมื่อได้เรื่องราวทั้งหมดกลับมา ผมจึง<span class="k">ค่อย ๆ</span> นำ<span class="k">บทสัมภาษณ์</span>มาเรียบเรียง เชื่อมโยงชีวิตของผู้คนเข้ากับภาพใหญ่ของสังคม และกำหนดทิศทาง<span class="k">การเล่าเรื่อง</span>ร่วมกับเพื่อนที่รับหน้าที่ตัดต่อ</p></div>
+ </div>
+ <ul class="folk">
+  <li><img src="img/un-was.jpg" width="1080" height="720" loading="lazy" alt="ภาพจากสารคดี พี่วาสสวมหมวกและหน้ากาก ให้สัมภาษณ์ริมคลอง"><p class="lab">คนไร้บ้าน</p><p>พี่วาส ย่านคลองหลอด</p></li>
+  <li><img src="img/un-atchara.jpg" width="1080" height="720" loading="lazy" alt="ภาพจากสารคดี อัจฉรา สรวารี ให้สัมภาษณ์"><p class="lab">คนทำงานมูลนิธิ</p><p>อัจฉรา สรวารี มูลนิธิอิสรชน</p></li>
+  <li><img src="img/un-thanaporn.jpg" width="1080" height="720" loading="lazy" alt="ภาพจากสารคดี รศ.ดร.ธนพร ศรียากูล ให้สัมภาษณ์"><p class="lab">นักวิชาการ</p><p>รศ.ดร.ธนพร ศรียากูล</p></li>
+ </ul>
+ <div class="sign turn"><div><h3>จากเรื่องของ<span class="k">บุญกรรม</span><br>สู่เรื่องของ<wbr><span class="k">โครงสร้างสังคม</span></h3>
+  <p class="say">สิ่งหนึ่งที่ติดอยู่ในความคิดของผมหลังทำสารคดีเรื่องนี้ คือบทสนทนากับ<span class="k">อาจารย์ธนพร</span> ที่ชวนให้เรากลับมาตั้งคำถามว่า ชีวิตของผู้คนที่ต้องเผชิญกับ<span class="k">ความยากลำบาก</span>เป็นเรื่องของ<span class="k">บุญกรรมวาสนา</span> หรือเป็นเรื่องของการออกแบบสังคมที่เราอาศัยอยู่กันแน่</p>
+  <div><p>ผมเริ่มมองเห็นว่าปัญหา<span class="k">คนไร้บ้าน</span>ไม่ได้เป็นเพียงเรื่องของคนกลุ่มหนึ่งที่ต้องการ<span class="k">ความช่วยเหลือ</span> แต่ยังสะท้อนให้เห็น<span class="k">ความเปราะบาง</span>ของระบบสวัสดิการที่ควรจะเป็น<span class="k">หลักประกัน</span>ให้กับชีวิตของผู้คน</p>
+   <p>และทำให้ผมสนใจ<span class="k">ความแตกต่าง</span>ระหว่างสังคมที่คอยสงเคราะห์ผู้คนหลังจากชีวิตของพวกเขาล้มลง กับสังคมที่พยายามสร้าง<span class="k">หลักประกัน</span>ไม่ให้ผู้คนต้องล้มลงไปไกลขนาดนั้นตั้งแต่แรก</p></div></div></div>
 </div></section>
 
 <section class="cloud" id="cloud">

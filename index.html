@@ -102,7 +102,6 @@ blockquote+p{margin-top:16px}
 .nums{margin-top:28px;border-top:2px solid var(--ink)}
 .nums li{display:flex;justify-content:space-between;gap:20px;align-items:baseline;border-bottom:1px solid #b9c2bd;padding-block:10px}
 .nums b{font:700 clamp(24px,3vw,36px)/1.3 var(--head);white-space:nowrap}
-.ten{margin-top:clamp(56px,7vw,88px);padding-top:32px;border-top:2px solid var(--ink)}
 
 .write article{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.6fr);gap:20px clamp(28px,5vw,72px);padding-block:clamp(32px,4vw,52px);border-top:2px solid var(--ink)}
 .write h2{margin-bottom:clamp(32px,5vw,56px)}
@@ -291,19 +290,16 @@ body:has(.sheet:not([hidden])) .fmt{display:none}
 .logos li{height:64px;width:64px;grid-template:100%/100%;border-radius:12px;overflow:hidden;background:#fff;display:grid;place-items:center;box-shadow:inset 0 0 0 1px #cdd4d0}
 .logos img{width:100%;height:100%;object-fit:contain}
 .logos .wide{width:124px;padding:8px}
-.ten{background:var(--road);margin:0;padding-block:clamp(44px,5vw,72px);border:0}
-.four{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:clamp(20px,2.4vw,32px)}.ten h2{font-size:clamp(24px,2.7vw,34px)}.ten .line{margin-block:18px 10px}.ten .fig b{font-size:clamp(21px,2vw,26px)}.ten .chan img{width:54px}
+.ten{background:var(--road)}
+.four{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:clamp(20px,2.4vw,32px)}
 .top{position:sticky;top:0;z-index:10;background:#fff;border-bottom:1px solid #cdd4d0;font:600 17px/1.4 var(--head)}
 .top .wrap{display:flex;justify-content:space-between;align-items:center;gap:16px}.top ul{display:flex;gap:clamp(14px,2.6vw,32px)}.top a{display:block;padding-block:16px;text-decoration:none;white-space:nowrap}.top a:hover{text-decoration:underline}.top ul{align-items:center}.top .me{font-weight:700;font-size:19px}.top .cta{background:var(--green);color:#fff;border-radius:9px;padding:10px 16px;margin-block:7px}@media(max-width:480px){.top{font-size:16px}.top .me{font-size:17px}.top .wrap{gap:10px}.top ul{gap:clamp(10px,4vw,18px)}.top .cta{padding-inline:13px}}
 .up{position:fixed;right:20px;bottom:20px;z-index:9;width:54px;height:54px;display:grid;place-items:center;border-radius:12px;background:var(--green);box-shadow:inset 0 0 0 3px var(--green),inset 0 0 0 5px #fff,0 3px 14px #0004;opacity:0;visibility:hidden;transition:opacity .2s,visibility .2s}
 .up.on{opacity:1;visibility:visible}.up:hover{background:#00533b}.editing .up,.reading .up{display:none}
 .up svg{width:24px;fill:none;stroke:#fff;stroke-width:4.5;stroke-linecap:round;stroke-linejoin:round}
 main>section:first-child{margin-top:clamp(28px,4vw,48px)}main>.write:first-child{margin-top:0;padding-top:clamp(28px,4vw,56px)}
-.vid img,.wall img{width:100%;display:block;transition:filter .2s}
-.vid:hover img,.wall a:hover img{filter:brightness(1.15)}
-.line{display:flex;flex-wrap:wrap;gap:20px 48px;align-items:center;margin-block:28px 12px}
-.chan{display:flex;gap:14px;align-items:center;font:700 22px/1.3 var(--head);text-decoration:none}
-.chan img{width:68px;border-radius:50%}
+.wall img{width:100%;display:block;transition:filter .2s}
+.wall a:hover img{filter:brightness(1.15)}
 .fig{display:flex;flex-wrap:wrap;gap:16px clamp(28px,4vw,56px)}
 .fig b{display:block;font:700 clamp(27px,3.4vw,42px)/1.25 var(--head)}
 .fig b.t{font-size:clamp(20px,2.2vw,27px);line-height:1.5}
@@ -358,7 +354,7 @@ main>section:first-child{margin-top:clamp(28px,4vw,48px)}main>.write:first-child
 .rest .btn::after{content:"";width:.5em;height:.5em;margin-left:.7em;border:solid;border-width:0 3px 3px 0;rotate:45deg;translate:0 -.15em;transition:rotate .2s}.rest[open] .btn::after{rotate:225deg;translate:0 .15em}
 .rest>.covers{margin-top:clamp(32px,4vw,52px)}.rest .art{aspect-ratio:3/2}
 @media(min-width:521px){.rest .cover:only-child{grid-column:1/-1;position:relative;aspect-ratio:3/1;padding-left:calc(50% + clamp(18px,2.4vw,32px))}.rest .cover:only-child .art{position:absolute;left:0;top:0;width:50%;margin:0}.rest .cover:only-child h3{font-size:clamp(24px,2.7vw,34px)!important}}
-.ten h2+.lede{margin-top:14px}.after{margin-top:clamp(28px,3.4vw,44px)}.bye{max-width:36em;margin-block:14px 22px}
+.after{margin-top:clamp(28px,3.4vw,44px)}.bye{max-width:36em;margin-block:14px 22px}
 .duet{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(18px,2.4vw,32px);margin-top:clamp(48px,6vw,80px);padding-top:clamp(28px,3.4vw,44px);border-top:2px solid var(--ink)}
 .duet .cover{grid-column:auto}.duet .art{aspect-ratio:3/2}.tell h3{margin-bottom:16px}.tell p+p{margin-top:.9em}.tell{padding-right:clamp(0px,2vw,24px)}
 .way{counter-reset:way;margin-top:clamp(40px,5vw,64px)}
@@ -370,11 +366,10 @@ main>section:first-child{margin-top:clamp(28px,4vw,48px)}main>.write:first-child
 .from,.sky{display:grid;gap:clamp(24px,4vw,64px);align-items:center}
 .from{grid-template-columns:minmax(0,1.7fr) minmax(0,1fr)}.sky{grid-template-columns:minmax(0,1fr) minmax(0,1.7fr)}
 :is(.from,.idea,.pgs,.sky,.tri,.mcu,.trail) h3{margin-bottom:10px}:is(.from,.idea,.pgs,.sky,.bts)>h3,:is(.from,.idea,.pgs,.sky)>div>h3{font-size:clamp(23px,2.6vw,34px)}:is(.from,.idea,.pgs,.sky) p{max-width:36em}:is(.from,.idea,.pgs,.sky,.mt,.intro,.ptx) p+p{margin-top:.9em}
-.big{display:block;font:700 clamp(34px,4.4vw,58px)/1.2 var(--head)}
 .trail{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(16px,2vw,28px);margin-top:clamp(20px,3vw,36px)}
 .trail>li:first-child{grid-column:span 2}.trail .ph{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(0,1fr);gap:clamp(16px,2vw,28px);margin-bottom:18px}.trail img{width:100%;aspect-ratio:9/16;object-fit:cover;border-radius:10px}
-.tri{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(20px,3vw,44px)}.ten .tri{margin-top:clamp(20px,2.4vw,32px)}.ten .tri p{font-size:16px;line-height:1.75}
-.mcu{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:clamp(20px,3.4vw,52px);align-items:center;margin-top:clamp(28px,4vw,52px)}.mcu .big{margin-top:14px}.ten .line{margin-top:clamp(28px,3vw,40px)}.ten .line+.lede{margin-block:16px}
+.tri{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(20px,3vw,44px)}
+.mcu{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:clamp(20px,3.4vw,52px);align-items:center;margin-top:clamp(28px,4vw,52px)}
 .story{padding-bottom:0}.life{margin-block:clamp(24px,3vw,40px) clamp(56px,7vw,96px)}
 .life>div{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2.4fr);gap:6px clamp(24px,4vw,56px);padding-block:20px;border-top:1px solid #cdd4d0}.life>div:first-child{border-top:2px solid var(--ink)}
 .life h3{font-size:21px;line-height:1.55}.life p{font-size:18px;max-width:38em}.life .tri b{display:block;font:700 19px/1.5 var(--head);color:var(--green)}.life .tri span{display:block;font-size:16px;line-height:1.7}
@@ -435,6 +430,18 @@ main>section:first-child{margin-top:clamp(28px,4vw,48px)}main>.write:first-child
 .cloud .tale{margin-top:clamp(44px,5.4vw,72px);padding-top:clamp(24px,3vw,40px);border-top:2px solid #ffffff80}.sheet .tale p{font-size:18px}.sheet .tale+.clips{margin-top:clamp(36px,4.6vw,60px)}
 @media(max-width:820px){.tale{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:520px){.cloud h2{font-size:min(29px,7.3vw)}.sheet .tale p{font-size:17px}}
+/* Ten Creation: ช่องยูทูบสมัยมัธยม (บรีฟ 27 ธ.ค. 2569) */
+.ten{--gap:clamp(44px,5.4vw,72px)}.ten .ch{margin-bottom:clamp(20px,2.6vw,34px)}.ten .ch .lab{margin:0}
+.ten h2{font-size:clamp(29px,5.3vw,66px);line-height:1.32;text-wrap:wrap}
+.ten .three{gap:clamp(20px,3vw,44px);margin-top:clamp(32px,4vw,52px);padding-top:clamp(18px,2.2vw,28px);border-top:2px solid var(--ink)}.ten .three b{font-size:clamp(38px,5.7vw,72px);line-height:1.2;color:var(--green)}
+.ten .fig .k{display:inline}
+.did{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:12px 40px;margin-top:clamp(20px,2.4vw,32px)}
+.ten .mcu{grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);margin-top:var(--gap)}.mcu h3{font-size:clamp(23px,2.6vw,34px)}.mcu p+p{margin-top:.9em}.mcu .seen{font:600 clamp(20px,2vw,25px)/1.5 var(--head)}.mcu .btn{margin-top:14px}
+.ten .four{gap:clamp(24px,2.4vw,28px) clamp(16px,2.2vw,28px);margin-top:clamp(28px,3.4vw,44px)}
+.ten .tri{margin-top:var(--gap);padding-top:clamp(20px,2.4vw,32px);border-top:2px solid var(--ink)}.ten .tri p+p,.outro p+p{margin-top:.8em}
+.outro{margin-top:var(--gap)}.outro p{font:600 clamp(19px,2vw,24px)/1.75 var(--head);max-width:34em}.outro .btn{margin-top:clamp(20px,2.4vw,30px)}
+@media(max-width:820px){.ten .mcu{grid-template-columns:minmax(0,1fr)}.ten .three{gap:0;padding-top:0}.ten .three li{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:16px;align-items:center;padding-block:12px;border-bottom:1px solid #b9c2bd}.ten .three b{font-size:clamp(32px,9.4vw,60px)}.ten .tri{gap:36px}}
+@media(max-width:520px){.ten h2{font-size:min(29px,7.3vw)}}
 </style>
 <style data-k id="custom">
 #page [data-c=cnnmzo3][data-c=cnnmzo3]{background:#fff!important}
@@ -669,19 +676,42 @@ main>section:first-child{margin-top:clamp(28px,4vw,48px)}main>.write:first-child
 </section>
 
 <section class="ten" id="ten"><div class="wrap">
- <h2>เริ่มจากเด็ก ม.1 ที่ชอบเล่าหนังให้คนอื่นฟัง</h2>
- <p class="lede">กลับจากโรงเรียน ผมต้องดู FEDFE, VRZO และนักแคสต์เกมทุกเย็น อยากทำบ้าง แต่ไม่มีกล้อง คอมก็ไม่แรง เลยเริ่มจากไมค์ราคาหลักร้อย</p>
- <div class="tri">
-  <div><h3>อยากมีสถานีโทรทัศน์</h3><p>ตอนนั้นมีช่อง 3 5 7 9 แล้ว ผมเลยจะเป็นช่อง 10 เห็นคำว่า Corporation บนลังเบียร์สิงห์แล้วดูใหญ่โตดี ก็ตั้งชื่อว่า Ten Corporation ก่อนจะมาเป็น Ten Creation</p></div>
-  <div><h3>หัดเองทีละอย่าง</h3><p>เขียนบทเอง ทำปกใน Sony Vegas แล้วค่อยหัด Photoshop กับ Premiere พ่อช่วยซื้อคอม ส่วนผมเก็บเงินซื้อไมค์คอนเดนเซอร์ ตัวนั้นยังใช้อัดเสียงอยู่ถึงตอนนี้</p></div>
-  <div><h3>จากพากย์ มาเป็นเล่าหนัง</h3><p>เริ่มจากพากย์การ์ตูน เกม และตัวอย่างหนัง แล้วขยับมาทำรายการล้อหนัง ตัวอย่างที่แท้จริง รีวิว และเล่าเรื่องมาร์เวล</p></div>
+ <div class="ch"><img class="clogo" src="img/logo/ten-creation.jpg" alt="โลโก้ Ten Creation" loading="lazy"><div><p class="nm">Ten Creation</p><p class="lab">YouTube Channel · <span class="k">เริ่มต้น พ.ศ. 2557</span></p></div></div>
+ <h2>ความฝันอยากทำสื่อ<br>เริ่มต้นขึ้นใน<span class="k">ห้องนอน</span></h2>
+ <p class="sub">ช่องยูทูบเกี่ยวกับ<span class="k">ภาพยนตร์</span> รีวิว <span class="k">วิเคราะห์</span><span class="k">ตัวอย่างหนัง</span> และ<span class="k">เรื่องราว</span>ใน<span class="k">จักรวาลมาร์เวล</span> ที่ผมเริ่มทำตั้งแต่สมัย <span class="k">ม.1</span></p>
+ <div class="why">
+  <p class="lede">สมัย <span class="k">ม.1</span> กลับจากโรงเรียน สิ่งที่ผมทำแทบทุกเย็นคือเปิด<span class="k">คอมพิวเตอร์</span>ดู FEDFE, VRZO และเหล่านักแคสต์เกม <span class="k">ดูไปดูมา</span>ก็เริ่มอยากมีรายการเป็นของ<span class="k">ตัวเอง</span>บ้าง</p>
+  <div><p>ตอนนั้นผมไม่มีกล้อง <span class="k">คอมพิวเตอร์</span>ก็ไม่ได้แรงอะไรนัก สิ่งที่พอจะมีคือ<span class="k">ไมโครโฟน</span>ราคา<span class="k">หลักร้อย</span> กับความอยากลองทำอะไรสักอย่างให้คนอื่นได้ดู</p>
+   <p>นั่นคือจุดเริ่มต้นของ <span class="k">Ten Creation</span> ช่องยูทูบที่ผมใช้เวลาหลายปีในชีวิต<span class="k">วัยมัธยม</span>ไปกับการทดลองเป็น<span class="k">คนทำสื่อ</span></p></div>
  </div>
- <div class="four"><a class="vid" href="https://youtu.be/a_TZoTaViaA" target="_blank" rel="noopener"><img src="img/v/a_TZoTaViaA.jpg" width="640" height="360" loading="lazy" alt="ปกคลิป ตัวอย่างที่แท้จริงของ Avengers: Infinity War"></a><a class="vid" href="https://youtu.be/G_ii4Ex-aW8" target="_blank" rel="noopener"><img src="img/v/G_ii4Ex-aW8.jpg" width="640" height="360" loading="lazy" alt="ปกคลิป รีวิวเทเน็ต"></a><a class="vid" href="https://youtu.be/rzTC1TUFc4o" target="_blank" rel="noopener"><img src="img/v/rzTC1TUFc4o.jpg" width="640" height="360" loading="lazy" alt="ปกคลิป กางตัวอย่าง WandaVision เจาะจุดเชื่อมโยง Doctor Strange ภาค 2"></a></div>
- <div class="mcu"><a class="vid" href="https://youtu.be/aD2oJR41qOY" target="_blank" rel="noopener"><img src="img/v/aD2oJR41qOY.jpg" width="640" height="360" loading="lazy" alt="ปกคลิป สรุปจักรวาลมาร์เวล"></a><div><h3>เล่าไทม์ไลน์จักรวาลมาร์เวล</h3><p>ช่วงก่อน Infinity War และ Endgame ผมเรียบเรียง พากย์ และตัดต่อไทม์ไลน์มาร์เวลคนเดียว ดัดแปลงจากบทความของหลวงจีนหอไตรที่ผมซื้อสิทธิ์มา ทำได้สามภาค ยังไปไม่ถึงปลายจักรวาล</p><b class="big">1.81 ล้าน</b><span>ยอดชมคลิปสรุปจักรวาลมาร์เวล</span></div></div>
- <div class="line"><a class="chan" href="https://www.youtube.com/@TENCREATION10" target="_blank" rel="noopener"><img src="img/logo/ten-creation.jpg" alt=""><b>Ten Creation</b></a>
- <ul class="fig"><li><b>77,600</b><span>ผู้ติดตาม</span></li><li><b>6.08 ล้าน</b><span>ยอดชมรวม</span></li></ul></div>
- <p class="lede" data-ph="เขียนสิ่งที่ Ten Creation ทำให้รู้เกี่ยวกับตัวเอง"></p>
- <p class="small muted">เริ่มปี 2557 คิด เขียน พากย์ ตัดต่อ และทำปกเองทั้งหมดจนจบ ม.6 ตัวเลขโดยประมาณจากหน้าช่อง 25 ธันวาคม 2569</p>
+ <ul class="fig three"><li><b>77,600</b><span>ผู้ติดตาม</span></li><li><b>6.08 ล้าน</b><span>ยอดรับชมทั้งช่อง</span></li><li><b>1.81 ล้าน</b><span>ยอดรับชมคลิปสรุป<span class="k">จักรวาลมาร์เวล</span></span></li></ul>
+ <div class="did"><p class="role"><b>บทบาท</b><span class="k">คิดประเด็น ·</span> <span class="k">เขียนบท ·</span> <span class="k">พากย์เสียง ·</span> <span class="k">ตัดต่อ ·</span> <span class="k">ออกแบบภาพปก</span></p><p class="small muted">ตัวเลขโดยประมาณ <span class="k">ณ วันที่ 25 ธันวาคม 2569</span></p></div>
+ <div class="mcu"><a class="clip" href="https://youtu.be/aD2oJR41qOY" target="_blank" rel="noopener"><span class="im"><img src="img/v/aD2oJR41qOY.jpg" width="640" height="360" loading="lazy" alt="ปกคลิป สรุปจักรวาลมาร์เวล"></span></a>
+  <div><h3>เล่าไทม์ไลน์<span class="k">จักรวาลมาร์เวล</span></h3>
+   <p>ช่วงก่อน Avengers: Infinity War และ Endgame ผมลองหยิบ<span class="k">เรื่องราว</span>ที่<span class="k">กระจัดกระจาย</span>อยู่ใน<span class="k">ภาพยนตร์</span>หลายเรื่องมา<span class="k">เรียบเรียง</span>เป็นไทม์ไลน์เดียวกัน โดยดัดแปลงจากบทความของ<span class="k">หลวงจีนหอไตร</span>ที่ผมซื้อ<span class="k">ลิขสิทธิ์</span>มา</p>
+   <p>ผมรับผิดชอบการ<span class="k">เรียบเรียง</span>บท <span class="k">พากย์เสียง</span> และ<span class="k">ตัดต่อ</span>ด้วย<span class="k">ตัวเอง</span>ทั้งหมด ทำออกมาได้<span class="k">สามภาค</span> แม้สุดท้ายจะยังเล่า<span class="k">ไปไม่ถึง</span><span class="k">ปลายทาง</span>ของจักรวาลก็ตาม</p>
+   <p class="seen">ยอดชม <span class="k">1.81 ล้านครั้ง</span></p>
+   <a class="btn" href="https://youtu.be/aD2oJR41qOY" target="_blank" rel="noopener">รับชมวิดีโอ</a></div></div>
+ <ul class="four">
+  <li><a class="clip" href="https://youtu.be/a_TZoTaViaA" target="_blank" rel="noopener"><span class="im"><img src="img/v/a_TZoTaViaA.jpg" width="640" height="360" loading="lazy" alt="ปกคลิป ตัวอย่างที่แท้จริงของ Avengers: Infinity War"></span><b>ล้อเลียนตัวอย่างภาพยนตร์</b></a></li>
+  <li><a class="clip" href="https://youtu.be/G_ii4Ex-aW8" target="_blank" rel="noopener"><span class="im"><img src="img/v/G_ii4Ex-aW8.jpg" width="640" height="360" loading="lazy" alt="ปกคลิป รีวิวเทเน็ต"></span><b>รีวิวภาพยนตร์</b></a></li>
+  <li><a class="clip" href="https://youtu.be/rzTC1TUFc4o" target="_blank" rel="noopener"><span class="im"><img src="img/v/rzTC1TUFc4o.jpg" width="640" height="360" loading="lazy" alt="ปกคลิป กางตัวอย่าง WandaVision เจาะจุดเชื่อมโยง Doctor Strange ภาค 2"></span><b>วิเคราะห์ตัวอย่างภาพยนตร์</b></a></li>
+ </ul>
+ <div class="tri">
+  <div><h3>ทำไมต้องชื่อ <span class="k">Ten Creation?</span></h3>
+   <p>ตอนนั้น<span class="k">โทรทัศน์</span>บ้านเรามีช่อง <span class="k">3, 5, 7 และ 9</span> กันแล้ว ผมเลยคิด<span class="k">เล่น ๆ</span> ว่า ถ้าจะมีช่องของ<span class="k">ตัวเอง</span><span class="k">สักช่อง</span> ขอเป็น<span class="k">ช่อง 10</span> ก็แล้วกัน</p>
+   <p>ส่วนคำว่า Corporation ผมไปเห็นมาจาก<span class="k">ลังเบียร์สิงห์</span> รู้สึกว่ามันดู<span class="k">ใหญ่โต</span>ดี เลยตั้งชื่อช่องเสีย<span class="k">ใหญ่โต</span>ว่า <span class="k">Ten Corporation</span> ก่อนจะเปลี่ยนมาเป็น <span class="k">Ten Creation</span> ในเวลาต่อมา</p></div>
+  <div><h3>โรงเรียนสอน<span class="k">ทำสื่อ</span><span class="k">แห่งแรกของผม</span></h3>
+   <p>ผมเริ่มหัด<span class="k">เขียนบท</span> <span class="k">พากย์เสียง</span> <span class="k">ตัดต่อ</span>ด้วย <span class="k">Sony Vegas</span> ทำปกคลิป ก่อนจะ<span class="k">ค่อย ๆ</span> ทำความรู้จัก Photoshop และ <span class="k">Premiere Pro</span></p>
+   <p>พ่อช่วยซื้อ<span class="k">คอมพิวเตอร์</span>ให้ ส่วนผมก็เก็บเงินซื้อ<span class="k">ไมโครโฟน</span><span class="k">คอนเดนเซอร์</span>ด้วย<span class="k">ตัวเอง</span> ซึ่งเป็นไมค์ตัวที่ผมยังใช้อัดเสียงมาจนถึง<span class="k">ทุกวันนี้</span></p>
+   <p>ช่องยูทูบแห่งนี้จึงเป็นเหมือน<span class="k">ห้องเรียน</span>ที่ผมได้ทดลองทำอะไรหลายอย่างด้วย<span class="k">ตัวเอง</span> ก่อนที่จะรู้เสียอีกว่าในอนาคตจะได้เข้าไปเรียนที่คณะ<span class="k">นิเทศศาสตร์</span></p></div>
+  <div><h3>จากนักพากย์ <span class="k">สู่คนเล่าเรื่องภาพยนตร์</span></h3>
+   <p>ผมเริ่มจากการพากย์การ์ตูน เกม และ<span class="k">ตัวอย่างภาพยนตร์</span> ก่อนจะ<span class="k">ค่อย ๆ</span> ขยับมาทำรายการ<span class="k">ล้อเลียนหนัง</span> รีวิว<span class="k">ภาพยนตร์</span> <span class="k">วิเคราะห์</span>ตัวอย่าง และเล่า<span class="k">เรื่องราว</span>ใน<span class="k">จักรวาลมาร์เวล</span></p>
+   <p>จากเด็กที่ชอบดูหนัง ผมเริ่ม<span class="k">สนุก</span>กับการหยิบสิ่งที่<span class="k">ตัวเอง</span>สนใจมาเล่า<span class="k">ให้คนอื่นฟัง</span> และค้นหาว่าจะเล่าอย่างไรให้คนอื่น<span class="k">สนุก</span>ไปกับมันด้วย</p></div>
+ </div>
+ <div class="outro"><p>ตอนนั้นผมยังไม่รู้ด้วยซ้ำว่า<span class="k">คนทำสื่อ</span>เขาทำงานกันอย่างไร รู้เพียงว่าผม<span class="k">สนุก</span>กับ<span class="k">การได้เล่าเรื่อง</span>ที่<span class="k">ตัวเอง</span>ชอบ<span class="k">ให้คนอื่นฟัง</span></p>
+  <p>ผ่านมาหลายปี ผมก็ยัง<span class="k">สนุก</span>กับสิ่งนั้นอยู่<span class="k">เหมือนเดิม</span></p>
+  <a class="btn" href="https://www.youtube.com/@TENCREATION10" target="_blank" rel="noopener">เยี่ยมชมช่อง YouTube Ten Creation</a></div>
 </div></section>
 
 <section class="works" id="more"><div class="wrap">

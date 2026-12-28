@@ -475,14 +475,14 @@ main>section:first-child{margin-top:clamp(28px,4vw,48px)}main>.write:first-child
 .story{--far:clamp(72px,9.5vw,136px)}
 .bio{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);grid-template-rows:auto 1fr;gap:clamp(20px,2.6vw,34px) clamp(32px,6vw,92px)}.bio figure{grid-area:1/2/3/3}.bio img{width:100%}.bio .lab{margin-bottom:8px}
 .btx p{font-size:19px;line-height:1.95;max-width:33em}.btx p+p{margin-top:1.05em}.btx a{color:var(--green);text-decoration-thickness:2px}.btx h3{font-size:clamp(26px,3.1vw,40px);line-height:1.35;margin-bottom:clamp(16px,1.8vw,24px)}.btx .say{font-size:clamp(23px,2.6vw,34px);line-height:1.5;margin-block:1em;color:var(--green)}
-.bit{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.5fr);gap:28px clamp(32px,6vw,92px);align-items:start;margin-top:var(--far)}.alt2{grid-template-columns:minmax(0,1.7fr) minmax(0,1fr)}
+.sci,.bit{display:grid;gap:28px clamp(32px,6vw,92px);align-items:start;margin-top:var(--far)}.sci{grid-template-columns:minmax(0,1fr) minmax(0,1.7fr)}.sci .btx{grid-column:2}.sci h3{font-size:clamp(28px,3.4vw,44px);line-height:1.35}.sci>.say{grid-column:1/-1;max-width:none;font-size:clamp(34px,6.6vw,84px);line-height:1.3;color:var(--green);margin-block:clamp(20px,3.4vw,48px)}.bit{grid-template-columns:minmax(0,1.7fr) minmax(0,1fr)}
 .shot{display:block;text-decoration:none}.shot img{width:100%}.shot b{display:block;font:600 17px/1.5 var(--head);color:var(--green);margin-top:10px;text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:.25em}.shot:hover b{text-decoration-thickness:3px}.dogs{display:grid;gap:26px}
 .fans{margin-top:var(--far)}.fans>h3{font-size:clamp(26px,3.1vw,40px);line-height:1.35;margin-bottom:clamp(24px,3vw,40px)}.story h4{margin:0 0 6px;font:700 clamp(22px,2vw,26px)/1.45 var(--head);color:var(--green)}
 .pens,.into{list-style:none;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(28px,3.4vw,48px) clamp(32px,6vw,92px)}.pens p,.into p{font-size:17px}.pens p{max-width:30em}.into{grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(28px,3.6vw,56px)}.into p+p{margin-top:.8em}
 .bok{display:grid;grid-template-columns:clamp(150px,19vw,232px) minmax(0,1fr);gap:28px clamp(28px,5vw,72px);align-items:start;margin-top:var(--far)}.bok img{width:100%;box-shadow:0 2px 5px #1f242733,0 14px 30px #1f242726}.bok h3{margin-bottom:12px}.bok .lab{font-size:20px;margin:0}.bok .lab+.by{font-size:16px;line-height:1.7;color:var(--soft);margin:0 0 20px}
 .story .pitch{margin-top:var(--far)}.aim h3{font-size:clamp(38px,6.2vw,76px);line-height:1.2;margin-bottom:clamp(22px,3vw,40px)}.aim p{font-size:clamp(19px,1.6vw,21px);line-height:1.95;max-width:34em}.aim p+p{margin-top:1.05em}.aim .say{font-size:clamp(22px,2.5vw,32px);line-height:1.65;max-width:27em;margin-block:0 1.1em}.aim p+.say{font-size:clamp(28px,3.8vw,48px);line-height:1.4;margin:1em 0 0}
 .story .pitch blockquote{font-size:clamp(21px,2.2vw,28px);line-height:1.7;max-width:19em;margin-top:clamp(64px,8vw,112px)}.story .pitch .lead{font-size:.8em;margin-bottom:.4em}
-@media(max-width:820px){.bit,.alt2{grid-template-columns:minmax(0,1fr)}.bit:not(.alt2)>.shot{max-width:560px}.dogs{grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}.into{grid-template-columns:minmax(0,1fr);gap:32px}}
+@media(max-width:820px){.sci,.bit{grid-template-columns:minmax(0,1fr)}.sci .btx{grid-column:auto}.dogs{grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}.into{grid-template-columns:minmax(0,1fr);gap:32px}}
 @media(max-width:620px){.bio{grid-template-columns:minmax(0,1fr);grid-template-rows:none}.bio figure{grid-area:auto;max-width:460px}}
 @media(max-width:560px){.btx p{font-size:18px}.pens{grid-template-columns:minmax(0,1fr);gap:26px}.bok{grid-template-columns:minmax(0,1fr)}.bok figure{width:148px}}
 /* ดวงอาทิตย์: วงเขียวเกิดหลังดวงอาทิตย์ ขยายออก แล้วจางหายเมื่อถึงรัศมีใหญ่สุด (ขนาดของ .sun) ไม่มีวงค้างอยู่กับที่ */
@@ -785,23 +785,35 @@ main>section:first-child{margin-top:clamp(28px,4vw,48px)}main>.write:first-child
 
 <section class="story" id="about"><div class="wrap">
  <div class="bio">
-  <div class="bhd"><p class="lab">เกี่ยวกับผม</p><h2>ผมสงสัยมาตลอดว่า หนังมี<span class="k">คาถาวิเศษ</span>อะไร</h2></div>
+  <div class="bhd"><p class="lab">เกี่ยวกับผม</p><h2>ผมสงสัยมาตลอดว่า<wbr>หนังมี<span class="k">คาถาวิเศษ</span>อะไร</h2></div>
   <figure><img src="img/prem-2.jpg" width="760" height="950" loading="lazy" alt="เปรมสวมแว่น ยิ้มกว้าง"></figure>
   <div class="btx"><p>ผมเกิดและโตแถว<span class="k">ชานเมืองโคราช</span> ที่บ้านเป็น<span class="k">ร้านขายของชำ</span> ตอนเด็กผม<span class="k">อยู่คนเดียว</span>ได้<span class="k">นาน ๆ</span> เห็นภาพหนึ่งภาพก็แต่ง<span class="k">นิทาน</span>ต่อ<span class="k">ในหัว</span>ได้เป็น<span class="k">ฉาก ๆ</span></p>
-   <p>พอโตขึ้นมาแล้วได้ดูหนัง ผมก็เริ่มสงสัยว่าหนังมี<span class="k">คาถาวิเศษ</span>อะไร ถึงทำให้เรานั่ง<span class="k">เอาใจช่วย</span>คนที่เพิ่งรู้จักกันได้เป็น<span class="k">ชั่วโมง</span><span class="k">กว่า ๆ</span> ทั้งที่ชีวิตเขาไม่ได้<span class="k">คล้ายเราเลย</span></p>
+   <p><span class="k">แฟนฉัน</span>เป็นหนัง<span class="k">เรื่องแรก ๆ</span> ในชีวิตที่ผมมี<span class="k">ความทรงจำ</span>เกี่ยวกับมัน และจนถึงวันนี้ก็ยังเป็น<span class="k">หนังที่ผมรัก</span><span class="k">ที่สุด</span></p>
+   <p>ตอนเด็กผมมีเพื่อน<span class="k">ผู้หญิง</span>คนหนึ่งที่<span class="k">แอบชอบ</span> เราเล่นด้วยกัน <span class="k">ถูกเพื่อนล้อ</span>ว่า<span class="k">ชอบกัน</span> ได้เล่นเป็น<span class="k">พ่อเป็นแม่กัน</span> จนกระทั่ง<span class="k">วันหนึ่ง</span>เธอ<span class="k">ย้ายบ้านไป</span>โดยที่ผมไม่ทันได้รู้เรื่อง<span class="k">อะไรเลย</span></p>
+   <p>ผมไม่มีแม้แต่<span class="k">รูปถ่าย</span>ของเธอด้วยซ้ำ จำได้เพียงชื่อและ<span class="k">หน้าตา</span>อัน<span class="k">สดใส</span>ของเธอ<span class="k">ในวันนั้น</span></p>
+   <p class="say">เธอมี<span class="k">ตัวตน</span>อยู่ใน<span class="k">ความทรงจำ</span><span class="k">ของผมเท่านั้น</span></p>
+   <p>พอได้ดู<span class="k">แฟนฉัน</span> ทั้ง<span class="k">บรรยากาศ</span>การเล่นสนุกของ<span class="k">เด็ก ๆ</span> <span class="k">เสียงเพลง</span> และ<span class="k">เรื่องราว</span>ของเพื่อนที่ต้อง<span class="k">จากกัน</span> มันทำงานกับผม<span class="k">เหลือเกิน</span> <span class="k">ราวกับว่า</span>มี<span class="k">ชีวิตของผม</span>อยู่ในหนัง<span class="k">เรื่องนั้นด้วย</span></p>
+   <p>พอโตขึ้นมาและได้ดูหนังมากขึ้น ผมก็เริ่มสงสัยว่าหนังมี<span class="k">คาถาวิเศษ</span>อะไร ถึงทำให้เรานั่ง<span class="k">เอาใจช่วย</span>คนที่เพิ่งรู้จักกันได้เป็น<span class="k">ชั่วโมง</span><span class="k">กว่า ๆ</span> ทั้งที่ชีวิตเขา<span class="k">ไม่ได้คล้ายเราเลย</span></p>
    <p>เราดีใจไปกับเขา เสียใจไปกับเขา บางครั้ง<span class="k">ถึงขั้น</span><span class="k">ร้องไห้</span>ให้กับชีวิตของคนที่ไม่มี<span class="k">ตัวตน</span><span class="k">อยู่จริง</span>ด้วยซ้ำ</p>
    <p>ผมสนใจ<span class="k">คาถาวิเศษ</span><span class="k">แบบนั้น</span>มาตลอด</p></div>
  </div>
- <div class="bit">
-  <a class="shot" href="#distance-film"><img src="img/dream.jpg" width="1280" height="720" loading="lazy" alt="ชายหนุ่มสองคนนั่งหันหลังข้างกัน มองทุ่งนาและต้นตาล ภาพจากหนังสั้น ครั้งหนึ่งเคยฝันดี"><b>ครั้งหนึ่งเคยฝันดี</b></a>
-  <div class="btx"><h3><span class="k">เพื่อนวัยเด็ก</span>ที่มี<span class="k">ทางเลือก</span><span class="k">ไม่เท่ากัน</span></h3>
-   <p>ผมโตมาใน<span class="k">ครอบครัว</span>ที่พ่อแม่สามารถส่งผมไปเรียนในเมืองได้ ที่บ้านมี<span class="k">คอมพิวเตอร์</span> มี<span class="k">อินเทอร์เน็ต</span> และผมมีโอกาสได้ลองทำอะไรหลายอย่างที่<span class="k">ตัวเองสนใจ</span></p>
-   <p>เพื่อนบางคนที่โตมาด้วยกันเก่งกว่าผมตั้งหลายเรื่อง แต่พอถึงวัยที่<span class="k">ต้องเลือกว่า</span>อยากเรียนอะไร อยากทำงานอะไร ผมกลับมี<span class="k">ทางเลือก</span>เยอะกว่าเขา<span class="k">อยู่พอสมควร</span></p>
-   <p><span class="k">โรงเรียน</span><span class="k">ดี ๆ</span> อยู่ในเมือง <span class="k">โรงพยาบาล</span>ก็มีคนแน่น <span class="k">รถสาธารณะ</span>ไปไม่ถึง<span class="k">บางพื้นที่</span> งานที่เลือกทำได้มีอยู่ไม่กี่แบบ</p>
-   <p>พอมาเรียน<span class="k">นิเทศศาสตร์</span>ที่<span class="k">จุฬาฯ</span> วิชา<span class="k">สังคมศาสตร์</span>กับงานข่าวทำให้ผมเริ่มเข้าใจว่าสิ่งที่เคยเห็นมาตั้งแต่เด็กเกี่ยวข้องกับ<span class="k">โครงสร้าง</span>ทางสังคมอย่างไร</p>
-   <p><span class="k">ความสงสัย</span>นี้ตามผมไปจนถึงหนังจบเรื่อง <a href="#distance-film">“ครั้งหนึ่งเคยฝันดี”</a> ที่ผมหยิบ<span class="k">ตัวเอง</span>กับ<span class="k">เพื่อนวัยเด็ก</span>มาเป็น<span class="k">ต้นทาง</span>ของ<span class="k">ตัวละคร</span><span class="k">สองคน</span></p></div>
+ <div class="sci">
+  <h3><span class="k">เด็กสายวิทย์</span>ที่อยากเรียน<span class="k">นิเทศศาสตร์</span></h3>
+  <div class="btx"><p>ผมมี<span class="k">พี่ ๆ</span> <span class="k">ผู้กำกับ</span>หนังเรื่อง<span class="k">แฟนฉัน</span>เป็น<span class="k">ไอดอล</span> และฝันอยากเข้าเรียน<span class="k">นิเทศศาสตร์</span> <span class="k">จุฬาฯ</span> มาตั้งแต่<span class="k">สมัยมัธยม</span></p>
+   <p>แต่ชีวิตใน<span class="k">วัยมัธยม</span>ของผมกลับอยู่กับ<span class="k">วิทยาศาสตร์</span>มาตลอด ทั้ง <span class="k">ม.ต้น</span> และ <span class="k">ม.ปลาย</span> ผมเรียน<span class="k">ห้องเรียนพิเศษ</span><span class="k">วิทยาศาสตร์</span>และ<span class="k">คณิตศาสตร์</span> (SMTE) เคยไปแข่งขัน<span class="k">ฟิสิกส์สัประยุทธ์</span><span class="k">ภาคอีสาน</span> และเข้าค่าย <span class="k">สอวน.</span> <span class="k">ชีววิทยา</span> <span class="k">ขณะเดียวกัน</span>ก็ทำคลิปลง YouTube มาตั้งแต่ <span class="k">ม.1</span> จนถึง <span class="k">ม.6</span></p>
+   <p>พอถึงวัยที่<span class="k">ต้องเลือกว่า</span>จะเรียนต่ออะไร ผมลองถาม<span class="k">ตัวเอง</span>ว่า ยังอยากใช้ชีวิตใน<span class="k">มหาวิทยาลัย</span>ไปกับการจำ<span class="k">สูตรฟิสิกส์</span> <span class="k">ดุลสมการเคมี</span> หรือ<span class="k">ท่องจำ</span>การจัด<span class="k">หมวดหมู่</span><span class="k">สิ่งมีชีวิต</span><span class="k">อยู่ไหม</span></p>
+   <p>ขนาด<span class="k">ชีววิทยา</span>ที่เป็น<span class="k">วิชาโปรด</span>ที่สุดในสายวิทย์ของผม ผมก็ยังรู้สึกว่ามีอะไรที่ชอบ<span class="k">มากกว่านั้น</span><span class="k">อยู่ดี</span></p></div>
+  <p class="say">ก็คือ<span class="k">ภาพยนตร์</span><span class="k">และการทำสื่อ</span></p>
+  <div class="btx"><p>หลังจบ <span class="k">ม.6</span> ผมสอบไม่ติด<span class="k">นิเทศศาสตร์</span> <span class="k">จุฬาฯ</span> แต่สอบติดคณะ<span class="k">ครุศาสตร์</span> <span class="k">จุฬาฯ</span> <span class="k">เอกวิทยาศาสตร์</span> <span class="k">(ชีววิทยา)</span> ในรอบ Portfolio</p>
+   <p>ผม<span class="k">ตัดสินใจ</span><span class="k">สละสิทธิ์</span>และอยู่บ้าน<span class="k">อ่านหนังสือสอบ</span>ใหม่อีก<span class="k">หนึ่งปี</span> <span class="k">ทะเลาะ</span>กับที่บ้าน<span class="k">ครั้งใหญ่</span>อยู่<span class="k">เหมือนกัน</span> ผมเองก็<span class="k">ดื้อเอาเรื่อง</span> แต่<span class="k">ความฝัน</span>ที่อยากเรียน<span class="k">นิเทศศาสตร์</span>เป็น<span class="k">เป้าหมาย</span>ใหญ่ที่สุดในชีวิตของผม <span class="k">ณ เวลานั้น</span><span class="k">จริง ๆ</span></p>
+   <p>จนกระทั่งเดือน<span class="k">ธันวาคม</span> <span class="k">น้องรหัส</span><span class="k">สมัยมัธยม</span>ส่งโพสต์<span class="k">เฟซบุ๊ก</span>มาให้ บอกว่าคณะ<span class="k">นิเทศศาสตร์</span> <span class="k">จุฬาฯ</span> เปิด<span class="k">รับสมัคร</span>รอบ Portfolio <span class="k">เป็นครั้งแรก</span></p>
+   <p>ผม<span class="k">รวบรวม</span><span class="k">ผลงาน</span>ที่ทำมาตลอด<span class="k">หลายปี</span> ทั้งคลิป YouTube <span class="k">ผลงาน</span><span class="k">การแข่งขัน</span> <span class="k">รางวัลชนะเลิศ</span>การประกวด<span class="k">รัฐธรรมนูญในฝัน</span>ของ iLaw และ<span class="k">ผลิตผลงานใหม่</span>ตามโจทย์ที่คณะ<span class="k">กำหนด</span></p>
+   <p>จำได้ว่าผมยื่นพอร์ตใน<span class="k">วันสุดท้าย</span>ของการ<span class="k">รับสมัคร</span></p>
+   <p>จาก<span class="k">ผู้สมัคร</span><span class="k">สองร้อยกว่าคน</span> ผมเป็น<span class="k">หนึ่งในแปดคน</span>ที่ได้เข้า<span class="k">สัมภาษณ์</span> และเป็น<span class="k">หนึ่งในห้าคน</span>ที่ได้เข้าเรียนสาขา<span class="k">ออกแบบ</span>และ<span class="k">ผลิตสื่อ</span> ผ่านรอบ Portfolio <span class="k">รุ่นแรก</span>ของคณะ<span class="k">นิเทศศาสตร์</span> <span class="k">จุฬาฯ</span> ใน<span class="k">ปี 2564</span></p>
+   <p>วันที่รู้ผล ผมแทบ<span class="k">ไม่ได้นอน</span> เป็นวันเดียวกับ<span class="k">งานแต่งงาน</span>ของ<span class="k">คุณครู</span><span class="k">สมัยมัธยม</span>พอดี <span class="k">เพื่อน ๆ</span> ที่ชวนผมไป<span class="k">งานแต่ง</span>จึงเป็น<span class="k">กลุ่มแรก</span>ที่ได้ร่วม<span class="k">ดีใจกับผม</span> ก่อนที่ผมจะกลับมาบอก<span class="k">ครอบครัว</span>ว่าผมทำได้แล้ว<span class="k">จริง ๆ</span></p>
+   <p><span class="k">สี่ปีต่อมา</span> ผม<span class="k">เรียนจบ</span>จากคณะที่เคย<span class="k">เฝ้าฝัน</span>อยากเข้าเรียน ด้วย<span class="k">เกียรตินิยมอันดับหนึ่ง</span> และ<span class="k">เกรดเฉลี่ย 3.76</span></p></div>
  </div>
- <div class="bit alt2">
+ <div class="bit">
   <div class="btx"><h3>จาก<span class="k">คนชอบดูหนัง</span> <span class="k">มาเป็นคนชอบเขียนหนังสือ</span></h3>
    <p>สมัยเรียน<span class="k">มหาวิทยาลัย</span> นอกจากวิชา<span class="k">ภาพยนตร์</span>แล้ว อีกวิชาหนึ่งที่ผมชอบมากคือ<span class="k">ศิลปะการเขียนร้อยแก้ว</span>ที่คณะ<span class="k">อักษรศาสตร์</span></p>
    <p>ผมเป็นหนุ่ม<span class="k">นิเทศฯ</span> คนเดียวในห้อง ได้ลองเขียนทั้ง<span class="k">สารคดี</span> <span class="k">ความเรียง</span> <span class="k">เรื่องสั้น</span> และ<span class="k">งานแสดงทัศนะ</span></p>
@@ -848,13 +860,12 @@ main>section:first-child{margin-top:clamp(28px,4vw,48px)}main>.write:first-child
  </div>
  </div>
  <div class="pitch"><div class="sun" data-ui aria-hidden="true"><i></i><i></i><i></i><i></i></div><div class="wrap">
- <div class="aim"><h3>ทำไมผมถึง<span class="k">อยากทำสื่อ</span></h3>
-   <p class="say">ผมรู้สึกว่าการทำสื่อเหมือนมี<span class="k">คาถาวิเศษ</span>บางอย่างที่ทำให้เราสามารถกำกับอารมณ์และ<span class="k">ความรู้สึก</span>ของคนที่<span class="k">กำลังเสพงาน</span><span class="k">ของเราได้</span></p>
-   <p>ทำให้เขาอินไปกับ<span class="k">เรื่องราว</span> อินไปกับชีวิตของ<span class="k">ตัวละคร</span> หรืออินไปกับ<span class="k">ประเด็น</span>ที่<span class="k">เรากำลังเล่า</span></p>
-   <p>แต่สิ่งที่ผมสนใจมากกว่านั้นคือ หลังจากที่เขาดูหนังจบ อ่าน<span class="k">บทความ</span>จบ หรือ<span class="k">ปิดคลิป</span>ของเราไปแล้ว เรื่องที่เราเล่ายังคง<span class="k">เข้าไปทำงาน</span>อยู่ในใจเขาหรือเปล่า</p>
-   <p>มันยัง<span class="k">ไหลเวียน</span>อยู่ในตัวเขา ยัง<span class="k">พลุ่งพล่าน</span>อยู่ข้างใน จนเขาอยากกลับมา<span class="k">ตั้งคำถาม</span> <span class="k">ถกเถียง</span> หรือ<span class="k">พูดคุย</span>กับ<span class="k">ตัวเอง</span>อีกครั้งไหม</p>
-   <p>บางเรื่องอาจทำให้เขามองชีวิตของคนอื่นต่างไปจากเดิม บางเรื่องอาจทำให้เขากลับมา<span class="k">ตั้งคำถาม</span>กับชีวิตของ<span class="k">ตัวเอง</span> หรืออยากชวนใครสักคนมาคุยเรื่องนี้ต่อ</p>
-   <p class="say">ผม<span class="k">อยากทำสื่อ</span><span class="k">แบบนั้น</span>ครับ</p></div>
+ <div class="aim"><h3>ผมอยากเป็นคนที่ใช้<span class="k">คาถาวิเศษ</span><span class="k">นั้นได้บ้าง</span></h3>
+   <p class="say">สิ่งที่ผม<span class="k">หลงใหล</span>ใน<span class="k">การทำสื่อ</span> คือการที่เราสามารถกำกับอารมณ์<span class="k">ความรู้สึก</span>ของ<span class="k">คนคนหนึ่ง</span> ให้เขาอินไปกับ<span class="k">เรื่องราว</span>หรือ<span class="k">ประเด็น</span>ที่<span class="k">เรากำลังเล่าได้</span></p>
+   <p>และผมยิ่งชอบเวลาที่<span class="k">เรื่องราวนั้น</span>ไม่ได้จบลงพร้อมกับหนังหรือ<span class="k">บทความ</span> แต่มันยังทำงานอยู่ใน<span class="k">ใจของเขาต่อ</span></p>
+   <p>มัน<span class="k">ไหลเวียน</span>อยู่ใน<span class="k">ความคิด</span> ทำให้เขา<span class="k">ตั้งคำถาม</span>กับสิ่งที่<span class="k">เคยเชื่อ</span> กลับไป<span class="k">ถกเถียง</span>กับ<span class="k">ตัวเอง</span> หรืออยากหยิบเรื่องนั้นไป<span class="k">พูดคุย</span>กับคนอื่น</p>
+   <p><span class="k">เหมือนกับที่</span>หนังและ<span class="k">หนังสือ</span><span class="k">หลาย ๆ เรื่อง</span>เคยทำกับผม</p>
+   <p class="say">ผมอยากเป็นคนที่ใช้<span class="k">คาถาวิเศษ</span><span class="k">แบบนั้น</span><span class="k">ได้บ้างครับ</span></p></div>
  <blockquote><span class="lead">คอนเทนต์ไลฟ์สไตล์ที่ดีสำหรับผม</span> คือคอนเทนต์ที่ช่วยเติมเต็ม<wbr><span class="k">มุมมองที่มีต่อชีวิต</span> อ่านแล้ว<wbr><span class="k">เจอความหมาย</span><wbr><span class="k">หรือแง่มุมอื่น ๆ</span> ที่ทำให้ชีวิตขยาย<wbr><span class="k">เป็นวงกว้าง</span><wbr><span class="k">มากขึ้น</span></blockquote>
  </div></div></section>
 
